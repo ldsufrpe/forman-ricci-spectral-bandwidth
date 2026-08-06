@@ -1,0 +1,25 @@
+running Caveman (ci=3, N=1000, 1000 realizations)...
+  Caveman: 100/1000
+  Caveman: 200/1000
+  Caveman: 300/1000
+  Caveman: 400/1000
+  Caveman: 500/1000
+  Caveman: 600/1000
+  Caveman: 700/1000
+  Caveman: 800/1000
+  Caveman: 900/1000
+  Caveman: 1000/1000
+  Caveman: r=+0.516 rho=+0.973 n=1000
+running Watts-Strogatz (ci=4, N=1000, 1000 realizations)...
+  Watts-Strogatz: 100/1000
+  Watts-Strogatz: 200/1000
+  Watts-Strogatz: 300/1000
+  Watts-Strogatz: 400/1000
+  Watts-Strogatz: 500/1000
+  Watts-Strogatz: 600/1000
+  Watts-Strogatz: 700/1000
+  Watts-Strogatz: 800/1000
+  Watts-Strogatz: 900/1000
+  Watts-Strogatz: 1000/1000
+  Watts-Strogatz: r=+0.860 rho=+0.979 n=1000
+DONE caveman+ws n1000

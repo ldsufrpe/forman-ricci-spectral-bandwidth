@@ -1,0 +1,16 @@
+block,addresses,campaign,graph_class,graph_class_label,N,W,n_graphs,n_design_points,design_key,draw_index,quantity,estimate,sd,ci_low,ci_high,ci_method,n_eff,ci_inflation,t_stat,p_value,source_file
+collinearity,R-S2,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,,,,tolerance_T_given_k_k2_B,0.0008600931728887096,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,,,,VIF_T,1162.6647339164422,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,,,,R2_T_given_k_k2_B,0.9991399068271113,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,,,,tolerance_T_given_k_k2_B,0.0033511852704559697,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,,,,VIF_T,298.4018844962092,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,,,,R2_T_given_k_k2_B,0.996648814729544,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,SBM,SBM,1000,,120,,,,tolerance_T_given_k_k2_B,0.38105935118268897,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,SBM,SBM,1000,,120,,,,VIF_T,2.624263115171726,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,SBM,SBM,1000,,120,,,,R2_T_given_k_k2_B,0.618940648817311,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,Caveman,Caveman,1000,,120,,,,tolerance_T_given_k_k2_B,3.3210415635309687e-06,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,Caveman,Caveman,1000,,120,,,,VIF_T,301110.3537460063,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,Caveman,Caveman,1000,,120,,,,R2_T_given_k_k2_B,0.9999966789584365,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,,,,tolerance_T_given_k_k2_B,0.068993712959457,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,,,,VIF_T,14.494074272936047,,,,,,,,,tolerance_T.json
+collinearity,R-S2,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,,,,R2_T_given_k_k2_B,0.931006287040543,,,,,,,,,tolerance_T.json

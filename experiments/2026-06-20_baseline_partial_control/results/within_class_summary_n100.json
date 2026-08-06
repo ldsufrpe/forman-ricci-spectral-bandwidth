@@ -1,0 +1,87 @@
+{
+  "Erd\u0151s-R\u00e9nyi": {
+    "n": 1000,
+    "pearson_frc_ipr": 0.8438281795862013,
+    "spearman_frc_ipr": 0.8412301057537961,
+    "partial_frc_ipr_given_k_k2": -0.13847943760752784,
+    "partial_frc_ipr_given_k_k2_C": -0.20127967635157692,
+    "triangle_added_value": {
+      "R2_base": 0.78969143353378,
+      "R2_full": 0.7908308612628008,
+      "dR2": 0.0011394277290207588,
+      "F": 5.425609269876714,
+      "p": 0.020042709776800616,
+      "n": 1000
+    },
+    "degree_pearson": -0.7761985456661606,
+    "identity_max_resid": 7.105427357601002e-15
+  },
+  "Barab\u00e1si-Albert": {
+    "n": 1000,
+    "pearson_frc_ipr": 0.7648729542139296,
+    "spearman_frc_ipr": 0.8792211133355179,
+    "partial_frc_ipr_given_k_k2": -0.05226137393694394,
+    "partial_frc_ipr_given_k_k2_C": -0.006601087259941877,
+    "triangle_added_value": {
+      "R2_base": 0.82624090837457,
+      "R2_full": 0.834344107158323,
+      "dR2": 0.008103198783752985,
+      "F": 48.720186467084915,
+      "p": 5.382975752927461e-12,
+      "n": 1000
+    },
+    "degree_pearson": -0.7921334589394314,
+    "identity_max_resid": 3.552713678800501e-15
+  },
+  "SBM": {
+    "n": 1000,
+    "pearson_frc_ipr": 0.6652760054058028,
+    "spearman_frc_ipr": 0.6220632940632941,
+    "partial_frc_ipr_given_k_k2": 0.5513047633090798,
+    "partial_frc_ipr_given_k_k2_C": -0.15708446831306405,
+    "triangle_added_value": {
+      "R2_base": 0.3104587791460536,
+      "R2_full": 0.5239427757343285,
+      "dR2": 0.21348399658827488,
+      "F": 446.64811237747347,
+      "p": 3.3697620450069906e-82,
+      "n": 1000
+    },
+    "degree_pearson": -0.5473150320688914,
+    "identity_max_resid": 7.105427357601002e-15
+  },
+  "Caveman": {
+    "n": 1000,
+    "pearson_frc_ipr": 0.8206038038851585,
+    "spearman_frc_ipr": 0.9599191760049158,
+    "partial_frc_ipr_given_k_k2": 0.9259195209132213,
+    "partial_frc_ipr_given_k_k2_C": 0.5465123816394876,
+    "triangle_added_value": {
+      "R2_base": 0.9298795828863291,
+      "R2_full": 0.9894658745459474,
+      "dR2": 0.05958629165961826,
+      "F": 5633.875042768544,
+      "p": 0.0,
+      "n": 1000
+    },
+    "degree_pearson": 0.7989962701431731,
+    "identity_max_resid": 7.105427357601002e-15
+  },
+  "Watts-Strogatz": {
+    "n": 1000,
+    "pearson_frc_ipr": 0.7976285762818017,
+    "spearman_frc_ipr": 0.8529098454750066,
+    "partial_frc_ipr_given_k_k2": 0.6085119038701688,
+    "partial_frc_ipr_given_k_k2_C": -0.3177540085932742,
+    "triangle_added_value": {
+      "R2_base": 0.5890774049688532,
+      "R2_full": 0.7379300327954846,
+      "dR2": 0.14885262782663145,
+      "F": 565.716166933494,
+      "p": 2.196554600602995e-99,
+      "n": 1000
+    },
+    "degree_pearson": -0.7657515327850944,
+    "identity_max_resid": 3.552713678800501e-15
+  }
+}

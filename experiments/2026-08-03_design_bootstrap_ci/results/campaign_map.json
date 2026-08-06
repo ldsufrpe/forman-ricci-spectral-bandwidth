@@ -1,0 +1,142 @@
+{
+  "campaigns": [
+    {
+      "campaign": "within-class sweep",
+      "code": "2026-06-20_baseline_partial_control/code/within_class_control.py",
+      "files": [
+        "withinclass_<class>_n100.json",
+        "withinclass_<class>_n1000.json",
+        "within_class_summary_n100.json"
+      ],
+      "N": 100,
+      "n_graphs": 1000,
+      "W": [
+        0.5
+      ],
+      "consumers": [
+        "Table 1 (tab:frc_ipr_correlations)",
+        "Table 2 (tab:within_class)",
+        "Figure 2 (fig:frc_ipr_correlation)"
+      ],
+      "note": "1000 realizations per class at each of N=100 and N=1000, W=0.5. Caveman and Watts-Strogatz at N=1000 came from the fast path and carry no clustering or triangle density."
+    },
+    {
+      "campaign": "mixed-ensemble baseline",
+      "code": "2026-06-20_baseline_partial_control/code/baseline_control.py",
+      "files": [
+        "mixA_n100.json",
+        "mixA_n1000.json",
+        "mixB_n100.json",
+        "mixB_n1000.json"
+      ],
+      "N": [
+        100,
+        1000
+      ],
+      "n_graphs": 1000,
+      "W": [
+        0.5
+      ],
+      "consumers": [
+        "Figure 3 (fig:degree_control)"
+      ],
+      "note": "Mix A = ER+BA+SBM, Mix B = ER+WS+Caveman; 1000 realizations per mix per size. Classes are NOT matched on mean degree."
+    },
+    {
+      "campaign": "disorder ladder (C1)",
+      "code": "2026-06-21_localization_physics/code/run.py --c1",
+      "files": [
+        "c1_disorder_partial.json"
+      ],
+      "N": 1000,
+      "n_graphs": 150,
+      "W": [
+        0.1,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0
+      ],
+      "consumers": [
+        "Figure 4 (fig:disorder_crossover)"
+      ],
+      "note": "Fine W ladder at a single size. This is the campaign the Fig. 4 caption describes."
+    },
+    {
+      "campaign": "bandwidth control",
+      "code": "2026-06-21_localization_physics/code/run_bandwidth_control.py",
+      "files": [
+        "bandwidth_control.json",
+        "bandwidth_control_W4.json",
+        "bandwidth_control_W20.json"
+      ],
+      "N": 1000,
+      "n_graphs": 120,
+      "W": [
+        0.5
+      ],
+      "consumers": [
+        "Table 3 (tab:bandwidth_control)",
+        "Figure 5 (fig:bandwidth)"
+      ],
+      "note": "Three separate invocations, one per W. This is the campaign the Methods sentence describes."
+    },
+    {
+      "campaign": "finite-size scaling (C2)",
+      "code": "2026-06-21_localization_physics/code/run.py --c2/--c2fix/--c2strong",
+      "files": [
+        "c2_fss.json",
+        "c2_fss_matched.json",
+        "c2_fss_strong.json"
+      ],
+      "N": [
+        500,
+        1000,
+        2000,
+        4000
+      ],
+      "n_graphs": {
+        "500": 30,
+        "1000": 30,
+        "2000": 30,
+        "4000": 20
+      },
+      "W": [
+        0.5,
+        4.0
+      ],
+      "consumers": [
+        "SM S5"
+      ],
+      "note": "Class-level means only; per-graph IPR samples are dropped before writing (run.py, `d.pop('ipr_samples')`)."
+    },
+    {
+      "campaign": "spectral profile (C3)",
+      "code": "2026-06-21_localization_physics/code/run.py --c3",
+      "files": [
+        "c3_spectral.json"
+      ],
+      "N": 2000,
+      "n_graphs": 8,
+      "W": null,
+      "consumers": [
+        "SM"
+      ],
+      "note": "Mobility-edge / IPR(E) profile."
+    }
+  ],
+  "label_numbers": {
+    "fig:frc_localization": "1",
+    "fig:frc_ipr_correlation": "2",
+    "tab:frc_ipr_correlations": "1",
+    "fig:degree_control": "3",
+    "tab:within_class": "2",
+    "fig:disorder_crossover": "4",
+    "tab:bandwidth_control": "3",
+    "fig:bandwidth": "5"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "captured_at": "2026-08-03T17:40:00-03:00",
+  "captured_by": "Stage 3/4 retro-capture — the campaign ran before env/ was populated; the machine is unchanged since (same host, same venv, same session).",
+  "os": {
+    "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+    "kernel": "7.0.0-28-generic",
+    "libc": "glibc 2.39"
+  },
+  "cpu": {
+    "model": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx",
+    "arch": "x86_64",
+    "logical_cores": 8
+  },
+  "memory": {
+    "total_kb": 10115212,
+    "total_gb": 9.65
+  },
+  "gpu": {
+    "present": false,
+    "note": "Radeon Vega integrated graphics only; no GPU compute used. All eigensolves are CPU LAPACK."
+  },
+  "python": {
+    "version": "3.12.3",
+    "venv": "<workspace virtualenv>",
+    "key_packages": {
+      "numpy": "2.4.2",
+      "scipy": "1.17.0",
+      "networkx": "3.6.1",
+      "matplotlib": "3.10.8",
+      "SciencePlots": "2.2.2"
+    }
+  },
+  "threading_note": "8 logical cores is the binding constraint on this campaign. Measured during Stage 3: running two eigensolve campaigns concurrently costs 12.6 s/graph against 2.7 s/graph sequentially, because the threaded LAPACK backends contend for the same cores. Items D and F are therefore run strictly sequentially, not in parallel."
+}

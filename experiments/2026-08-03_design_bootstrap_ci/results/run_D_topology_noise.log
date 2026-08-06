@@ -1,0 +1,43 @@
+  draw  0  c1/n150=+0.5341  c1/n120=+0.5744  bw/n120=+0.5572  (2.7 min)
+  draw  1  c1/n150=+0.4571  c1/n120=+0.4745  bw/n120=+0.4750  (5.6 min)
+  draw  2  c1/n150=+0.5661  c1/n120=+0.5789  bw/n120=+0.5996  (8.0 min)
+  draw  3  c1/n150=+0.4552  c1/n120=+0.4717  bw/n120=+0.4728  (10.4 min)
+  draw  4  c1/n150=+0.4940  c1/n120=+0.5326  bw/n120=+0.5347  (12.7 min)
+  draw  5  c1/n150=+0.5591  c1/n120=+0.5580  bw/n120=+0.6483  (15.1 min)
+  draw  6  c1/n150=+0.5595  c1/n120=+0.5954  bw/n120=+0.6003  (19.1 min)
+  draw  7  c1/n150=+0.5562  c1/n120=+0.6130  bw/n120=+0.6234  (22.0 min)
+  draw  8  c1/n150=+0.6021  c1/n120=+0.6063  bw/n120=+0.6042  (24.4 min)
+  draw  9  c1/n150=+0.5391  c1/n120=+0.5737  bw/n120=+0.5439  (26.7 min)
+  draw 10  c1/n150=+0.5889  c1/n120=+0.6342  bw/n120=+0.6100  (29.2 min)
+  draw 11  c1/n150=+0.5271  c1/n120=+0.5534  bw/n120=+0.4939  (31.5 min)
+
+configuration              mean      sd      min      max
+c1_disorder_n150        +0.5365  0.0469  +0.4552  +0.6021
+c1_disorder_n120        +0.5638  0.0506  +0.4717  +0.6342
+bw_disorder_n150        +0.5349  0.0522  +0.4535  +0.6029
+bw_disorder_n120        +0.5636  0.0599  +0.4728  +0.6483
+
+wrote results/topology_noise.json  (31.5 min)
+	Command being timed: "../../../.venv/bin/python -u topology_noise.py"
+	User time (seconds): 12628.31
+	System time (seconds): 125.30
+	Percent of CPU this job got: 673%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 31:32.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 469708
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 22481327
+	Voluntary context switches: 27657
+	Involuntary context switches: 2728020
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

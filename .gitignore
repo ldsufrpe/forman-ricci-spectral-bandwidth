@@ -1,0 +1,35 @@
+# .gitignore do repositório PÚBLICO (limpo por construção).
+# Ambientes e caches
+# (NOTA: "env/" genérico foi removido de propósito -- este repo versiona
+# experiments/<id>/env/{requirements.txt,system_info.json}, que não são
+# virtualenvs, e o padrão "env/" do template os apagaria também.)
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+# Temporários de LaTeX.
+# ATENÇÃO ao "*.log": o padrão genérico do template engolia os logs de execução
+# das campanhas (experiments/<id>/results/*.log), que a Data Availability do artigo
+# promete publicar junto com os dados. Aqui ele fica restrito à raiz, onde só
+# apareceria lixo de compilação -- e este repositório nem carrega .tex.
+*.aux
+/*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+# Sistema
+.DS_Store
+Thumbs.db
+# NUNCA versionar rastros internos do pipeline / cockpit
+.sciflow/
+.claude/
+CLAUDE.md

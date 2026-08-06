@@ -1,0 +1,191 @@
+{
+  "source": "2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+  "source_seed": 0,
+  "N": 1000,
+  "n_graphs": 120,
+  "definition": "tolerance = 1 - R^2 of OLS T ~ 1 + <k> + <k^2> + B, per class; VIF_T = 1/tolerance",
+  "tolerance_floor": 1e-12,
+  "design_roundtrip": {
+    "worst_rel_diff": 0.0,
+    "detail": [
+      {
+        "class": "Erdős-Rényi",
+        "recomputed": {
+          "k": 12877.20027824897,
+          "k2": 133.5279806132451,
+          "B": 10722.10116411485,
+          "kappa": 879.8254450650415
+        },
+        "published": {
+          "k": 12877.20027824897,
+          "k2": 133.5279806132451,
+          "B": 10722.10116411485,
+          "kappa": 879.8254450650415
+        },
+        "rel_diff": {
+          "k": 0.0,
+          "k2": 0.0,
+          "B": 0.0,
+          "kappa": 0.0
+        }
+      },
+      {
+        "class": "Barabási-Albert",
+        "recomputed": {
+          "k": 74.959083315082,
+          "k2": 53.57305468689171,
+          "B": 38.75691211353506,
+          "kappa": 73.96835972239863
+        },
+        "published": {
+          "k": 74.959083315082,
+          "k2": 53.57305468689171,
+          "B": 38.75691211353506,
+          "kappa": 73.96835972239863
+        },
+        "rel_diff": {
+          "k": 0.0,
+          "k2": 0.0,
+          "B": 0.0,
+          "kappa": 0.0
+        }
+      },
+      {
+        "class": "SBM",
+        "recomputed": {
+          "k": 2343.3486297713926,
+          "k2": 80.82981260049299,
+          "B": 1926.9724188357218,
+          "kappa": 676.7825704353376
+        },
+        "published": {
+          "k": 2343.3486297713926,
+          "k2": 80.82981260049299,
+          "B": 1926.9724188357218,
+          "kappa": 676.7825704353376
+        },
+        "rel_diff": {
+          "k": 0.0,
+          "k2": 0.0,
+          "B": 0.0,
+          "kappa": 0.0
+        }
+      },
+      {
+        "class": "Caveman",
+        "recomputed": {
+          "k": 148893489.86405224,
+          "k2": 11.734847897887665,
+          "B": 148847906.08483276,
+          "kappa": 38429.74218676683
+        },
+        "published": {
+          "k": 148893489.86405224,
+          "k2": 11.734847897887665,
+          "B": 148847906.08483276,
+          "kappa": 38429.74218676683
+        },
+        "rel_diff": {
+          "k": 0.0,
+          "k2": 0.0,
+          "B": 0.0,
+          "kappa": 0.0
+        }
+      },
+      {
+        "class": "Watts-Strogatz",
+        "recomputed": {
+          "k": 119.11890712209494,
+          "k2": 113.51224572535122,
+          "B": 48.461862647002725,
+          "kappa": 93.17025621706631
+        },
+        "published": {
+          "k": 119.11890712209494,
+          "k2": 113.51224572535122,
+          "B": 48.461862647002725,
+          "kappa": 93.17025621706631
+        },
+        "rel_diff": {
+          "k": 0.0,
+          "k2": 0.0,
+          "B": 0.0,
+          "kappa": 0.0
+        }
+      }
+    ]
+  },
+  "classes": {
+    "Erdős-Rényi": {
+      "r2": 0.9991399068271113,
+      "tolerance": 0.0008600931728887096,
+      "ss_res": 0.007076938839836936,
+      "ss_tot": 8.228107213161591,
+      "n": 120,
+      "rank": 4,
+      "n_predictors_plus_intercept": 4,
+      "vif_T": 1162.6647339164422,
+      "tolerance_floored": false,
+      "rank_deficient": false,
+      "display_tolerance": "0.001",
+      "display_vif_T": "1163"
+    },
+    "Barabási-Albert": {
+      "r2": 0.996648814729544,
+      "tolerance": 0.0033511852704559697,
+      "ss_res": 0.041136408707988355,
+      "ss_tot": 12.275181879869805,
+      "n": 120,
+      "rank": 4,
+      "n_predictors_plus_intercept": 4,
+      "vif_T": 298.4018844962092,
+      "tolerance_floored": false,
+      "rank_deficient": false,
+      "display_tolerance": "0.003",
+      "display_vif_T": "298"
+    },
+    "SBM": {
+      "r2": 0.618940648817311,
+      "tolerance": 0.38105935118268897,
+      "ss_res": 2.4637611993108446,
+      "ss_tot": 6.465557639942703,
+      "n": 120,
+      "rank": 4,
+      "n_predictors_plus_intercept": 4,
+      "vif_T": 2.624263115171726,
+      "tolerance_floored": false,
+      "rank_deficient": false,
+      "display_tolerance": "0.381",
+      "display_vif_T": "2.6"
+    },
+    "Caveman": {
+      "r2": 0.9999966789584365,
+      "tolerance": 3.3210415635309687e-06,
+      "ss_res": 4.924923225123188,
+      "ss_tot": 1482945.3744765758,
+      "n": 120,
+      "rank": 4,
+      "n_predictors_plus_intercept": 4,
+      "vif_T": 301110.3537460063,
+      "tolerance_floored": false,
+      "rank_deficient": false,
+      "display_tolerance": "0.000",
+      "display_vif_T": "3.0\\times10^{5}"
+    },
+    "Watts-Strogatz": {
+      "r2": 0.931006287040543,
+      "tolerance": 0.068993712959457,
+      "ss_res": 3.0678304448893057,
+      "ss_tot": 44.465362325,
+      "n": 120,
+      "rank": 4,
+      "n_predictors_plus_intercept": 4,
+      "vif_T": 14.494074272936047,
+      "tolerance_floored": false,
+      "rank_deficient": false,
+      "display_tolerance": "0.069",
+      "display_vif_T": "14.5"
+    }
+  },
+  "wallclock_s": 0.005809783935546875
+}

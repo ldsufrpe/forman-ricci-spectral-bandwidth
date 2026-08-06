@@ -1,0 +1,17 @@
+# Reproducibility-release Python dependencies. Pinned so the figures and the
+# campaign scripts can be rebuilt elsewhere; the .venv itself is gitignored.
+#
+# Per-experiment snapshots live at experiments/<id>/env/requirements.txt and
+# additionally document what each specific campaign was run against (same core
+# pins, some also list scienceplots).
+
+numpy==2.4.2
+scipy==1.17.0
+networkx==3.6.1
+matplotlib==3.10.8
+scienceplots==2.2.1
+
+# System (not installable by pip, see README "Requirements"):
+#   * a LaTeX toolchain on PATH  — every figure script sets text.usetex=True
+#   * pdftocairo (poppler-utils) — make_paper_figures.py and make_figure1.py
+#     call it with check=True to write the PNG companion of each PDF

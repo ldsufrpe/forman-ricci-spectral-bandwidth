@@ -1,0 +1,4 @@
+# Reproducibility archive: every file is stored and checked out byte-identical to
+# what was archived. No end-of-line normalization -- some results/*.csv were written
+# with CRLF, and rewriting them would change the bytes a reader is meant to verify.
+* -text

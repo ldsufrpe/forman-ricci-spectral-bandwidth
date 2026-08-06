@@ -1,0 +1,10 @@
+# Environment snapshot for experiment 2026-03-03_frc_ipr_localization.
+# Versions captured 2026-06-20 from ~/PycharmProjects/FRC/venv (the venv that
+# can re-run the code and re-derive aggregate.csv). The ORIGINAL run (Mar 2026)
+# did not pin versions; these are the verified re-derivation versions.
+numpy==2.4.2
+scipy==1.17.0
+networkx==3.6.1
+matplotlib==3.10.8
+# pandas / seaborn / statsmodels are used only by the old results_data plotting
+# scripts (not by the canonical pipeline below).

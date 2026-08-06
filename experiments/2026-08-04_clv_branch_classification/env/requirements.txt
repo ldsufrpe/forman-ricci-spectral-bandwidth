@@ -1,0 +1,10 @@
+# Environment for 2026-08-04_clv_branch_classification.
+# Exact versions as measured on the run of 2026-08-04 (see system_info.json).
+#
+# No SciencePlots entry: this experiment produces no figures. Its deliverable is
+# the \Clv* macro block in manuscript/bw_macros.tex plus results/aggregate.csv,
+# and the plot recipe in results/viz_schema.json is consumed by the dashboard
+# rather than rendered here.
+numpy==2.4.2
+scipy==1.17.0
+networkx==3.6.1

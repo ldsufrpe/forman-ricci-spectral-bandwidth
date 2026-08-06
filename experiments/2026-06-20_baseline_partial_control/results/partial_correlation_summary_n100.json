@@ -1,0 +1,42 @@
+{
+  "mixA_n100": {
+    "n": 1000,
+    "pearson": {
+      "frc_vs_ipr": 0.4900447679727215,
+      "clustering_vs_ipr": -0.35680706067216794,
+      "degree_vs_ipr": -0.649933015971726,
+      "frc_vs_clustering": -0.1205865061811202
+    },
+    "partial_frc_ipr_given_k_k2": 0.17979508744703251,
+    "partial_frc_ipr_given_k_k2_C": 0.010869591533563988,
+    "triangle_added_value": {
+      "R2_base": 0.6577009568511483,
+      "R2_full": 0.6679027607339424,
+      "dR2": 0.010201803882794125,
+      "F": 30.59645027377841,
+      "p": 4.059494116465136e-08,
+      "n": 1000
+    },
+    "identity_max_resid": 7.105427357601002e-15
+  },
+  "mixB_n100": {
+    "n": 1000,
+    "pearson": {
+      "frc_vs_ipr": 0.8620616749558679,
+      "clustering_vs_ipr": 0.9469081191526872,
+      "degree_vs_ipr": 0.5544890325273291,
+      "frc_vs_clustering": 0.8191045934895026
+    },
+    "partial_frc_ipr_given_k_k2": 0.9370175448222317,
+    "partial_frc_ipr_given_k_k2_C": 0.743366394619146,
+    "triangle_added_value": {
+      "R2_base": 0.32485441126371495,
+      "R2_full": 0.916924732946813,
+      "dR2": 0.592070321683098,
+      "F": 7098.406798004306,
+      "p": 0.0,
+      "n": 1000
+    },
+    "identity_max_resid": 7.105427357601002e-15
+  }
+}

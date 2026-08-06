@@ -1,0 +1,131 @@
+mix,ensemble,N,metric,value
+Mix A,ER+BA+SBM,100,pearson_frc_vs_ipr,0.49
+Mix A,ER+BA+SBM,100,pearson_clustering_vs_ipr,-0.3568
+Mix A,ER+BA+SBM,100,pearson_degree_vs_ipr,-0.6499
+Mix A,ER+BA+SBM,100,pearson_frc_vs_clustering,-0.1206
+Mix A,ER+BA+SBM,100,partial_frc_ipr_given_k_k2,0.1798
+Mix A,ER+BA+SBM,100,partial_frc_ipr_given_k_k2_C,0.0109
+Mix A,ER+BA+SBM,100,triangle_dR2_over_degree,0.0102
+Mix A,ER+BA+SBM,100,triangle_R2_base,0.6577
+Mix A,ER+BA+SBM,100,triangle_R2_full,0.6679
+Mix B,ER+WS+Caveman,100,pearson_frc_vs_ipr,0.8621
+Mix B,ER+WS+Caveman,100,pearson_clustering_vs_ipr,0.9469
+Mix B,ER+WS+Caveman,100,pearson_degree_vs_ipr,0.5545
+Mix B,ER+WS+Caveman,100,pearson_frc_vs_clustering,0.8191
+Mix B,ER+WS+Caveman,100,partial_frc_ipr_given_k_k2,0.937
+Mix B,ER+WS+Caveman,100,partial_frc_ipr_given_k_k2_C,0.7434
+Mix B,ER+WS+Caveman,100,triangle_dR2_over_degree,0.5921
+Mix B,ER+WS+Caveman,100,triangle_R2_base,0.3249
+Mix B,ER+WS+Caveman,100,triangle_R2_full,0.9169
+Mix A,ER+BA+SBM,1000,pearson_frc_vs_ipr,0.3681
+Mix A,ER+BA+SBM,1000,pearson_clustering_vs_ipr,0.1897
+Mix A,ER+BA+SBM,1000,pearson_degree_vs_ipr,-0.6785
+Mix A,ER+BA+SBM,1000,pearson_frc_vs_clustering,-0.5532
+Mix A,ER+BA+SBM,1000,partial_frc_ipr_given_k_k2,0.2328
+Mix A,ER+BA+SBM,1000,partial_frc_ipr_given_k_k2_C,0.3218
+Mix A,ER+BA+SBM,1000,triangle_dR2_over_degree,0.0274
+Mix A,ER+BA+SBM,1000,triangle_R2_base,0.6529
+Mix A,ER+BA+SBM,1000,triangle_R2_full,0.6803
+Mix B,ER+WS+Caveman,1000,pearson_frc_vs_ipr,0.671
+Mix B,ER+WS+Caveman,1000,pearson_clustering_vs_ipr,0.9474
+Mix B,ER+WS+Caveman,1000,pearson_degree_vs_ipr,0.5807
+Mix B,ER+WS+Caveman,1000,pearson_frc_vs_clustering,0.6128
+Mix B,ER+WS+Caveman,1000,partial_frc_ipr_given_k_k2,0.6045
+Mix B,ER+WS+Caveman,1000,partial_frc_ipr_given_k_k2_C,-0.3032
+Mix B,ER+WS+Caveman,1000,triangle_dR2_over_degree,0.1761
+Mix B,ER+WS+Caveman,1000,triangle_R2_base,0.5112
+Mix B,ER+WS+Caveman,1000,triangle_R2_full,0.6873
+within-class,Erdős-Rényi,100,pearson_frc_vs_ipr,0.8438
+within-class,Erdős-Rényi,100,spearman_frc_vs_ipr,0.8412
+within-class,Erdős-Rényi,100,pearson_degree_vs_ipr,-0.7762
+within-class,Erdős-Rényi,100,partial_frc_ipr_given_k_k2,-0.1385
+within-class,Erdős-Rényi,100,partial_frc_ipr_given_k_k2_C,-0.2013
+within-class,Erdős-Rényi,100,triangle_dR2_over_degree,0.0011
+within-class,Erdős-Rényi,100,triangle_R2_base,0.7897
+within-class,Erdős-Rényi,100,triangle_R2_full,0.7908
+within-class,Erdős-Rényi,100,triangle_F,5.4256
+within-class,Erdős-Rényi,100,triangle_p,0.02
+within-class,Erdős-Rényi,100,n_realizations,1000.0
+within-class,Barabási-Albert,100,pearson_frc_vs_ipr,0.7649
+within-class,Barabási-Albert,100,spearman_frc_vs_ipr,0.8792
+within-class,Barabási-Albert,100,pearson_degree_vs_ipr,-0.7921
+within-class,Barabási-Albert,100,partial_frc_ipr_given_k_k2,-0.0523
+within-class,Barabási-Albert,100,partial_frc_ipr_given_k_k2_C,-0.0066
+within-class,Barabási-Albert,100,triangle_dR2_over_degree,0.0081
+within-class,Barabási-Albert,100,triangle_R2_base,0.8262
+within-class,Barabási-Albert,100,triangle_R2_full,0.8343
+within-class,Barabási-Albert,100,triangle_F,48.7202
+within-class,Barabási-Albert,100,triangle_p,0.0
+within-class,Barabási-Albert,100,n_realizations,1000.0
+within-class,SBM,100,pearson_frc_vs_ipr,0.6653
+within-class,SBM,100,spearman_frc_vs_ipr,0.6221
+within-class,SBM,100,pearson_degree_vs_ipr,-0.5473
+within-class,SBM,100,partial_frc_ipr_given_k_k2,0.5513
+within-class,SBM,100,partial_frc_ipr_given_k_k2_C,-0.1571
+within-class,SBM,100,triangle_dR2_over_degree,0.2135
+within-class,SBM,100,triangle_R2_base,0.3105
+within-class,SBM,100,triangle_R2_full,0.5239
+within-class,SBM,100,triangle_F,446.6481
+within-class,SBM,100,triangle_p,0.0
+within-class,SBM,100,n_realizations,1000.0
+within-class,Caveman,100,pearson_frc_vs_ipr,0.8206
+within-class,Caveman,100,spearman_frc_vs_ipr,0.9599
+within-class,Caveman,100,pearson_degree_vs_ipr,0.799
+within-class,Caveman,100,partial_frc_ipr_given_k_k2,0.9259
+within-class,Caveman,100,partial_frc_ipr_given_k_k2_C,0.5465
+within-class,Caveman,100,triangle_dR2_over_degree,0.0596
+within-class,Caveman,100,triangle_R2_base,0.9299
+within-class,Caveman,100,triangle_R2_full,0.9895
+within-class,Caveman,100,triangle_F,5633.875
+within-class,Caveman,100,triangle_p,0.0
+within-class,Caveman,100,n_realizations,1000.0
+within-class,Watts-Strogatz,100,pearson_frc_vs_ipr,0.7976
+within-class,Watts-Strogatz,100,spearman_frc_vs_ipr,0.8529
+within-class,Watts-Strogatz,100,pearson_degree_vs_ipr,-0.7658
+within-class,Watts-Strogatz,100,partial_frc_ipr_given_k_k2,0.6085
+within-class,Watts-Strogatz,100,partial_frc_ipr_given_k_k2_C,-0.3178
+within-class,Watts-Strogatz,100,triangle_dR2_over_degree,0.1489
+within-class,Watts-Strogatz,100,triangle_R2_base,0.5891
+within-class,Watts-Strogatz,100,triangle_R2_full,0.7379
+within-class,Watts-Strogatz,100,triangle_F,565.7162
+within-class,Watts-Strogatz,100,triangle_p,0.0
+within-class,Watts-Strogatz,100,n_realizations,1000.0
+within-class,Erdős-Rényi,1000,pearson_frc_vs_ipr,0.824
+within-class,Erdős-Rényi,1000,spearman_frc_vs_ipr,0.9924
+within-class,Erdős-Rényi,1000,pearson_degree_vs_ipr,-0.8195
+within-class,Erdős-Rényi,1000,partial_frc_ipr_given_k_k2,-0.0864
+within-class,Erdős-Rényi,1000,partial_frc_ipr_given_k_k2_C,-0.0917
+within-class,Erdős-Rényi,1000,triangle_dR2_over_degree,0.0001
+within-class,Erdős-Rényi,1000,triangle_R2_base,0.8917
+within-class,Erdős-Rényi,1000,triangle_R2_full,0.8918
+within-class,Erdős-Rényi,1000,triangle_F,0.9128
+within-class,Erdős-Rényi,1000,triangle_p,0.3396
+within-class,Erdős-Rényi,1000,n_realizations,1000.0
+within-class,Barabási-Albert,1000,pearson_frc_vs_ipr,0.7898
+within-class,Barabási-Albert,1000,spearman_frc_vs_ipr,0.9132
+within-class,Barabási-Albert,1000,pearson_degree_vs_ipr,-0.8001
+within-class,Barabási-Albert,1000,partial_frc_ipr_given_k_k2,0.2604
+within-class,Barabási-Albert,1000,partial_frc_ipr_given_k_k2_C,0.2244
+within-class,Barabási-Albert,1000,triangle_dR2_over_degree,0.0072
+within-class,Barabási-Albert,1000,triangle_R2_base,0.8755
+within-class,Barabási-Albert,1000,triangle_R2_full,0.8827
+within-class,Barabási-Albert,1000,triangle_F,61.1298
+within-class,Barabási-Albert,1000,triangle_p,0.0
+within-class,Barabási-Albert,1000,n_realizations,1000.0
+within-class,SBM,1000,pearson_frc_vs_ipr,0.9214
+within-class,SBM,1000,spearman_frc_vs_ipr,0.9697
+within-class,SBM,1000,pearson_degree_vs_ipr,-0.9138
+within-class,SBM,1000,partial_frc_ipr_given_k_k2,0.5337
+within-class,SBM,1000,partial_frc_ipr_given_k_k2_C,-0.5312
+within-class,SBM,1000,triangle_dR2_over_degree,0.0306
+within-class,SBM,1000,triangle_R2_base,0.9167
+within-class,SBM,1000,triangle_R2_full,0.9473
+within-class,SBM,1000,triangle_F,577.035
+within-class,SBM,1000,triangle_p,0.0
+within-class,SBM,1000,n_realizations,1000.0
+within-class,Caveman,1000,pearson_frc_vs_ipr,0.5158
+within-class,Caveman,1000,spearman_frc_vs_ipr,0.9727
+within-class,Caveman,1000,n_realizations,1000.0
+within-class,Watts-Strogatz,1000,pearson_frc_vs_ipr,0.8599
+within-class,Watts-Strogatz,1000,spearman_frc_vs_ipr,0.9787
+within-class,Watts-Strogatz,1000,n_realizations,1000.0

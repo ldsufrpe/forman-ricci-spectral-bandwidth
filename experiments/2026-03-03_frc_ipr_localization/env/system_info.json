@@ -1,0 +1,11 @@
+{
+  "note": "System where the experiment was MIGRATED and re-verified (2026-06-20). The original 2026-03 run was on the same workstation.",
+  "os": "Linux 6.17.0-1025-oem",
+  "platform": "linux",
+  "cpu": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx",
+  "cores_logical": 8,
+  "ram_gb": 9,
+  "gpu": "none used (CPU dense eigh)",
+  "python": "3.12.3",
+  "verified_with_venv": "<workspace virtualenv>"
+}

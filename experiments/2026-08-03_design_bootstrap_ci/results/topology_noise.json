@@ -1,0 +1,380 @@
+{
+  "class": "SBM",
+  "N": 1000,
+  "W": 0.5,
+  "R_draws": 12,
+  "n_graphs": 150,
+  "published": {
+    "fig4_c1_150graphs": 0.44,
+    "bandwidth_control_120graphs": 0.6012
+  },
+  "summary": {
+    "c1_disorder_n150": {
+      "mean": 0.5365415973462248,
+      "sd": 0.04687100587536331,
+      "min": 0.4552133262020526,
+      "max": 0.6021100609807513,
+      "p2.5": 0.4557423483015971,
+      "p97.5": 0.5984758592375129,
+      "values": [
+        0.5341328756084331,
+        0.45713704292766894,
+        0.5660965128802663,
+        0.4552133262020526,
+        0.49399918675885146,
+        0.559113247157684,
+        0.5594534391627837,
+        0.5562097193399632,
+        0.6021100609807513,
+        0.5390621141332083,
+        0.5888947819144299,
+        0.5270768610886046
+      ]
+    },
+    "c1_disorder_n120": {
+      "mean": 0.5638497329249729,
+      "sd": 0.05062243662335602,
+      "min": 0.47173475753843214,
+      "max": 0.634209260789981,
+      "p2.5": 0.4724902351509636,
+      "p97.5": 0.6283879253596826,
+      "values": [
+        0.5743773985204346,
+        0.4744819488567284,
+        0.578851722686912,
+        0.47173475753843214,
+        0.532641853991117,
+        0.5580117344091435,
+        0.5953707555462328,
+        0.6130407683161686,
+        0.6063139785115225,
+        0.5737330281260823,
+        0.634209260789981,
+        0.5534295878069194
+      ]
+    },
+    "bw_disorder_n150": {
+      "mean": 0.534864114882432,
+      "sd": 0.052227851587211035,
+      "min": 0.45349497742137146,
+      "max": 0.60292119113253,
+      "p2.5": 0.45539662568844697,
+      "p97.5": 0.6000451753518441,
+      "values": [
+        0.5321614461282362,
+        0.46041006202891865,
+        0.5924629519300361,
+        0.4728871695051673,
+        0.5065554264955725,
+        0.60292119113253,
+        0.5640822359276229,
+        0.5632044388615821,
+        0.583143719536183,
+        0.5200289454882063,
+        0.5670168141337575,
+        0.45349497742137146
+      ]
+    },
+    "bw_disorder_n120": {
+      "mean": 0.5636157412624659,
+      "sd": 0.059872370366267934,
+      "min": 0.4727646658338488,
+      "max": 0.6483250004442741,
+      "p2.5": 0.47339249510413833,
+      "p97.5": 0.6414811224714051,
+      "values": [
+        0.5571839052414804,
+        0.47504768136217446,
+        0.599607714342098,
+        0.4727646658338488,
+        0.5346576258913822,
+        0.6483250004442741,
+        0.6003283343594747,
+        0.6234381714520233,
+        0.6042338547878794,
+        0.5438758749936299,
+        0.6100356813670605,
+        0.493890385074264
+      ]
+    }
+  },
+  "draws": [
+    {
+      "topo_seed": 0,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5743773985204346,
+        "raw_r_F_ipr": 0.9273852588179715,
+        "partial_T_ipr_given_k_k2": 0.636561610912768
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5341328756084331,
+        "raw_r_F_ipr": 0.9307240878482298,
+        "partial_T_ipr_given_k_k2": 0.6020181540475389
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5571839052414804,
+        "raw_r_F_ipr": 0.926775551054576,
+        "partial_T_ipr_given_k_k2": 0.6174661190418346
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5321614461282362,
+        "raw_r_F_ipr": 0.9316914997715595,
+        "partial_T_ipr_given_k_k2": 0.5950607190150177
+      }
+    },
+    {
+      "topo_seed": 1,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.4744819488567284,
+        "raw_r_F_ipr": 0.9198090105909649,
+        "partial_T_ipr_given_k_k2": 0.5694090467573905
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.45713704292766894,
+        "raw_r_F_ipr": 0.9250596826494569,
+        "partial_T_ipr_given_k_k2": 0.5509916598657022
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.47504768136217446,
+        "raw_r_F_ipr": 0.9223725252804997,
+        "partial_T_ipr_given_k_k2": 0.5636068620815072
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.46041006202891865,
+        "raw_r_F_ipr": 0.9269444772394689,
+        "partial_T_ipr_given_k_k2": 0.5499618178883829
+      }
+    },
+    {
+      "topo_seed": 2,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.578851722686912,
+        "raw_r_F_ipr": 0.9337725728710236,
+        "partial_T_ipr_given_k_k2": 0.654157793287933
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5660965128802663,
+        "raw_r_F_ipr": 0.9355557637215641,
+        "partial_T_ipr_given_k_k2": 0.6433947307114763
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.599607714342098,
+        "raw_r_F_ipr": 0.9409244266376962,
+        "partial_T_ipr_given_k_k2": 0.6711956132081235
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5924629519300361,
+        "raw_r_F_ipr": 0.9416833102836427,
+        "partial_T_ipr_given_k_k2": 0.6647479476743401
+      }
+    },
+    {
+      "topo_seed": 3,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.47173475753843214,
+        "raw_r_F_ipr": 0.926120756291953,
+        "partial_T_ipr_given_k_k2": 0.5577528557473229
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.4552133262020526,
+        "raw_r_F_ipr": 0.9293526273797443,
+        "partial_T_ipr_given_k_k2": 0.5452240801855062
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.4727646658338488,
+        "raw_r_F_ipr": 0.9217311736001829,
+        "partial_T_ipr_given_k_k2": 0.559271353982052
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.4728871695051673,
+        "raw_r_F_ipr": 0.9263193040956484,
+        "partial_T_ipr_given_k_k2": 0.5619533551261987
+      }
+    },
+    {
+      "topo_seed": 4,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.532641853991117,
+        "raw_r_F_ipr": 0.9301947242810925,
+        "partial_T_ipr_given_k_k2": 0.6151681194774572
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.49399918675885146,
+        "raw_r_F_ipr": 0.9331707610263138,
+        "partial_T_ipr_given_k_k2": 0.5819286958419312
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5346576258913822,
+        "raw_r_F_ipr": 0.932249878013164,
+        "partial_T_ipr_given_k_k2": 0.6055474784213171
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5065554264955725,
+        "raw_r_F_ipr": 0.9346547106961371,
+        "partial_T_ipr_given_k_k2": 0.5838407125144031
+      }
+    },
+    {
+      "topo_seed": 5,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5580117344091435,
+        "raw_r_F_ipr": 0.9347914382300172,
+        "partial_T_ipr_given_k_k2": 0.6133231124830618
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.559113247157684,
+        "raw_r_F_ipr": 0.9375759234415897,
+        "partial_T_ipr_given_k_k2": 0.6196016248603576
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6483250004442741,
+        "raw_r_F_ipr": 0.9336432819125969,
+        "partial_T_ipr_given_k_k2": 0.6958215481880416
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.60292119113253,
+        "raw_r_F_ipr": 0.9355799619062073,
+        "partial_T_ipr_given_k_k2": 0.6636327247225287
+      }
+    },
+    {
+      "topo_seed": 6,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5953707555462328,
+        "raw_r_F_ipr": 0.9307956242801417,
+        "partial_T_ipr_given_k_k2": 0.6561130452545793
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5594534391627837,
+        "raw_r_F_ipr": 0.9317778539618252,
+        "partial_T_ipr_given_k_k2": 0.6347759102274115
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6003283343594747,
+        "raw_r_F_ipr": 0.9351686661670853,
+        "partial_T_ipr_given_k_k2": 0.6662612156103012
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5640822359276229,
+        "raw_r_F_ipr": 0.9354998237573328,
+        "partial_T_ipr_given_k_k2": 0.6418201968018493
+      }
+    },
+    {
+      "topo_seed": 7,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6130407683161686,
+        "raw_r_F_ipr": 0.9344868357623816,
+        "partial_T_ipr_given_k_k2": 0.6871709766547058
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5562097193399632,
+        "raw_r_F_ipr": 0.9371780590655484,
+        "partial_T_ipr_given_k_k2": 0.6389327187351649
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6234381714520233,
+        "raw_r_F_ipr": 0.9278588357582732,
+        "partial_T_ipr_given_k_k2": 0.6898789930947904
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5632044388615821,
+        "raw_r_F_ipr": 0.9342274983770069,
+        "partial_T_ipr_given_k_k2": 0.6370594488316708
+      }
+    },
+    {
+      "topo_seed": 8,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6063139785115225,
+        "raw_r_F_ipr": 0.928802471869209,
+        "partial_T_ipr_given_k_k2": 0.6777566464453182
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.6021100609807513,
+        "raw_r_F_ipr": 0.9330875773643255,
+        "partial_T_ipr_given_k_k2": 0.6721707873162801
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6042338547878794,
+        "raw_r_F_ipr": 0.9283195264493399,
+        "partial_T_ipr_given_k_k2": 0.6691844696544123
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.583143719536183,
+        "raw_r_F_ipr": 0.9321769006621615,
+        "partial_T_ipr_given_k_k2": 0.6474682558263446
+      }
+    },
+    {
+      "topo_seed": 9,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5737330281260823,
+        "raw_r_F_ipr": 0.9290603101890189,
+        "partial_T_ipr_given_k_k2": 0.6476349126192986
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5390621141332083,
+        "raw_r_F_ipr": 0.9317783620309248,
+        "partial_T_ipr_given_k_k2": 0.6213379760909178
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5438758749936299,
+        "raw_r_F_ipr": 0.9211840960471384,
+        "partial_T_ipr_given_k_k2": 0.6146939918065969
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5200289454882063,
+        "raw_r_F_ipr": 0.9237777257218767,
+        "partial_T_ipr_given_k_k2": 0.598513179063654
+      }
+    },
+    {
+      "topo_seed": 10,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.634209260789981,
+        "raw_r_F_ipr": 0.9294494901806263,
+        "partial_T_ipr_given_k_k2": 0.7028183701792268
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5888947819144299,
+        "raw_r_F_ipr": 0.9318705796690726,
+        "partial_T_ipr_given_k_k2": 0.6694781091516964
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.6100356813670605,
+        "raw_r_F_ipr": 0.9333822555629369,
+        "partial_T_ipr_given_k_k2": 0.6907727328909347
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5670168141337575,
+        "raw_r_F_ipr": 0.9347329564337518,
+        "partial_T_ipr_given_k_k2": 0.6574036234297855
+      }
+    },
+    {
+      "topo_seed": 11,
+      "c1_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.5534295878069194,
+        "raw_r_F_ipr": 0.9226901237985601,
+        "partial_T_ipr_given_k_k2": 0.6149972818097297
+      },
+      "c1_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.5270768610886046,
+        "raw_r_F_ipr": 0.9257764271041387,
+        "partial_T_ipr_given_k_k2": 0.5941370009734066
+      },
+      "bw_disorder_n120": {
+        "partial_F_ipr_given_k_k2": 0.493890385074264,
+        "raw_r_F_ipr": 0.9300570935008277,
+        "partial_T_ipr_given_k_k2": 0.5706729567266158
+      },
+      "bw_disorder_n150": {
+        "partial_F_ipr_given_k_k2": 0.45349497742137146,
+        "raw_r_F_ipr": 0.9310510780397013,
+        "partial_T_ipr_given_k_k2": 0.5386974097375433
+      }
+    }
+  ],
+  "wallclock_s": 1890.6823282241821
+}

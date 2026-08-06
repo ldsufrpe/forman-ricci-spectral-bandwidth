@@ -1,0 +1,33 @@
+### dR2(N) for SBM at W=20.0 — degree-matched (primary)
+  [matched] N=  500 n= 400  dR2=0.0026 CI[0.0000,0.0153]  p=2.07e-01  <k>=9.9  N<IPR>=87.17  (2.0 min)
+  [matched] N= 1000 n= 400  dR2=0.0094 CI[0.0004,0.0313]  p=1.28e-02  <k>=10.0  N<IPR>=125.13  (5.8 min)
+  [matched] N= 2000 n= 400  dR2=0.0016 CI[0.0000,0.0175]  p=3.43e-01  <k>=10.0  N<IPR>=170.04  (26.5 min)
+  [matched] N= 4000 n= 150  dR2=0.0001 CI[0.0000,0.0249]  p=8.70e-01  <k>=10.0  N<IPR>=222.49  (68.1 min)
+### unmatched, cheap sizes only (comparison with the archive)
+  [unmatch] N=  500 n= 400  dR2=0.0045 CI[0.0028,0.0068]  p=2.94e-18  <k>=9.6  N<IPR>=104.03  (1.7 min)
+  [unmatch] N= 1000 n= 400  dR2=0.0025 CI[0.0012,0.0043]  p=6.67e-05  <k>=18.6  N<IPR>=37.12  (5.2 min)
+
+wrote results/dr2_scaling.json  (109.4 min)
+	Command being timed: "../../../.venv/bin/python -u dr2_scaling.py"
+	User time (seconds): 42900.64
+	System time (seconds): 363.95
+	Percent of CPU this job got: 659%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:49:23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1350552
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 75876941
+	Voluntary context switches: 39954
+	Involuntary context switches: 6751356
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

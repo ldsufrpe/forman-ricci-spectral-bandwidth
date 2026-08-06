@@ -1,0 +1,16 @@
+
+=== Mix A  N=1000  n=1000 ===
+  Pearson: {'frc_vs_ipr': 0.368, 'clustering_vs_ipr': 0.19, 'degree_vs_ipr': -0.679, 'frc_vs_clustering': -0.553}
+  partial r(FRC,IPR | k,k2)     = +0.233
+  partial r(FRC,IPR | k,k2,C)   = +0.322
+  triangle ΔR² over degree-only = +0.027  (R²:0.653->0.680, F=85.5, p=1.4e-19)
+  identity max residual         = 7.11e-15
+
+=== Mix B  N=1000  n=1000 ===
+  Pearson: {'frc_vs_ipr': 0.671, 'clustering_vs_ipr': 0.947, 'degree_vs_ipr': 0.581, 'frc_vs_clustering': 0.613}
+  partial r(FRC,IPR | k,k2)     = +0.605
+  partial r(FRC,IPR | k,k2,C)   = -0.303
+  triangle ΔR² over degree-only = +0.176  (R²:0.511->0.687, F=561.1, p=9.8e-99)
+  identity max residual         = 5.68e-14
+
+wrote results/*_n1000.json

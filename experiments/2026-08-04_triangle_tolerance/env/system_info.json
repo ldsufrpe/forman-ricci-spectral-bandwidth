@@ -1,0 +1,8 @@
+{
+  "os": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "numpy": "2.4.2",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "git_commit": "bd07eca2236e614b33ad590e4570f009e2f7de51"
+}

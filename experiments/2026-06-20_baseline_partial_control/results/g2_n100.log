@@ -1,0 +1,25 @@
+WS transition (N=100):
+  WS p=0.0  r=-0.600 rho=-0.480 (n=1000)
+  WS p=0.02 r=-0.620 rho=-0.669 (n=1000)
+  WS p=0.05 r=+0.128 rho=+0.102 (n=1000)
+  WS p=0.1  r=+0.714 rho=+0.757 (n=1000)
+  WS p=0.2  r=+0.832 rho=+0.878 (n=1000)
+  WS p=0.3  r=+0.866 rho=+0.889 (n=1000)
+  WS p=0.5  r=+0.849 rho=+0.853 (n=1000)
+  WS p=0.7  r=+0.842 rho=+0.836 (n=1000)
+  WS p=1.0  r=+0.840 rho=+0.832 (n=1000)
+Disorder (N=100):
+  Erdős-Rényi  W=0.1   r=+0.772 rho=+0.760
+  Erdős-Rényi  W=0.5   r=+0.762 rho=+0.750
+  Erdős-Rényi  W=1.0   r=+0.834 rho=+0.816
+  Erdős-Rényi  W=2.0   r=+0.895 rho=+0.896
+  Erdős-Rényi  W=5.0   r=+0.924 rho=+0.942
+  Erdős-Rényi  W=10.0  r=+0.925 rho=+0.965
+  Caveman      W=0.1   r=+0.828 rho=+0.971
+  Caveman      W=0.5   r=+0.824 rho=+0.964
+  Caveman      W=1.0   r=+0.828 rho=+0.959
+  Caveman      W=2.0   r=+0.866 rho=+0.952
+  Caveman      W=5.0   r=+0.360 rho=+0.209
+  Caveman      W=10.0  r=-0.654 rho=-0.759
+
+wrote ws_results_seeded_n100.json + disorder_results_seeded_n100.json (arrays + r + rho)

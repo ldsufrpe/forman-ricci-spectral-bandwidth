@@ -1,0 +1,312 @@
+block,addresses,campaign,graph_class,graph_class_label,N,W,n_graphs,n_design_points,design_key,draw_index,quantity,estimate,sd,ci_low,ci_high,ci_method,n_eff,ci_inflation,t_stat,p_value,source_file
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,r_F_ipr,0.8438281795862012,,0.8289539821945634,0.8582910427985504,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,r_F_ipr,0.8438281795862012,,0.8285739711396052,0.858813283160511,cluster_bootstrap_design,941.2161782870276,1.0307546631579094,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,rho_F_ipr,0.8412304692304694,,0.8153699876699878,0.8627256032256032,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,rho_F_ipr,0.8412304692304694,,0.815740161040161,0.8627174189174188,cluster_bootstrap_design,1016.1729889459024,0.9920102890878224,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,-0.13847943760752784,,-0.20272239803820338,-0.07266270469197102,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,-0.13847943760752784,,-0.20532498374815625,-0.06885763034085864,cluster_bootstrap_design,908.2970699126455,1.0492670703444409,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.20127967635157692,,-0.26965921137444443,-0.13133131706219925,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.20127967635157692,,-0.27069364852694694,-0.12953815321145035,cluster_bootstrap_design,960.3376403512033,1.0204412928954787,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,dR2_triangle,0.0011394277290207588,,0.00010292356674199421,0.003413973813863782,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,ER,Erdos-Renyi,100,,1000,1000,continuous,,dR2_triangle,0.0011394277290207588,,0.00010159104658822859,0.00336044160805478,cluster_bootstrap_design,1032.292213023522,0.9842347044716061,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,r_F_ipr,0.8240472103728266,,0.8125080500031849,0.836654595987638,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,r_F_ipr,0.8240472103728266,,0.8116833022438468,0.8369104863195815,cluster_bootstrap_design,916.1624346451758,1.0447533196664007,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,rho_F_ipr,0.9923818043818045,,0.9908022665022665,0.9933805455805456,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,rho_F_ipr,0.9923818043818045,,0.9907551790551791,0.9934377226377227,cluster_bootstrap_design,923.7751511598482,1.0404395727145996,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,-0.08641818578097439,,-0.1439114135894371,-0.024101011219491358,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,-0.08641818578097439,,-0.14743539217643967,-0.026139952690587196,cluster_bootstrap_design,975.6636133545752,1.0123948929853461,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.09172044607199112,,-0.14981198329357812,-0.028010781148775966,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.09172044607199112,,-0.15193076270306796,-0.03125842120360743,cluster_bootstrap_design,1018.7970290583884,0.9907319416765724,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,dR2_triangle,9.914691712642476e-05,,2.1225189863471883e-07,0.0007262728293542932,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,ER,Erdos-Renyi,1000,,1000,1000,continuous,,dR2_triangle,9.914691712642476e-05,,2.5068186751131537e-07,0.0007246481663432222,cluster_bootstrap_design,1004.5969294605167,0.997709429444888,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,r_F_ipr,0.7648729542139295,,0.7349120924577663,0.7926115915637933,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,r_F_ipr,0.7648729542139295,,0.4959017983616711,0.8620128580533089,cluster_bootstrap_design,24.83810101869311,6.345134106257702,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,rho_F_ipr,0.8792212232212233,,0.8645460086460087,0.8912299640299639,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,rho_F_ipr,0.8792212232212233,,0.39170472284647523,0.8663504469329751,cluster_bootstrap_design,3.160539817056445,17.78768242027192,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2,-0.05226137393694394,,-0.1646568205537999,0.05700541908413041,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2,-0.05226137393694394,,-0.428953283731811,0.09027818872592032,cluster_bootstrap_design,182.24743157235713,2.3424444023748,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2_C,-0.006601087259941877,,-0.11305316219744843,0.1018559083566099,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2_C,-0.006601087259941877,,-0.3294707176325641,0.10946559610665219,cluster_bootstrap_design,239.72121364158056,2.0424280492563294,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,dR2_triangle,0.008103198783752985,,0.005028384083674153,0.012030113476597862,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,BA,Barabasi-Albert,100,,1000,6,degree,,dR2_triangle,0.008103198783752985,,1.0599270618749657e-05,0.017972371296258175,cluster_bootstrap_design,151.9540514518653,2.565333650825248,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,r_F_ipr,0.7898491559443886,,0.7733608909737467,0.805635634801579,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,r_F_ipr,0.7898491559443886,,0.6748205209468601,0.936388657143901,cluster_bootstrap_design,15.22495199832565,8.104421760629954,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,rho_F_ipr,0.9132103092103092,,0.9022898824898825,0.9213553881553881,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,rho_F_ipr,0.9132103092103092,,0.3998805783144616,0.8930532674991691,cluster_bootstrap_design,1.494509293680089,25.867275583305627,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,partial_r_F_ipr_given_k_k2,0.26037206394030726,,0.18881170250192303,0.32994381965891323,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,partial_r_F_ipr_given_k_k2,0.26037206394030726,,-0.3033288319170812,0.5809313992241393,cluster_bootstrap_design,25.47367045781732,6.265478396796115,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,partial_r_F_ipr_given_k_k2_C,0.22439322509604973,,0.14346269255725858,0.30882648068076535,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,partial_r_F_ipr_given_k_k2_C,0.22439322509604973,,-0.20310605502505463,0.5031772181895512,cluster_bootstrap_design,54.81797428933599,4.2710878919095485,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,dR2_triangle,0.0071997878287891615,,0.0042361571974894015,0.010750756792960019,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,BA,Barabasi-Albert,1000,,1000,6,degree,,dR2_triangle,0.0071997878287891615,,2.5391397902030377e-06,0.01848847673802142,cluster_bootstrap_design,124.19167672951556,2.837616852321034,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,r_F_ipr,0.6652760054058026,,0.6295035883316137,0.696742656151054,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,r_F_ipr,0.6652760054058026,,0.6311748948484629,0.6986363011287353,cluster_bootstrap_design,993.419287177389,1.0033066856522928,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,rho_F_ipr,0.6220632940632941,,0.5798405261405263,0.6595148404148403,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,rho_F_ipr,0.6220632940632941,,0.5810578718578719,0.6611223446223448,cluster_bootstrap_design,990.2776388815961,1.0048969168258604,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,0.5513047633090798,,0.5004737203181442,0.5950448731928158,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,0.5513047633090798,,0.5039950505695802,0.59599341062715,cluster_bootstrap_design,1056.7133525319264,0.9727951628070844,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.15708446831306405,,-0.21849207254232975,-0.09309690828161858,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.15708446831306405,,-0.21900115857482225,-0.09323149611350078,cluster_bootstrap_design,994.0535637806003,1.0029865442006334,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,dR2_triangle,0.21348399658827488,,0.1703176555256763,0.2579997870700021,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,SBM,SBM,100,,1000,1000,continuous,,dR2_triangle,0.21348399658827488,,0.17077435305573413,0.25669689047537364,cluster_bootstrap_design,1041.377068314829,0.9799321242116843,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,r_F_ipr,0.9214326221127125,,0.9148992182442052,0.9278789824959863,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,r_F_ipr,0.9214326221127125,,0.91481999550581,0.9279755398653504,cluster_bootstrap_design,973.4551844219457,1.0135426271501962,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,rho_F_ipr,0.9696874416874418,,0.9644662694662696,0.9736334176334176,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,rho_F_ipr,0.9696874416874418,,0.9644892206892206,0.9736844260844262,cluster_bootstrap_design,993.9067325852162,1.0030606277487792,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,0.5337357225983084,,0.4827249826367619,0.5823533601061461,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2,0.5337357225983084,,0.48277561364400573,0.5807530805297221,cluster_bootstrap_design,1033.9837204665466,0.9834293137597747,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.5312104574655653,,-0.5761188461293567,-0.4851907046064048,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,partial_r_F_ipr_given_k_k2_C,-0.5312104574655653,,-0.5769503654943352,-0.48564279447090986,cluster_bootstrap_design,991.7062487866557,1.0041728500563014,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,dR2_triangle,0.030559112693637425,,0.023438014038570106,0.03894087051930682,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,SBM,SBM,1000,,1000,1000,continuous,,dR2_triangle,0.030559112693637425,,0.02350336305012123,0.039337028240773016,cluster_bootstrap_design,958.651019184082,1.021338564949377,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,r_F_ipr,0.8206038038851586,,0.8115662437460155,0.8296491065622182,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,r_F_ipr,0.8206038038851586,,0.7404700086383299,0.9907418714104859,cluster_bootstrap_design,5.220478638240808,13.840278794124645,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,rho_F_ipr,0.9472199392199393,,0.9371466722466724,0.9527174201174201,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,rho_F_ipr,0.9472199392199393,,0.6024149382075564,0.9453140843965111,cluster_bootstrap_design,2.0619880185552213,22.02200877153422,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2,0.9259195209132213,,0.916006911541169,0.9347114319169539,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2,0.9259195209132213,,-9.652818908773009e-14,0.9462454570778392,cluster_bootstrap_design,0.3907378998628014,50.589132363049174,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2_C,0.5465123816394876,,0.5060405952239012,0.5858821961897729,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,partial_r_F_ipr_given_k_k2_C,0.5465123816394876,,-2.3386745014522536e-13,0.5982050694523061,cluster_bootstrap_design,17.81387068134351,7.492398226185907,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,dR2_triangle,0.05958629165961826,,0.052011219513105625,0.06737364917994924,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,Caveman,Caveman,100,,1000,6,degree,,dR2_triangle,0.05958629165961826,,0.0,0.10106100916313476,cluster_bootstrap_design,23.107478300311588,6.578452195049096,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,Caveman,Caveman,1000,,1000,13,degree,,r_F_ipr,0.5157787551501547,,0.5001199711974585,0.5326250361090937,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,Caveman,Caveman,1000,,1000,13,degree,,r_F_ipr,0.5157787551501547,,0.412587218224307,0.7684140626405002,cluster_bootstrap_design,8.344967640268708,10.946812300898529,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,Caveman,Caveman,1000,,1000,13,degree,,rho_F_ipr,0.9706328986328986,,0.9617281844281845,0.9753092508092508,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,Caveman,Caveman,1000,,1000,13,degree,,rho_F_ipr,0.9706328986328986,,0.849433351130709,0.9757839695868504,cluster_bootstrap_design,11.553484867222984,9.303438692582368,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,r_F_ipr,0.7976285762818018,,0.7791877766812247,0.8158484653760483,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,r_F_ipr,0.7976285762818018,,0.6835379120252444,0.8196157834755958,cluster_bootstrap_design,72.58154753378582,3.7118198346766347,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,rho_F_ipr,0.852888000888001,,0.8321315984315986,0.870588284088284,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,rho_F_ipr,0.852888000888001,,0.6943494739241656,0.8622587970713269,cluster_bootstrap_design,52.45586860487101,4.366193297210761,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,partial_r_F_ipr_given_k_k2,0.6085119038701688,,0.5791574404560651,0.6403360719310602,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,partial_r_F_ipr_given_k_k2,0.6085119038701688,,0.3189955341366493,0.6085119038701691,cluster_bootstrap_design,44.6532698579862,4.7323119650339125,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,partial_r_F_ipr_given_k_k2_C,-0.3177540085932742,,-0.3717435371200534,-0.2578912877703079,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,partial_r_F_ipr_given_k_k2_C,-0.3177540085932742,,-0.31775400859327435,0.04209231122735719,cluster_bootstrap_design,100.1034624907751,3.1606430428546983,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,dR2_triangle,0.14885262782663145,,0.13055591979044362,0.16852963139953492,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n100,WS,Watts-Strogatz,100,,1000,3,degree,,dR2_triangle,0.14885262782663145,,0.02559484113668098,0.2582264431947362,cluster_bootstrap_design,26.645794402065675,6.126122314637287,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,WS,Watts-Strogatz,1000,,1000,3,degree,,r_F_ipr,0.8599458010151473,,0.8514913015240713,0.8696564837431116,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,WS,Watts-Strogatz,1000,,1000,3,degree,,r_F_ipr,0.8599458010151473,,0.8557177815891015,0.9825065523993807,cluster_bootstrap_design,20.526643254905636,6.979768729067984,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,WS,Watts-Strogatz,1000,,1000,3,degree,,rho_F_ipr,0.9786764466764468,,0.9735393237393236,0.9825471075471077,iid_bootstrap,,,,,design_bootstrap.json
+design_bootstrap,R-B1,withinclass_n1000,WS,Watts-Strogatz,1000,,1000,3,degree,,rho_F_ipr,0.9786764466764468,,0.9702224976927871,0.9821232678830296,cluster_bootstrap_design,572.9091664469024,1.3211651660598693,,,design_bootstrap.json
+collinearity,R-C5,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,120,,,VIF_k,12877.20027824897,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,120,,,VIF_k2,133.5279806132451,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,120,,,VIF_B,10722.10116411485,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,120,,,condition_number_kappa,879.8254450650415,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,ER,Erdos-Renyi,1000,,120,120,,,corr_F_B,-0.9999523851790948,,,,,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,0.5,120,120,,,partial_r_T_ipr_given_k_k2_B,-0.015044396769645503,,-0.17314406178434033,0.1432514491072847,iid_bootstrap,,,-0.1613514424166921,0.8720997334274931,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,0.5,120,120,,,partial_r_T_ipr_given_k_k2_B,-0.015044396769645503,,-0.16550911726959414,0.14087079709918798,cluster_bootstrap_design,,,-0.1613514424166921,0.8720997334274931,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,0.5,120,120,,,partial_r_T_ipr_given_k_k2,-0.018173604047393294,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,ER,Erdos-Renyi,1000,0.5,120,120,,,mean_ipr,0.0032514106809195605,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,4.0,120,120,,,partial_r_T_ipr_given_k_k2_B,-0.047136742624202886,,-0.19635877432013643,0.10442969772572906,iid_bootstrap,,,-0.5060477495461042,0.6137918367781765,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,4.0,120,120,,,partial_r_T_ipr_given_k_k2_B,-0.047136742624202886,,-0.18911410037386273,0.0954723503440934,cluster_bootstrap_design,,,-0.5060477495461042,0.6137918367781765,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,4.0,120,120,,,partial_r_T_ipr_given_k_k2,-0.05167455210439771,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,ER,Erdos-Renyi,1000,4.0,120,120,,,mean_ipr,0.004807527479597036,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,20.0,120,120,,,partial_r_T_ipr_given_k_k2_B,-0.04926654621148705,,-0.21057028598205732,0.11097282307974736,iid_bootstrap,,,-0.5289671917468509,0.5978477190989615,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,20.0,120,120,,,partial_r_T_ipr_given_k_k2_B,-0.04926654621148705,,-0.2104977682559889,0.10928075125075952,cluster_bootstrap_design,,,-0.5289671917468509,0.5978477190989615,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,ER,Erdos-Renyi,1000,20.0,120,120,,,partial_r_T_ipr_given_k_k2,-0.0548813227513448,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,ER,Erdos-Renyi,1000,20.0,120,120,,,mean_ipr,0.07731978941016544,,,,none,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,6,,,VIF_k,74.959083315082,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,6,,,VIF_k2,53.57305468689171,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,6,,,VIF_B,38.75691211353506,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,6,,,condition_number_kappa,73.96835972239863,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,BA,Barabasi-Albert,1000,,120,6,,,corr_F_B,-0.9954315532933091,,,,,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,0.5,120,6,,,partial_r_T_ipr_given_k_k2_B,-0.13702427250909077,,-0.2866674789195799,0.02725841739263281,iid_bootstrap,,,-1.4834136361149528,0.140700062713213,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,0.5,120,6,,,partial_r_T_ipr_given_k_k2_B,-0.13702427250909077,,-0.3958499860952887,0.010447735462756926,cluster_bootstrap_design,,,-1.4834136361149528,0.140700062713213,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,0.5,120,6,,,partial_r_T_ipr_given_k_k2,-0.25445117080680923,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,BA,Barabasi-Albert,1000,0.5,120,6,,,mean_ipr,0.006053207673377401,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,4.0,120,6,,,partial_r_T_ipr_given_k_k2_B,-0.12528235842943944,,-0.28757742145291665,0.049019084305777796,iid_bootstrap,,,-1.354172975542266,0.17833619077741994,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,4.0,120,6,,,partial_r_T_ipr_given_k_k2_B,-0.12528235842943944,,-0.3796294311655222,0.030750690713536064,cluster_bootstrap_design,,,-1.354172975542266,0.17833619077741994,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,4.0,120,6,,,partial_r_T_ipr_given_k_k2,-0.2697763700542272,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,BA,Barabasi-Albert,1000,4.0,120,6,,,mean_ipr,0.011348705542373853,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,20.0,120,6,,,partial_r_T_ipr_given_k_k2_B,-0.1812827249337626,,-0.3500963895699991,-0.0037252961280485296,iid_bootstrap,,,-1.9767941049273294,0.05045827322953021,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,20.0,120,6,,,partial_r_T_ipr_given_k_k2_B,-0.1812827249337626,,-0.36095529342242183,0.09136542030833318,cluster_bootstrap_design,,,-1.9767941049273294,0.05045827322953021,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,BA,Barabasi-Albert,1000,20.0,120,6,,,partial_r_T_ipr_given_k_k2,-0.3929907642123248,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,BA,Barabasi-Albert,1000,20.0,120,6,,,mean_ipr,0.19355510767435416,,,,none,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,SBM,SBM,1000,,120,120,,,VIF_k,2343.3486297713926,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,SBM,SBM,1000,,120,120,,,VIF_k2,80.82981260049299,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,SBM,SBM,1000,,120,120,,,VIF_B,1926.9724188357218,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,SBM,SBM,1000,,120,120,,,condition_number_kappa,676.7825704353376,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,SBM,SBM,1000,,120,120,,,corr_F_B,-0.9982855922817445,,,,,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,0.5,120,120,,,partial_r_T_ipr_given_k_k2_B,0.6736514239614837,,0.5537360397537717,0.7911939775927773,iid_bootstrap,,,9.774865393755501,8.615664869522651e-17,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,0.5,120,120,,,partial_r_T_ipr_given_k_k2_B,0.6736514239614837,,0.5476667686781933,0.7856283474685272,cluster_bootstrap_design,,,9.774865393755501,8.615664869522651e-17,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,0.5,120,120,,,partial_r_T_ipr_given_k_k2,0.636561610912768,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,SBM,SBM,1000,0.5,120,120,,,mean_ipr,0.003181352379069939,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,4.0,120,120,,,partial_r_T_ipr_given_k_k2_B,0.4219533602814782,,0.2921477457563308,0.638631894103017,iid_bootstrap,,,4.991019349657038,2.1549049077483833e-06,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,4.0,120,120,,,partial_r_T_ipr_given_k_k2_B,0.4219533602814782,,0.2895825295363033,0.6338106928153118,cluster_bootstrap_design,,,4.991019349657038,2.1549049077483833e-06,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,4.0,120,120,,,partial_r_T_ipr_given_k_k2,0.44089766001525904,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,SBM,SBM,1000,4.0,120,120,,,mean_ipr,0.004241985112729853,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,20.0,120,120,,,partial_r_T_ipr_given_k_k2_B,0.1102392731068692,,-0.00659431271254207,0.259102890152741,iid_bootstrap,,,1.1894340089865403,0.23671893363161872,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,20.0,120,120,,,partial_r_T_ipr_given_k_k2_B,0.1102392731068692,,-0.008469687619534453,0.25932394853135227,cluster_bootstrap_design,,,1.1894340089865403,0.23671893363161872,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,SBM,SBM,1000,20.0,120,120,,,partial_r_T_ipr_given_k_k2,0.17974113809761424,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,SBM,SBM,1000,20.0,120,120,,,mean_ipr,0.03799545953944293,,,,none,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,Caveman,Caveman,1000,,120,13,,,VIF_k,148893489.86405224,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,Caveman,Caveman,1000,,120,13,,,VIF_k2,11.734847897887665,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,Caveman,Caveman,1000,,120,13,,,VIF_B,148847906.08483276,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,Caveman,Caveman,1000,,120,13,,,condition_number_kappa,38429.74218676683,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,Caveman,Caveman,1000,,120,13,,,corr_F_B,0.9999733088766298,,,,,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,0.5,120,13,,,partial_r_T_ipr_given_k_k2_B,0.9977514390940477,,0.9964383139254491,0.9984352277042289,iid_bootstrap,,,159.6423929969933,7.713635698657086e-137,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,0.5,120,13,,,partial_r_T_ipr_given_k_k2_B,0.9977514390940477,,0.7112766590113676,0.9984784209898663,cluster_bootstrap_design,,,159.6423929969933,7.713635698657086e-137,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,0.5,120,13,,,partial_r_T_ipr_given_k_k2,0.9896275776609242,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,Caveman,Caveman,1000,0.5,120,13,,,mean_ipr,0.3661388303120669,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,4.0,120,13,,,partial_r_T_ipr_given_k_k2_B,0.9472057493820543,,0.9176662269932186,0.9630873710289828,iid_bootstrap,,,31.68064457725662,1.2125247294513943e-58,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,4.0,120,13,,,partial_r_T_ipr_given_k_k2_B,0.9472057493820543,,0.32694937779356437,0.9576710266680982,cluster_bootstrap_design,,,31.68064457725662,1.2125247294513943e-58,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,4.0,120,13,,,partial_r_T_ipr_given_k_k2,0.7871457334473986,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,Caveman,Caveman,1000,4.0,120,13,,,mean_ipr,0.39665102862570184,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,20.0,120,13,,,partial_r_T_ipr_given_k_k2_B,-0.993623239287845,,-0.9954044304740352,-0.9899158824686247,iid_bootstrap,,,-94.50375317064017,7.36820948133743e-111,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,20.0,120,13,,,partial_r_T_ipr_given_k_k2_B,-0.993623239287845,,-0.9973172981809388,-0.9013998644686273,cluster_bootstrap_design,,,-94.50375317064017,7.36820948133743e-111,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,Caveman,Caveman,1000,20.0,120,13,,,partial_r_T_ipr_given_k_k2,-0.9909320857530974,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,Caveman,Caveman,1000,20.0,120,13,,,mean_ipr,0.49944381604449345,,,,none,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,3,,,VIF_k,119.11890712209494,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,3,,,VIF_k2,113.51224572535122,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,3,,,VIF_B,48.461862647002725,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,3,,,condition_number_kappa,93.17025621706631,,,,,,,,,bandwidth_seeded.json
+collinearity,R-C5,bandwidth_control_seeded,WS,Watts-Strogatz,1000,,120,3,,,corr_F_B,-0.8840823501925933,,,,,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,0.5,120,3,,,partial_r_T_ipr_given_k_k2_B,-0.45915583651703834,,-0.5808009957204894,-0.30976495299186363,iid_bootstrap,,,-5.54270950072054,1.9197239821186232e-07,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,0.5,120,3,,,partial_r_T_ipr_given_k_k2_B,-0.45915583651703834,,-0.459155836517038,0.8114082728411184,cluster_bootstrap_design,,,-5.54270950072054,1.9197239821186232e-07,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,0.5,120,3,,,partial_r_T_ipr_given_k_k2,0.7178330321199299,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,WS,Watts-Strogatz,1000,0.5,120,3,,,mean_ipr,0.004044719989322942,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,4.0,120,3,,,partial_r_T_ipr_given_k_k2_B,-0.6561914205961511,,-0.7413899972017406,-0.5474380055621161,iid_bootstrap,,,-9.325365182328104,9.680621702869839e-16,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,4.0,120,3,,,partial_r_T_ipr_given_k_k2_B,-0.6561914205961511,,-0.656191420596151,0.6283687668161121,cluster_bootstrap_design,,,-9.325365182328104,9.680621702869839e-16,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,4.0,120,3,,,partial_r_T_ipr_given_k_k2,0.5347283248553245,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,WS,Watts-Strogatz,1000,4.0,120,3,,,mean_ipr,0.025097627673597012,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,20.0,120,3,,,partial_r_T_ipr_given_k_k2_B,0.7152523722828188,,0.6156608103400345,0.7979504222321447,iid_bootstrap,,,10.975243274096309,1.3122917626314703e-19,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,20.0,120,3,,,partial_r_T_ipr_given_k_k2_B,0.7152523722828188,,0.2967728861345736,0.7152523722828192,cluster_bootstrap_design,,,10.975243274096309,1.3122917626314703e-19,bandwidth_seeded.json
+table3_cell,R-B3,bandwidth_control_seeded,WS,Watts-Strogatz,1000,20.0,120,3,,,partial_r_T_ipr_given_k_k2,0.951269655241656,,,,none,,,,,bandwidth_seeded.json
+table3_cell,R-B10,bandwidth_control_seeded,WS,Watts-Strogatz,1000,20.0,120,3,,,mean_ipr,0.4814114543244758,,,,none,,,,,bandwidth_seeded.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),500,0.5,5,5,,,pearson_r_crossclass,0.9835914322539104,,0.7663926673495521,0.9989657083276525,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),500,0.5,5,5,,,spearman_rho_crossclass,0.3,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),1000,0.5,5,5,,,pearson_r_crossclass,0.9788815500224396,,0.7085003264486512,0.998665859195638,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),1000,0.5,5,5,,,spearman_rho_crossclass,0.49999999999999994,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),2000,0.5,5,5,,,pearson_r_crossclass,0.9462393728836219,,0.38732804174384233,0.9965504091676776,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),2000,0.5,5,5,,,spearman_rho_crossclass,0.8999999999999998,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),4000,0.5,5,5,,,pearson_r_crossclass,0.8188314698904298,,-0.22853473983446815,0.9876165363003561,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),4000,0.5,5,5,,,spearman_rho_crossclass,0.8999999999999998,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),500,4.0,5,5,,,pearson_r_crossclass,0.9860251811034655,,0.7977571280280383,0.9991201278674617,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),500,4.0,5,5,,,spearman_rho_crossclass,0.8999999999999998,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),1000,4.0,5,5,,,pearson_r_crossclass,0.9861323057319669,,0.7991614876522602,0.9991269166968484,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),1000,4.0,5,5,,,spearman_rho_crossclass,0.7,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),2000,4.0,5,5,,,pearson_r_crossclass,0.9533001735737399,,0.44693510058837854,0.9970136099107523,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),2000,4.0,5,5,,,spearman_rho_crossclass,0.9999999999999999,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),4000,4.0,5,5,,,pearson_r_crossclass,0.8318938109340906,,-0.18933655143010633,0.9885857608885096,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/unmatched,cross-class,cross-class (n=5 classes),4000,4.0,5,5,,,spearman_rho_crossclass,0.9999999999999999,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),500,0.5,5,5,,,pearson_r_crossclass,0.8609602575303466,,-0.08862663413731887,0.9906969311212571,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),500,0.5,5,5,,,spearman_rho_crossclass,0.39999999999999997,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),1000,0.5,5,5,,,pearson_r_crossclass,0.8127513912147065,,-0.2456910887988339,0.9871609576407653,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),1000,0.5,5,5,,,spearman_rho_crossclass,0.39999999999999997,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),2000,0.5,5,5,,,pearson_r_crossclass,0.7780906770324179,,-0.33228131773506986,0.9845084869434108,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),2000,0.5,5,5,,,spearman_rho_crossclass,0.3,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),4000,0.5,5,5,,,pearson_r_crossclass,0.7444527431964884,,-0.40156164249020115,0.9818406632397667,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),4000,0.5,5,5,,,spearman_rho_crossclass,0.3,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),500,4.0,5,5,,,pearson_r_crossclass,0.8607904942327533,,-0.08927717195327053,0.9906847794474941,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),500,4.0,5,5,,,spearman_rho_crossclass,0.39999999999999997,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),1000,4.0,5,5,,,pearson_r_crossclass,0.8126631209230648,,-0.24593537435445964,0.9871543226077184,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),1000,4.0,5,5,,,spearman_rho_crossclass,0.39999999999999997,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),2000,4.0,5,5,,,pearson_r_crossclass,0.7780959786528416,,-0.33226936478453245,0.9845089000144724,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),2000,4.0,5,5,,,spearman_rho_crossclass,0.3,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),4000,4.0,5,5,,,pearson_r_crossclass,0.744503240349564,,-0.4014666204240838,0.9818447397965986,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss/degree_matched,cross-class,cross-class (n=5 classes),4000,4.0,5,5,,,spearman_rho_crossclass,0.39999999999999997,,,,none,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,ER,Erdos-Renyi,,0.5,,,,,tau_ipr_vs_N,-1.129044453216012,,-1.190298779432428,-1.0714363565220288,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,ER,Erdos-Renyi,,4.0,,,,,tau_ipr_vs_N,-1.6134839384757007,,-1.7909758687871498,-1.3897132663244682,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,BA,Barabasi-Albert,,0.5,,,,,tau_ipr_vs_N,-0.8317596752898455,,-0.924032455550571,-0.7391012066612586,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,BA,Barabasi-Albert,,4.0,,,,,tau_ipr_vs_N,-0.8327248203309047,,-0.9995929844979239,-0.6747508068486012,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,SBM,SBM,,0.5,,,,,tau_ipr_vs_N,-1.0518342902441122,,-1.0588808556816272,-1.0455055726092461,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,SBM,SBM,,4.0,,,,,tau_ipr_vs_N,-1.2713439756265306,,-1.2999380573522046,-1.2449176858213684,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,Caveman,Caveman,,0.5,,,,,tau_ipr_vs_N,0.07261893830906233,,0.017328810446585467,0.13912188187484734,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,Caveman,Caveman,,4.0,,,,,tau_ipr_vs_N,0.01547305279543874,,-0.004553259471867273,0.035985759753471624,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,WS,Watts-Strogatz,,0.5,,,,,tau_ipr_vs_N,-0.9203127838378165,,-0.9580588470813161,-0.8776560435956734,iid_bootstrap,,,,,fss_panel.json
+fss_panel,R-C9,c2_fss,WS,Watts-Strogatz,,4.0,,,,,tau_ipr_vs_N,-0.37602058915460074,,-0.6712149534149651,-0.12706118261896931,iid_bootstrap,,,,,fss_panel.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,0,partial_r_F_ipr_given_k_k2,0.5743773985204346,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,0,partial_r_F_ipr_given_k_k2,0.5341328756084331,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,0,partial_r_F_ipr_given_k_k2,0.5571839052414804,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,0,partial_r_F_ipr_given_k_k2,0.5321614461282362,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,1,partial_r_F_ipr_given_k_k2,0.4744819488567284,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,1,partial_r_F_ipr_given_k_k2,0.45713704292766894,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,1,partial_r_F_ipr_given_k_k2,0.47504768136217446,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,1,partial_r_F_ipr_given_k_k2,0.46041006202891865,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,2,partial_r_F_ipr_given_k_k2,0.578851722686912,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,2,partial_r_F_ipr_given_k_k2,0.5660965128802663,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,2,partial_r_F_ipr_given_k_k2,0.599607714342098,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,2,partial_r_F_ipr_given_k_k2,0.5924629519300361,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,3,partial_r_F_ipr_given_k_k2,0.47173475753843214,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,3,partial_r_F_ipr_given_k_k2,0.4552133262020526,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,3,partial_r_F_ipr_given_k_k2,0.4727646658338488,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,3,partial_r_F_ipr_given_k_k2,0.4728871695051673,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,4,partial_r_F_ipr_given_k_k2,0.532641853991117,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,4,partial_r_F_ipr_given_k_k2,0.49399918675885146,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,4,partial_r_F_ipr_given_k_k2,0.5346576258913822,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,4,partial_r_F_ipr_given_k_k2,0.5065554264955725,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,5,partial_r_F_ipr_given_k_k2,0.5580117344091435,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,5,partial_r_F_ipr_given_k_k2,0.559113247157684,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,5,partial_r_F_ipr_given_k_k2,0.6483250004442741,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,5,partial_r_F_ipr_given_k_k2,0.60292119113253,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,6,partial_r_F_ipr_given_k_k2,0.5953707555462328,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,6,partial_r_F_ipr_given_k_k2,0.5594534391627837,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,6,partial_r_F_ipr_given_k_k2,0.6003283343594747,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,6,partial_r_F_ipr_given_k_k2,0.5640822359276229,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,7,partial_r_F_ipr_given_k_k2,0.6130407683161686,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,7,partial_r_F_ipr_given_k_k2,0.5562097193399632,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,7,partial_r_F_ipr_given_k_k2,0.6234381714520233,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,7,partial_r_F_ipr_given_k_k2,0.5632044388615821,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,8,partial_r_F_ipr_given_k_k2,0.6063139785115225,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,8,partial_r_F_ipr_given_k_k2,0.6021100609807513,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,8,partial_r_F_ipr_given_k_k2,0.6042338547878794,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,8,partial_r_F_ipr_given_k_k2,0.583143719536183,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,9,partial_r_F_ipr_given_k_k2,0.5737330281260823,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,9,partial_r_F_ipr_given_k_k2,0.5390621141332083,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,9,partial_r_F_ipr_given_k_k2,0.5438758749936299,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,9,partial_r_F_ipr_given_k_k2,0.5200289454882063,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,10,partial_r_F_ipr_given_k_k2,0.634209260789981,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,10,partial_r_F_ipr_given_k_k2,0.5888947819144299,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,10,partial_r_F_ipr_given_k_k2,0.6100356813670605,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,10,partial_r_F_ipr_given_k_k2,0.5670168141337575,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,11,partial_r_F_ipr_given_k_k2,0.5534295878069194,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,11,partial_r_F_ipr_given_k_k2,0.5270768610886046,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,11,partial_r_F_ipr_given_k_k2,0.493890385074264,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,11,partial_r_F_ipr_given_k_k2,0.45349497742137146,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n150,SBM,SBM,1000,0.5,150,,,,partial_r_F_ipr_given_k_k2,0.5365415973462248,0.04687100587536331,0.4552133262020526,0.6021100609807513,draw_min_max_range,,,,,topology_noise.json
+topology_noise,R-B9,c1_disorder_n120,SBM,SBM,1000,0.5,150,,,,partial_r_F_ipr_given_k_k2,0.5638497329249729,0.05062243662335602,0.47173475753843214,0.634209260789981,draw_min_max_range,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n150,SBM,SBM,1000,0.5,150,,,,partial_r_F_ipr_given_k_k2,0.534864114882432,0.052227851587211035,0.45349497742137146,0.60292119113253,draw_min_max_range,,,,,topology_noise.json
+topology_noise,R-B9,bw_disorder_n120,SBM,SBM,1000,0.5,150,,,,partial_r_F_ipr_given_k_k2,0.5636157412624659,0.059872370366267934,0.4727646658338488,0.6483250004442741,draw_min_max_range,,,,,topology_noise.json
+topology_noise,R-B9,published/fig4_c1_150graphs,SBM,SBM,1000,0.5,150,,,,partial_r_F_ipr_given_k_k2,0.44,,,,none,,,,,topology_noise.json
+topology_noise,R-B9,published/bandwidth_control_120graphs,SBM,SBM,1000,0.5,150,,,,partial_r_F_ipr_given_k_k2,0.6012,,,,none,,,,,topology_noise.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,dR2_triangle,0.0026053995099148963,,1.171121773915762e-05,0.015268794465238374,iid_bootstrap,,,1.6009803550843698,0.20650833730349238,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,R2_base,0.35295308523366276,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,R2_full,0.35555848474357765,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,mean_ipr,0.17434824613122177,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B10,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,N_times_mean_ipr,87.17412306561089,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,k_mean,9.946191324496382,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,500,20.0,400,400,,,frc_mean,-16.61776165052174,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,dR2_triangle,0.009403906047496413,,0.00038846988287324636,0.031338126209774456,iid_bootstrap,,,6.258203725120583,0.012764620871951576,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,R2_base,0.3955456676040343,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,R2_full,0.4049495736515307,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,mean_ipr,0.12512719856430737,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B10,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,N_times_mean_ipr,125.12719856430738,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,k_mean,9.962104579579579,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,1000,20.0,400,400,,,frc_mean,-17.282700307553174,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,dR2_triangle,0.0015979867459011698,,3.853462125649743e-06,0.01746307330518261,iid_bootstrap,,,0.9030891968661828,0.342534349541248,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,R2_base,0.29769298742059325,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,R2_full,0.2992909741664944,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,mean_ipr,0.08502249349539254,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B10,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,N_times_mean_ipr,170.04498699078508,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,k_mean,9.99120916561509,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,2000,20.0,400,400,,,frc_mean,-17.657833980175056,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,dR2_triangle,0.00011604136963783152,,5.1388788095713124e-06,0.024926867253466323,iid_bootstrap,,,0.027014586654854244,0.8696741766228008,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,R2_base,0.3727398093015565,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,R2_full,0.3728558506711943,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,mean_ipr,0.055622356922930126,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B10,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,N_times_mean_ipr,222.4894276917205,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,k_mean,9.997520244227724,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/matched,SBM,SBM,4000,20.0,150,150,,,frc_mean,-17.83098328743785,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,dR2_triangle,0.004521509948768432,,0.002808558488065149,0.006818585767055621,iid_bootstrap,,,83.81232538900522,2.9389887402114965e-18,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,R2_base,0.9741150696783709,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,R2_full,0.9786365796271393,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,mean_ipr,0.20806622271454217,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B10,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,N_times_mean_ipr,104.03311135727108,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,k_mean,9.562811982760957,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,500,20.0,400,400,,,frc_mean,-16.129618250638913,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,dR2_triangle,0.0025427561997080073,,0.0012414051319975168,0.004299196301675224,iid_bootstrap,,,16.246605190028962,6.670281753627946e-05,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,R2_base,0.9354792832782773,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,R2_full,0.9380220394779853,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,mean_ipr,0.03712472104258098,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B10,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,N_times_mean_ipr,37.12472104258098,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,k_mean,18.613435,,,,none,,,,,dr2_scaling.json
+dr2_scaling,R-B3,dr2_scaling/unmatched,SBM,SBM,1000,20.0,400,400,,,frc_mean,-33.40806678664773,,,,none,,,,,dr2_scaling.json

@@ -1,0 +1,140 @@
+{
+  "experiment_id": "2026-11-27_spec_curve_reanalysis",
+  "source": "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+  "source_sha256": "d253550a97cca91c333e7649a5e86592a7685f3db7febf8f52e0d80c6f023b11",
+  "source_commit": "95b8325",
+  "mode": "full",
+  "steps": {
+    "V4": {
+      "passed": true,
+      "n_checked": 82,
+      "mismatches": [],
+      "note": "ratio compared to +-0.01 (probe printed 2 decimals)"
+    },
+    "V5": {
+      "passed": true,
+      "flag_below": 1900,
+      "n_examined": 564,
+      "n_below_2000": 6,
+      "min_valid": 1786,
+      "flagged": [
+        "isolated_predictors.json/classes/Watts-Strogatz/perW/0.5/k/n_valid_clustered=1786",
+        "isolated_predictors.json/classes/Watts-Strogatz/perW/4.0/k/n_valid_clustered=1786",
+        "isolated_predictors.json/classes/Watts-Strogatz/perW/20.0/k/n_valid_clustered=1786"
+      ],
+      "note": "V5 never fails; flagged cells are reported in the README."
+    },
+    "V6": {
+      "passed": true,
+      "problems": [],
+      "rows": [
+        {
+          "class": "Erdős-Rényi",
+          "corr_logW_logB": 2.474012269262854e-17,
+          "a_from_W_means": 0.6805456866185164,
+          "b_from_graph_means": -1.1654479358838445,
+          "dev_a": 1.2212453270876722e-15,
+          "dev_b": 4.440892098500626e-16,
+          "var_logW": 2.2802443495808866,
+          "var_logB": 0.13494301015340138
+        },
+        {
+          "class": "Barabási-Albert",
+          "corr_logW_logB": -2.88665381921422e-18,
+          "a_from_W_means": 0.854223416166002,
+          "b_from_graph_means": -2.0555084967525334,
+          "dev_a": 2.220446049250313e-16,
+          "dev_b": 0.0,
+          "var_logW": 2.2802443495808866,
+          "var_logB": 0.045049209070714094
+        },
+        {
+          "class": "SBM",
+          "corr_logW_logB": -4.537732137737797e-18,
+          "a_from_W_means": 0.6172650922241394,
+          "b_from_graph_means": -1.0134959959651024,
+          "dev_a": 1.4432899320127035e-15,
+          "dev_b": 2.220446049250313e-16,
+          "var_logW": 2.2802443495808866,
+          "var_logB": 0.0324097992296844
+        },
+        {
+          "class": "Caveman",
+          "corr_logW_logB": 3.947337611234285e-18,
+          "a_from_W_means": 0.0910547138717468,
+          "b_from_graph_means": 0.05417258502041335,
+          "dev_a": 2.636779683484747e-16,
+          "dev_b": 1.249000902703301e-16,
+          "var_logW": 2.2802443495808866,
+          "var_logB": 1.5418708854533205
+        },
+        {
+          "class": "Watts-Strogatz",
+          "corr_logW_logB": 1.2835800688603043e-18,
+          "a_from_W_means": 1.2522654185224882,
+          "b_from_graph_means": -1.935551082558791,
+          "dev_a": 8.881784197001252e-16,
+          "dev_b": 1.3322676295501878e-15,
+          "var_logW": 2.2802443495808866,
+          "var_logB": 0.04786229690316514
+        }
+      ]
+    },
+    "V8": {
+      "passed": true,
+      "problems": [],
+      "n_problems": 0,
+      "rows_per_block": {
+        "spec_curve": 315,
+        "spec_curve_summary": 30,
+        "F_vs_B": 10,
+        "isolated_predictor": 300,
+        "wb_scaling": 110,
+        "sbm_regen_check": 6,
+        "modularity": 157
+      }
+    }
+  },
+  "passed": true,
+  "run_record": {
+    "run_id": null,
+    "script": "code/verify.py",
+    "timestamp_start": "2026-11-27T14:27:39-03:00",
+    "timestamp_end": "2026-11-27T14:27:39-03:00",
+    "wallclock_seconds": 0.056,
+    "peak_memory_mb": 108.4,
+    "status": "success",
+    "seed": {
+      "iid": 20260620,
+      "clustered": 20260621
+    },
+    "parameters": {
+      "steps": [
+        "V4",
+        "V5",
+        "V6",
+        "V8"
+      ],
+      "B_bootstrap": 2000,
+      "tolerances": {
+        "point": 1e-10,
+        "ci": 1e-09,
+        "span": 1e-08,
+        "probe": 0.001
+      }
+    },
+    "inputs": {
+      "data_files": [
+        "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "results/verification.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "notes": "post-analysis verification"
+  }
+}

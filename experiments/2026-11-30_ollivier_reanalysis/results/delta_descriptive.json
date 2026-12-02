@@ -1,0 +1,145 @@
+{
+  "experiment_id": "2026-11-30_ollivier_reanalysis",
+  "addresses": [
+    "R3-1"
+  ],
+  "source": "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+  "source_sha256": "d253550a97cca91c333e7649a5e86592a7685f3db7febf8f52e0d80c6f023b11",
+  "B_bootstrap": 2000,
+  "seeds": {
+    "iid": 20260620,
+    "clustered": 20260621
+  },
+  "imported": {
+    "file": "experiments/2026-11-27_spec_curve_reanalysis/code/common.py",
+    "sha256": "84e184a21ef9a1254c84141d6c2b213c02471777c255399ff56709c5f8df342e",
+    "commit": "3885947"
+  },
+  "item": "(e) Delta = <kappa> - (2/<k> - 1), descriptive only (P3)",
+  "classes": {
+    "ER": {
+      "delta_min": 0.06895128794555117,
+      "delta_mean": 0.4983021481113345,
+      "delta_sd": 0.20499289369441537,
+      "delta_max": 0.7349654830058965,
+      "frac_edges_on_short_cycles_mean": 0.9702565662781778,
+      "edges_outside_short_cycles": 11125,
+      "max_dev_vs_archived_k": 1.1102230246251565e-16,
+      "r_delta_T": {
+        "r": 0.9072398278318241,
+        "R2": 0.8230841052043179,
+        "r_ci_iid": [
+          0.8933399999469219,
+          0.9235028055046042
+        ],
+        "r_ci_clustered": [
+          0.8924935004998169,
+          0.9228077782739249
+        ],
+        "R2_ci_iid": [
+          0.7980563555336087,
+          0.8528574318718445
+        ],
+        "R2_ci_clustered": [
+          0.7965446500630705,
+          0.8515741961216201
+        ],
+        "n_valid_iid": 2000,
+        "n_valid_clustered": 2000
+      }
+    },
+    "BA": {
+      "delta_min": 0.08362437168260617,
+      "delta_mean": 0.35305823731041647,
+      "delta_sd": 0.15577418452549086,
+      "delta_max": 0.5713103565322317,
+      "frac_edges_on_short_cycles_mean": 0.9487868297820777,
+      "edges_outside_short_cycles": 13400,
+      "max_dev_vs_archived_k": 1.6653345369377348e-16,
+      "r_delta_T": {
+        "r": 0.9721764449100184,
+        "R2": 0.9451270400378821,
+        "r_ci_iid": [
+          0.9677845349281207,
+          0.9771270053153013
+        ],
+        "r_ci_clustered": [
+          0.9611481404805196,
+          0.9921845149424137
+        ],
+        "R2_ci_iid": [
+          0.9366069060843751,
+          0.9547771845186018
+        ],
+        "R2_ci_clustered": [
+          0.9238057479491606,
+          0.9844301119244544
+        ],
+        "n_valid_iid": 2000,
+        "n_valid_clustered": 2000
+      }
+    },
+    "SBM": {
+      "delta_min": 0.31230281821013933,
+      "delta_mean": 0.586375603808884,
+      "delta_sd": 0.0911659828320166,
+      "delta_max": 0.7186467375224072,
+      "frac_edges_on_short_cycles_mean": 0.9998058008102966,
+      "edges_outside_short_cycles": 119,
+      "max_dev_vs_archived_k": 1.1102230246251565e-16,
+      "r_delta_T": {
+        "r": 0.8761983648986991,
+        "R2": 0.7677235746511538,
+        "r_ci_iid": [
+          0.8475476411163282,
+          0.9033822721937751
+        ],
+        "r_ci_clustered": [
+          0.8475789301913706,
+          0.9030384920439781
+        ],
+        "R2_ci_iid": [
+          0.718337005626998,
+          0.8160995304211267
+        ],
+        "R2_ci_clustered": [
+          0.71839004531969,
+          0.8154785182194889
+        ],
+        "n_valid_iid": 2000,
+        "n_valid_clustered": 2000
+      }
+    },
+    "WS": {
+      "delta_min": 0.09398442460317458,
+      "delta_mean": 0.3402297158917473,
+      "delta_sd": 0.1403265973926723,
+      "delta_max": 0.6806156340187591,
+      "frac_edges_on_short_cycles_mean": 0.7640493055555555,
+      "edges_outside_short_cycles": 70664,
+      "max_dev_vs_archived_k": 1.1102230246251565e-16,
+      "r_delta_T": {
+        "r": 0.9456443798189892,
+        "R2": 0.8942432930832407,
+        "r_ci_iid": [
+          0.9271550657011098,
+          0.9612780370946784
+        ],
+        "r_ci_clustered": [
+          0.9118950890803837,
+          0.9996189721396895
+        ],
+        "R2_ci_iid": [
+          0.8596165158773098,
+          0.9240554646152417
+        ],
+        "R2_ci_clustered": [
+          0.831552653488921,
+          0.9992380894616094
+        ],
+        "n_valid_iid": 2000,
+        "n_valid_clustered": 2000
+      }
+    }
+  }
+}

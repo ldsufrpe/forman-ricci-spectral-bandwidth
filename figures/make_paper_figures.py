@@ -12,7 +12,7 @@ Source of truth assembled from three experiments:
 NAMING CONTRACT (experiments/2026-08-04_figure_numbering_sizing): the index in each
 delivered filename is the number the compiled document PRINTS, and main-text figures
 (figure_N_) never share an index with supplementary ones (figure_SN_). Renaming a
-figure here without moving its \\includegraphics in main.tex/supp_body.tex breaks that
+figure here without moving its \\includegraphics in main.tex/supplementary.tex breaks that
 contract, which is the defect review note R-B21 raised.
 
 Outputs (figures/, drop-in):

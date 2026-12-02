@@ -1,0 +1,6 @@
+[V4 a=0.5] WS g000 21 edges max|dev|=6.66e-16
+[V5] ER: 13326 edges, 0 outside short cycles, mean frac_short=1.000
+[V5] BA: 5964 edges, 0 outside short cycles, mean frac_short=1.000
+[V5] SBM: 8635 edges, 0 outside short cycles, mean frac_short=1.000
+[V5] WS: 3000 edges, 852 outside short cycles, mean frac_short=0.716
+smoke V4 passed=True (21 edges, max 6.66e-16); V5 passed=True (30925 edges)

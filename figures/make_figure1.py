@@ -15,6 +15,15 @@ Rebuild Figure 1 (concept) for the 2026-FRC-IPR paper, fixing two referee defect
       localization); it is replaced by an open small-world graph whose <F> and
       <IPR> are both low. Strict monotonicity is asserted at run time.
 
+  (3) The bottom row no longer draws one giant blob per panel. Three things fed
+      it: the node area ran to 875 pt^2 inside panels of about 121 x 131 pt; the
+      state being drawn was always an exchange-antisymmetric TWIN-PAIR state
+      (IPR pinned near 1/2 by graph symmetry, not by geometry); and twins sit at
+      the same spring_layout point, so its two sites were drawn on top of each
+      other. Now the area runs 18 to 260 pt^2, coincident nodes are separated by
+      a deterministic post-pass, and the drawn state is the most localized one
+      that does not live on a twin pair.
+
 Style matches make_paper_figures.py (same directory):
   scienceplots 'science', Okabe-Ito palette, usetex=True. Because dvipng is
   absent we cannot raster a usetex PNG directly; we save a PDF and convert with
@@ -56,6 +65,7 @@ OK = {"black": "#000000", "orange": "#E69F00", "sky": "#56B4E9", "green": "#009E
 SEED = 20260620
 W = 0.5                # disorder strength (paper value)
 N_DISORDER = 80        # disorder realizations for the disorder-averaged <IPR>
+S_MIN, S_MAX = 18.0, 260.0   # bottom-row node area in pt^2 (see the node_sizes note)
 
 
 # --------------------------------------------------------------------------- #
@@ -116,6 +126,81 @@ def largest_connected(G):
     return G
 
 
+def twin_pairs(G):
+    """
+    Pairs of nodes with identical neighbourhoods -- false twins (u,v not adjacent,
+    N(u) = N(v)) and true twins (u,v adjacent, N(u)-{v} = N(v)-{u}).
+
+    Such a pair spans an exchange-antisymmetric vector (e_u - e_v)/sqrt(2) that the
+    adjacency matrix cannot couple to the rest of the graph, so weak diagonal
+    disorder leaves it confined to the two sites and its IPR pinned near 1/2. That
+    state is the argmax-IPR eigenstate of every one of our three examples, which
+    makes "the most localized eigenstate" a statement about graph symmetry rather
+    than about geometry -- the opposite of what this figure is for.
+    """
+    pairs = []
+    for key, need_edge in ((lambda n: frozenset(G[n]), False),
+                           (lambda n: frozenset(set(G[n]) | {n}), True)):
+        buckets = {}
+        for n in G:
+            buckets.setdefault(key(n), []).append(n)
+        for group in buckets.values():
+            for i in range(len(group)):
+                for j in range(i + 1, len(group)):
+                    if (not need_edge) or G.has_edge(group[i], group[j]):
+                        pairs.append((group[i], group[j]))
+    return pairs
+
+
+def representative_localized_state(G, first):
+    """
+    Index of the most localized eigenstate that is NOT a twin-pair state.
+
+    Returns argmax IPR over the eigenstates that put less than 90% of their weight
+    on any single twin pair, so the drawn state is localized by disorder on the
+    network rather than by an exchange symmetry of the graph.
+    """
+    vecs, iprs, nodes = first["vecs"], first["iprs"], first["nodes"]
+    at = {n: i for i, n in enumerate(nodes)}
+    pairs = twin_pairs(G)
+    keep = []
+    for s in range(vecs.shape[1]):
+        p = np.abs(vecs[:, s]) ** 2
+        if any(p[at[u]] + p[at[v]] > 0.90 for u, v in pairs):
+            continue
+        keep.append(s)
+    assert keep, "every eigenstate lives on a twin pair -- pick another example graph"
+    return int(keep[int(np.argmax(iprs[keep]))])
+
+
+def separate_coincident(pos, d_min=0.24, n_iter=60):
+    """
+    Push apart nodes the layout placed on top of each other, in place of nothing.
+
+    Twins feel identical spring forces, so spring_layout puts them at (almost) the
+    same point; two nodes drawn there overlap whatever their size. This is a
+    deterministic post-pass: while two nodes sit closer than d_min they are pushed
+    symmetrically apart, which leaves the rest of the layout as computed.
+    """
+    keys = list(pos)
+    P = np.array([pos[k] for k in keys], dtype=float)
+    for _ in range(n_iter):
+        moved = False
+        for i in range(len(keys)):
+            for j in range(i + 1, len(keys)):
+                delta = P[j] - P[i]
+                r = float(np.hypot(*delta))
+                if r < d_min:
+                    u = delta / r if r > 1e-9 else np.array([1.0, 0.0])
+                    shift = (d_min - r) / 2.0
+                    P[i] -= u * shift
+                    P[j] += u * shift
+                    moved = True
+        if not moved:
+            break
+    return {k: P[i] for i, k in enumerate(keys)}
+
+
 # --------------------------------------------------------------------------- #
 # The three example graphs (small, ~24 nodes, spanning negative -> positive <F>)
 # --------------------------------------------------------------------------- #
@@ -166,10 +251,10 @@ def main():
     for k, (G, label) in enumerate(examples):
         mF = mean_frc(G)
         mIPR, first = spectral_mean_ipr(G, seed=SEED + k)
-        # representative localized state = most-localized eigenstate of the
-        # first disorder realization (only its DENSITY is drawn; the annotated
-        # number is the spectral-mean <IPR> above).
-        loc = int(np.argmax(first["iprs"]))
+        # representative localized state = most-localized eigenstate of the first
+        # disorder realization that is not a twin-pair state (only its DENSITY is
+        # drawn; the annotated number is the spectral-mean <IPR> above).
+        loc = representative_localized_state(G, first)
         psi = first["vecs"][:, loc]
         probs = np.abs(psi) ** 2
         node_order = first["nodes"]
@@ -210,7 +295,7 @@ def main():
 
     for idx, r in enumerate(rows):
         G = r["G"]
-        pos = nx.spring_layout(G, seed=SEED)
+        pos = separate_coincident(nx.spring_layout(G, seed=SEED))
 
         # ----- top row: geometry (edges coloured by curvature) -----
         axt = axes[0, idx]
@@ -232,12 +317,21 @@ def main():
         idx_of = {n: i for i, n in enumerate(r["node_order"])}
         nodelist = list(G.nodes())
         p_for_node = np.array([probs[idx_of[n]] for n in nodelist])
-        node_sizes = 25 + (p_for_node / pmax) * 875.0
+        # Area from S_MIN to S_MAX. The panels are about 121 x 131 pt, so the old
+        # 875 pt^2 top (a 34 pt disc) covered a quarter of a panel and swallowed
+        # its neighbours; darkness already carries |psi|^2, and carries it in
+        # grayscale too, so size only has to rank the sites.
+        node_sizes = S_MIN + (p_for_node / pmax) * (S_MAX - S_MIN)
         node_cols = [sm_dens.to_rgba(p) for p in p_for_node]
         nx.draw_networkx_edges(G, pos, ax=axb, edge_color="0.6",
                                width=0.6, alpha=0.5)
-        nx.draw_networkx_nodes(G, pos, ax=axb, nodelist=nodelist,
-                               node_size=node_sizes, node_color=node_cols,
+        # smallest first, so a near-zero node never lands on top of the peak and
+        # reads as a hole punched in it
+        draw_order = np.argsort(p_for_node)
+        nx.draw_networkx_nodes(G, pos, ax=axb,
+                               nodelist=[nodelist[i] for i in draw_order],
+                               node_size=node_sizes[draw_order],
+                               node_color=[node_cols[i] for i in draw_order],
                                edgecolors="0.4", linewidths=0.3)
         axb.set_title(r"Localized state" "\n"
                       rf"$\langle\mathrm{{IPR}}\rangle = {r['mIPR']:.3f}$")

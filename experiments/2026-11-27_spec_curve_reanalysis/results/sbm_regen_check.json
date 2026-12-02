@@ -1,0 +1,25 @@
+{
+  "n_regenerated": 120,
+  "n_attempts": 120,
+  "n_rejected": 0,
+  "nodes_min": 1000,
+  "nodes_max": 1000,
+  "edges_min": 4826,
+  "edges_max": 13729,
+  "tolerances": {
+    "k_k2_T_relative": 1e-12,
+    "B_absolute": 1e-08
+  },
+  "max_rel_dev_F": 0.0,
+  "max_rel_dev_k": 0.0,
+  "max_rel_dev_k2": 0.0,
+  "max_rel_dev_T": 0.0,
+  "max_abs_dev_B": 0.0,
+  "reproduces": true,
+  "criterion": "k, k2, T to 1e-12 relative and B to 1e-8 absolute, graph by graph in order (F recorded, not part of the criterion)",
+  "experiment_id": "2026-11-27_spec_curve_reanalysis",
+  "source": "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+  "source_sha256": "d253550a97cca91c333e7649a5e86592a7685f3db7febf8f52e0d80c6f023b11",
+  "class": "SBM",
+  "call": "gen_graphs('SBM', 1000, 120, ci=2, matched=False, topo_seed=0)"
+}

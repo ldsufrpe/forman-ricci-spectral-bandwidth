@@ -1,0 +1,87 @@
+{
+  "source_sha256": "d253550a97cca91c333e7649a5e86592a7685f3db7febf8f52e0d80c6f023b11",
+  "classes": {
+    "ER": {
+      "graphs": 1,
+      "file_sha256_ok": true,
+      "canonical_sha256_ok": true,
+      "n_E_match_manifest": true,
+      "max_rel_dev": {
+        "F": 0.0,
+        "k": 0.0,
+        "k2": 0.0,
+        "T": 0.0
+      },
+      "passed": true
+    },
+    "BA": {
+      "graphs": 1,
+      "file_sha256_ok": true,
+      "canonical_sha256_ok": true,
+      "n_E_match_manifest": true,
+      "max_rel_dev": {
+        "F": 0.0,
+        "k": 0.0,
+        "k2": 0.0,
+        "T": 0.0
+      },
+      "passed": true
+    },
+    "SBM": {
+      "graphs": 1,
+      "file_sha256_ok": true,
+      "canonical_sha256_ok": true,
+      "n_E_match_manifest": true,
+      "max_rel_dev": {
+        "F": 0.0,
+        "k": 0.0,
+        "k2": 0.0,
+        "T": 0.0
+      },
+      "passed": true
+    },
+    "WS": {
+      "graphs": 1,
+      "file_sha256_ok": true,
+      "canonical_sha256_ok": true,
+      "n_E_match_manifest": true,
+      "max_rel_dev": {
+        "F": 0.0,
+        "k": 0.0,
+        "k2": 0.0,
+        "T": 0.0
+      },
+      "passed": true
+    }
+  },
+  "passed": true,
+  "items_examined": 4,
+  "criterion": "every graph rebuilt from the npz: n and E equal to the manifest, canonical edge sha256 equal, and <k>, <k2>, T, <F> equal to the archive (integer sums; max relative deviation reported, threshold 1e-12)",
+  "run_record": {
+    "run_id": null,
+    "script": "code/orc_compute.py --roundtrip",
+    "timestamp_start": "2026-11-30T14:37:02-03:00",
+    "timestamp_end": "2026-11-30T14:37:02-03:00",
+    "wallclock_seconds": 0.29,
+    "peak_memory_mb": 158.6,
+    "status": "success",
+    "seed": {},
+    "parameters": {
+      "root": "results/smoke"
+    },
+    "inputs": {
+      "data_files": [
+        "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "results/smoke/v2_roundtrip.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": ""
+  }
+}

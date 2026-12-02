@@ -1,0 +1,60 @@
+Requirement already satisfied: pip in ./env/.venv-orc/lib/python3.12/site-packages (24.0)
+Collecting pip
+  Using cached pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Using cached pip-26.3-py3-none-any.whl (2.0 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 24.0
+    Uninstalling pip-24.0:
+      Successfully uninstalled pip-24.0
+Successfully installed pip-26.3
+Collecting GraphRicciCurvature==0.6.1
+  Downloading graphriccicurvature-0.6.1-py3-none-any.whl.metadata (9.1 kB)
+Collecting networkx==3.6.1
+  Using cached networkx-3.6.1-py3-none-any.whl.metadata (6.8 kB)
+Collecting cython (from GraphRicciCurvature==0.6.1)
+  Downloading cython-3.3.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.0 kB)
+Collecting numpy (from GraphRicciCurvature==0.6.1)
+  Using cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy<=1.13.1 (from GraphRicciCurvature==0.6.1)
+  Using cached scipy-1.13.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (60 kB)
+Collecting pot>=0.8.0 (from GraphRicciCurvature==0.6.1)
+  Downloading pot-0.9.7.post1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (44 kB)
+Collecting packaging (from GraphRicciCurvature==0.6.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting networkit>=6.1 (from GraphRicciCurvature==0.6.1)
+  Downloading networkit-11.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (14 kB)
+Collecting python-louvain (from GraphRicciCurvature==0.6.1)
+  Downloading python-louvain-0.16.tar.gz (204 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting numpy (from GraphRicciCurvature==0.6.1)
+  Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting tabulate (from networkit>=6.1->GraphRicciCurvature==0.6.1)
+  Using cached tabulate-0.10.0-py3-none-any.whl.metadata (40 kB)
+Downloading graphriccicurvature-0.6.1-py3-none-any.whl (22 kB)
+Using cached networkx-3.6.1-py3-none-any.whl (2.1 MB)
+Using cached scipy-1.13.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (38.2 MB)
+Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 11.1 MB/s  0:00:01
+Downloading networkit-11.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (12.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.2/12.2 MB 5.1 MB/s  0:00:02
+Downloading pot-0.9.7.post1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (32.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 32.9/32.9 MB 9.3 MB/s  0:00:03
+Downloading cython-3.3.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 10.7 MB/s  0:00:00
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached tabulate-0.10.0-py3-none-any.whl (39 kB)
+Building wheels for collected packages: python-louvain
+  Building wheel for python-louvain (pyproject.toml): started
+  Building wheel for python-louvain (pyproject.toml): finished with status 'done'
+  Created wheel for python-louvain: filename=python_louvain-0.16-py3-none-any.whl size=9459 sha256=3626c6630bfaa07096465dcfe5fbd5c96639308a2942c07d969ca843a1118fd3
+  Stored in directory: <home>/.cache/pip/wheels/40/f1/e3/485b698c520fa0baee1d07897abc7b8d6479b7d199ce96f4af
+Successfully built python-louvain
+Installing collected packages: tabulate, packaging, numpy, networkx, cython, scipy, python-louvain, pot, networkit, GraphRicciCurvature
+
+Successfully installed GraphRicciCurvature-0.6.1 cython-3.3.2 networkit-11.3 networkx-3.6.1 numpy-2.2.6 packaging-26.4 pot-0.9.7.post1 python-louvain-0.16 scipy-1.13.1 tabulate-0.10.0

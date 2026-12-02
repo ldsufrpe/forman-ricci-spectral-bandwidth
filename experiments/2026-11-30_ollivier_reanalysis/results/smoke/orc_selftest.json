@@ -1,0 +1,275 @@
+{
+  "V-lib": {
+    "passed": true,
+    "items_examined": 13,
+    "checks": [
+      {
+        "convention": "missing weights set to 1.0",
+        "found": true
+      },
+      {
+        "convention": "neighbour weight base ** (-w ** exp_power)",
+        "found": true
+      },
+      {
+        "convention": "neighbour mass (1 - alpha) * w / sum",
+        "found": true
+      },
+      {
+        "convention": "alpha left at the node",
+        "found": true
+      },
+      {
+        "convention": "OTD branch uses exact transport",
+        "found": true
+      },
+      {
+        "convention": "exact transport is ot.emd2",
+        "found": true
+      },
+      {
+        "convention": "kappa = 1 - W / d",
+        "found": true
+      },
+      {
+        "convention": "all edges of G.edges() when no edge list",
+        "found": true
+      },
+      {
+        "convention": "fresh fork pool per call",
+        "found": true
+      },
+      {
+        "convention": "transport cost from all-pairs shortest paths",
+        "found": true
+      },
+      {
+        "convention": "edge length from all-pairs shortest paths",
+        "found": true
+      },
+      {
+        "convention": "nbr_topk default 3000",
+        "found": true
+      },
+      {
+        "convention": "version 0.6.1",
+        "found": true,
+        "value": "0.6.1"
+      }
+    ],
+    "module_file": "<workspace>/experiments/2026-11-30_ollivier_reanalysis/env/.venv-orc/lib/python3.12/site-packages/GraphRicciCurvature/OllivierRicci.py",
+    "module_sha256": "738b17aeef2cfd4496d86b2689246c8d4ce083056625fd7978a3a7eb74ae1f09",
+    "versions": {
+      "GraphRicciCurvature": "0.6.1",
+      "POT": "0.9.7.post1",
+      "networkit": "11.3",
+      "networkx": "3.6.1",
+      "numpy": "2.2.6",
+      "scipy": "1.13.1"
+    }
+  },
+  "V3": {
+    "passed": true,
+    "tolerance": 1e-12,
+    "graphs": 28,
+    "items_examined": 290,
+    "max_abs_dev": 3.885780586188048e-16,
+    "cases": [
+      {
+        "graph": "K3",
+        "edges": 3,
+        "expected": "3/4",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "K4",
+        "edges": 6,
+        "expected": "2/3",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "K5",
+        "edges": 10,
+        "expected": "5/8",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "K6",
+        "edges": 15,
+        "expected": "3/5",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "K7",
+        "edges": 21,
+        "expected": "7/12",
+        "max_abs_dev": 1.1102230246251565e-16
+      },
+      {
+        "graph": "K8",
+        "edges": 28,
+        "expected": "4/7",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "K9",
+        "edges": 36,
+        "expected": "9/16",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "K10",
+        "edges": 45,
+        "expected": "5/9",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C3",
+        "edges": 3,
+        "expected": "3/4",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C4",
+        "edges": 4,
+        "expected": "1/2",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C5",
+        "edges": 5,
+        "expected": "1/4",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C6",
+        "edges": 6,
+        "expected": "0",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C7",
+        "edges": 7,
+        "expected": "0",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C8",
+        "edges": 8,
+        "expected": "0",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C9",
+        "edges": 9,
+        "expected": "0",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "C10",
+        "edges": 10,
+        "expected": "0",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "star1",
+        "edges": 1,
+        "expected": "1",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "star2",
+        "edges": 2,
+        "expected": "1/2",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "star3",
+        "edges": 3,
+        "expected": "1/3",
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      {
+        "graph": "star4",
+        "edges": 4,
+        "expected": "1/4",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "star5",
+        "edges": 5,
+        "expected": "1/5",
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      {
+        "graph": "star6",
+        "edges": 6,
+        "expected": "1/6",
+        "max_abs_dev": 8.326672684688674e-17
+      },
+      {
+        "graph": "star7",
+        "edges": 7,
+        "expected": "1/7",
+        "max_abs_dev": 3.885780586188048e-16
+      },
+      {
+        "graph": "star8",
+        "edges": 8,
+        "expected": "1/8",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "star9",
+        "edges": 9,
+        "expected": "1/9",
+        "max_abs_dev": 5.551115123125783e-17
+      },
+      {
+        "graph": "star10",
+        "edges": 10,
+        "expected": "1/10",
+        "max_abs_dev": 8.326672684688674e-17
+      },
+      {
+        "graph": "path6",
+        "edges": 5,
+        "expected": "1/dx + 1/dy - 1",
+        "max_abs_dev": 0.0
+      },
+      {
+        "graph": "binary_tree_depth3",
+        "edges": 14,
+        "expected": "1/dx + 1/dy - 1",
+        "max_abs_dev": 1.6653345369377348e-16
+      }
+    ]
+  },
+  "passed": true,
+  "run_record": {
+    "run_id": null,
+    "script": "code/orc_compute.py --selftest",
+    "timestamp_start": "2026-11-30T14:36:59-03:00",
+    "timestamp_end": "2026-11-30T14:37:01-03:00",
+    "wallclock_seconds": 1.844,
+    "peak_memory_mb": 129.9,
+    "status": "success",
+    "seed": {},
+    "parameters": {
+      "alpha": 0.5,
+      "method": "OTD"
+    },
+    "inputs": {
+      "data_files": []
+    },
+    "outputs": {
+      "result_files": [
+        "results/smoke/orc_selftest.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": ""
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "experiment_id": "2026-11-30_ollivier_reanalysis",
+  "addresses": [
+    "R3-1"
+  ],
+  "source": "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+  "source_sha256": "d253550a97cca91c333e7649a5e86592a7685f3db7febf8f52e0d80c6f023b11",
+  "B_bootstrap": 2000,
+  "seeds": {
+    "iid": 20260620,
+    "clustered": 20260621
+  },
+  "imported": {
+    "file": "experiments/2026-11-27_spec_curve_reanalysis/code/common.py",
+    "sha256": "84e184a21ef9a1254c84141d6c2b213c02471777c255399ff56709c5f8df342e",
+    "commit": "3885947"
+  },
+  "passed": true,
+  "items_examined": 1752,
+  "max_abs_dev": 0.0,
+  "mismatches": [],
+  "what": "T in place of <kappa>: spec_curve.json (108 cells with tolerance, r, t, p, both intervals, valid counts, status; 12 labels) and isolated_predictors.json (60 cells, r(<F>,B)) of ER, BA, SBM, WS to 1e-12; S1 condition number against bandwidth_seeded.json kappa to 1e-9 relative",
+  "wallclock_s": 84.3
+}

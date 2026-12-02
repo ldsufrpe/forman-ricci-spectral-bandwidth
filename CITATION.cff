@@ -1,24 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this code, data, or its results, please cite the paper."
-title: "Reproducibility repository: Spectral Bandwidth Explains the Correlation between Mean Augmented Forman-Ricci Curvature and Localization on Complex Networks"
+title: "Reproducibility repository: Mean Augmented Forman-Ricci Curvature and Anderson Localization on Complex Networks: A Spectral-Bandwidth Diagnostic"
+repository-code: "https://github.com/ldsufrpe/forman-ricci-spectral-bandwidth"
 authors:
   - family-names: "da Silva"
     given-names: "L. D."
     affiliation: "Department of Mathematics, Federal Rural University of Pernambuco (UFRPE), Recife, Brazil"
   - family-names: "Santos"
     given-names: "F. A. N."
-    affiliation: "Dutch Institute for Emergent Phenomena (DIEP), Institute for Advanced Studies, University of Amsterdam, The Netherlands"
+    affiliation: "Dutch Institute for Emergent Phenomena (DIEP), Institute for Advanced Studies, University of Amsterdam, Amsterdam, The Netherlands"
   - family-names: "González"
     given-names: "Iván R. R."
-    affiliation: "Centro Multidisciplinario de Física, Universidad Mayor, Santiago, Chile"
+    affiliation: "School of Engineering, Faculty of Science, Engineering and Technology, Universidad Mayor, and Centro Multidisciplinario de Física, Universidad Mayor, Santiago, Chile"
   - family-names: "Barros de Souza"
     given-names: "D."
     affiliation: "Basque Center for Applied Mathematics (BCAM), Bilbao, Spain"
-# Descomente e preencha quando houver DOI (Zenodo) ou a referência final do paper:
+# The paper is under revision. Uncomment and complete once it is accepted
+# (and add the DOI if this repository is archived, e.g. on Zenodo):
 # doi: "10.xxxx/zenodo.xxxxxx"
 # preferred-citation:
 #   type: article
-#   title: "Spectral Bandwidth Explains the Correlation between Mean Augmented Forman-Ricci Curvature and Localization on Complex Networks"
+#   title: "Mean Augmented Forman-Ricci Curvature and Anderson Localization on Complex Networks: A Spectral-Bandwidth Diagnostic"
 #   authors:
 #     - family-names: "da Silva"
 #       given-names: "L. D."
@@ -28,5 +30,5 @@ authors:
 #       given-names: "Iván R. R."
 #     - family-names: "Barros de Souza"
 #       given-names: "D."
-#   journal: "Chaos, Solitons & Fractals"
+#   journal: "Physica A: Statistical Mechanics and its Applications"
 #   year: 2026

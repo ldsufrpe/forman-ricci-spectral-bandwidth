@@ -1,0 +1,5 @@
+V4: PASS  {"n_checked": 82}
+V5: PASS  {"n_examined": 564, "min_valid": 1786, "flagged": ["isolated_predictors.json/classes/Watts-Strogatz/perW/0.5/k/n_valid_clustered=1786", "isolated_predictors.json/classes/Watts-Strogatz/perW/4.0/k/n_valid_clustered=1786", "isolated_predictors.json/classes/Watts-Strogatz/perW/20.0/k/n_valid_clustered=1786"]}
+V6: PASS  {"problems": []}
+V8: PASS  {"problems": []}
+ALL PASS  (0.1 s)

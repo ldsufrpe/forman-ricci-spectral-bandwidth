@@ -1,0 +1,10 @@
+Cython==3.3.2
+GraphRicciCurvature==0.6.1
+networkit==11.3
+networkx==3.6.1
+numpy==2.2.6
+packaging==26.4
+POT==0.9.7.post1
+python-louvain==0.16
+scipy==1.13.1
+tabulate==0.10.0

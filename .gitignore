@@ -5,6 +5,9 @@
 # virtualenvs, e o padrão "env/" do template os apagaria também.)
 .venv/
 venv/
+# Second environment of experiments/2026-11-30_ollivier_reanalysis (scipy<=1.13.1),
+# rebuilt from that campaign's env/requirements_orc.txt.
+.venv-orc/
 __pycache__/
 *.pyc
 *.pyo

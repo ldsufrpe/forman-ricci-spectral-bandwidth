@@ -1,0 +1,1 @@
+wrote results/aggregate.csv (928 rows): {'spec_curve': 315, 'spec_curve_summary': 30, 'F_vs_B': 10, 'isolated_predictor': 300, 'wb_scaling': 110, 'sbm_regen_check': 6, 'modularity': 157}

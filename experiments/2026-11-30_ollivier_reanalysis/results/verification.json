@@ -1,0 +1,196 @@
+{
+  "experiment_id": "2026-11-30_ollivier_reanalysis",
+  "checks": {
+    "V0": {
+      "passed": true,
+      "items_examined": 4,
+      "checks": {
+        "bandwidth_seeded.json": true,
+        "modularity_sbm.json": true,
+        "common.py": true,
+        "four classes, 120 finite values per quantity": true
+      }
+    },
+    "V1": {
+      "passed": true,
+      "items_examined": 2520,
+      "per_class": {
+        "ER": {
+          "n_regenerated": 120,
+          "max_rel_dev_F": 0.0,
+          "max_rel_dev_k": 0.0,
+          "max_rel_dev_k2": 0.0,
+          "max_rel_dev_T": 0.0,
+          "max_abs_dev_B": 0.0,
+          "max_rel_dev_Q": null,
+          "reproduces": true
+        },
+        "BA": {
+          "n_regenerated": 120,
+          "max_rel_dev_F": 0.0,
+          "max_rel_dev_k": 0.0,
+          "max_rel_dev_k2": 0.0,
+          "max_rel_dev_T": 0.0,
+          "max_abs_dev_B": 0.0,
+          "max_rel_dev_Q": null,
+          "reproduces": true
+        },
+        "SBM": {
+          "n_regenerated": 120,
+          "max_rel_dev_F": 0.0,
+          "max_rel_dev_k": 0.0,
+          "max_rel_dev_k2": 0.0,
+          "max_rel_dev_T": 0.0,
+          "max_abs_dev_B": 0.0,
+          "max_rel_dev_Q": 0.0,
+          "reproduces": true
+        },
+        "WS": {
+          "n_regenerated": 120,
+          "max_rel_dev_F": 0.0,
+          "max_rel_dev_k": 0.0,
+          "max_rel_dev_k2": 0.0,
+          "max_rel_dev_T": 0.0,
+          "max_abs_dev_B": 0.0,
+          "max_rel_dev_Q": null,
+          "reproduces": true
+        }
+      }
+    },
+    "V2": {
+      "passed": true,
+      "items_examined": 480
+    },
+    "V-lib": {
+      "passed": true,
+      "items_examined": 13,
+      "versions": {
+        "GraphRicciCurvature": "0.6.1",
+        "POT": "0.9.7.post1",
+        "networkit": "11.3",
+        "networkx": "3.6.1",
+        "numpy": "2.2.6",
+        "scipy": "1.13.1"
+      }
+    },
+    "V3": {
+      "passed": true,
+      "items_examined": 290,
+      "graphs": 28,
+      "max_abs_dev": 3.885780586188048e-16
+    },
+    "V4": {
+      "passed": true,
+      "items_examined": 1212,
+      "max_abs_dev": 3.552713678800501e-15
+    },
+    "V5": {
+      "passed": true,
+      "items_examined": 3069121,
+      "edges_outside_short_cycles": 95308,
+      "max_abs_dev_outside": 3.774758283725532e-15,
+      "min_margin_all_edges": -2.4424906541753444e-15,
+      "max_delta_identity_check": 2.220446049250313e-16
+    },
+    "V6": {
+      "passed": true,
+      "ratio": {
+        "passed": true,
+        "items_examined": 1212,
+        "max_abs_dev": 1.2434497875801753e-14
+      },
+      "lp_alpha075": {
+        "passed": true,
+        "items_examined": 1212,
+        "max_abs_dev": 4.218847493575595e-15
+      }
+    },
+    "arbitration": {
+      "V5_withdrawn": false,
+      "V6_LLY_withdrawn": false
+    },
+    "V-det": {
+      "passed": true,
+      "items_examined": 8,
+      "edges_compared": 51934
+    },
+    "V7": {
+      "passed": true,
+      "items_examined": 1752,
+      "max_abs_dev": 0.0
+    },
+    "V8": {
+      "passed": true,
+      "items_examined": 464,
+      "min_valid": 1786,
+      "flagged_below_1900": [
+        [
+          "kappa_correlations.json/classes/Watts-Strogatz/cells/k/n_valid_clustered",
+          1786
+        ]
+      ],
+      "note": "flags are reported in the README, not failures"
+    },
+    "V9": {
+      "passed": true,
+      "items_examined": 24240,
+      "rows": 808,
+      "mismatched_fields": 0,
+      "rows_per_block": {
+        "regen_gate": 25,
+        "kappa_summary": 28,
+        "kappa_corr": 50,
+        "isolated_kappa": 48,
+        "spec_curve_kappa": 252,
+        "kappa_identification": 128,
+        "spec_curve_kappa_summary": 24,
+        "sbm_sensitivity": 189,
+        "sbm_sensitivity_summary": 18,
+        "sbm_generator_kappa": 4,
+        "delta_descriptive": 32,
+        "reference_checks": 10
+      },
+      "expected_rows_per_block": {
+        "regen_gate": 25,
+        "kappa_summary": 28,
+        "kappa_corr": 50,
+        "isolated_kappa": 48,
+        "spec_curve_kappa": 252,
+        "spec_curve_kappa_summary": 24,
+        "kappa_identification": 128,
+        "sbm_sensitivity": 189,
+        "sbm_sensitivity_summary": 18,
+        "sbm_generator_kappa": 4,
+        "delta_descriptive": 32,
+        "reference_checks": 10
+      }
+    }
+  },
+  "all_passed": true,
+  "run_record": {
+    "run_id": null,
+    "script": "code/verify.py",
+    "timestamp_start": "2026-11-30T14:54:55-03:00",
+    "timestamp_end": "2026-11-30T14:54:55-03:00",
+    "wallclock_seconds": 0.045,
+    "peak_memory_mb": 34.5,
+    "status": "success",
+    "seed": {},
+    "parameters": {},
+    "inputs": {
+      "data_files": [
+        "results/*.json",
+        "results/aggregate.csv"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "results/verification.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": ""
+  }
+}

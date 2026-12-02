@@ -1,0 +1,6 @@
+[ER     ] a=+0.681 b=-1.165 -b/a=1.71  R2 free=0.738 restr=0.721  within free=0.530 restr=0.448  a+b CI=[-0.521,-0.445] exact=False
+[BA     ] a=+0.854 b=-2.056 -b/a=2.41  R2 free=0.814 restr=0.786  within free=0.774 restr=0.520  a+b CI=[-1.485,-0.715] exact=False
+[SBM    ] a=+0.617 b=-1.013 -b/a=1.64  R2 free=0.763 restr=0.759  within free=0.472 restr=0.402  a+b CI=[-0.431,-0.357] exact=False
+[Caveman] a=+0.091 b=+0.054 -b/a=-0.59  R2 free=0.307 restr=0.053  within free=0.080 restr=-0.125  a+b CI=[+0.058,+0.247] exact=False
+[WS     ] a=+1.252 b=-1.936 -b/a=1.55  R2 free=0.899 restr=0.894  within free=0.634 restr=0.558  a+b CI=[-4.060,-0.646] exact=False
+wrote results/wb_scaling.json (5.4 s)

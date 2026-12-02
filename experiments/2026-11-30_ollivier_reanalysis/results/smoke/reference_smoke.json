@@ -1,0 +1,121 @@
+{
+  "V4": {
+    "alpha": 0.5,
+    "passed": true,
+    "tolerance": 1e-08,
+    "items_examined": 21,
+    "max_abs_dev": 6.661338147750939e-16,
+    "graphs": [
+      {
+        "class": "WS",
+        "graph": 0,
+        "edges": 21,
+        "max_abs_dev": 6.661338147750939e-16,
+        "kappa_lp_largest_degree_edge": -0.4500000000000002
+      }
+    ]
+  },
+  "V5": {
+    "passed": true,
+    "tolerance": 1e-09,
+    "items_examined": 30925,
+    "edges_outside_short_cycles": 852,
+    "max_abs_dev_outside": 8.881784197001252e-16,
+    "min_margin_all_edges": -4.440892098500626e-16,
+    "max_delta_identity_check": 1.1102230246251565e-16,
+    "per_graph": {
+      "ER": {
+        "delta": [
+          0.6947897724589643
+        ],
+        "frac_short": [
+          1.0
+        ],
+        "tree_edges": [
+          0
+        ],
+        "edges": [
+          13326
+        ]
+      },
+      "BA": {
+        "delta": [
+          0.5084534319469041
+        ],
+        "frac_short": [
+          1.0
+        ],
+        "tree_edges": [
+          0
+        ],
+        "edges": [
+          5964
+        ]
+      },
+      "SBM": {
+        "delta": [
+          0.5863115966103838
+        ],
+        "frac_short": [
+          1.0
+        ],
+        "tree_edges": [
+          0
+        ],
+        "edges": [
+          8635
+        ]
+      },
+      "WS": {
+        "delta": [
+          0.2244824013949016
+        ],
+        "frac_short": [
+          0.716
+        ],
+        "tree_edges": [
+          852
+        ],
+        "edges": [
+          3000
+        ]
+      }
+    }
+  },
+  "passed": true,
+  "run_record": {
+    "run_id": null,
+    "script": "code/orc_reference.py --smoke",
+    "timestamp_start": "2026-11-30T14:37:10-03:00",
+    "timestamp_end": "2026-11-30T14:37:11-03:00",
+    "wallclock_seconds": 0.754,
+    "peak_memory_mb": 122.6,
+    "status": "success",
+    "seed": {
+      "sample": 20261130
+    },
+    "parameters": {
+      "sample_per_graph": 20,
+      "classes_V5": [
+        "ER",
+        "BA",
+        "SBM",
+        "WS"
+      ]
+    },
+    "inputs": {
+      "data_files": [
+        "results/smoke/edges_*.npz"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "results/smoke/reference_smoke.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": ""
+  }
+}

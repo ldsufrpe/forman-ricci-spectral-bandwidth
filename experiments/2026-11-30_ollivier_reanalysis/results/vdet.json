@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "items_examined": 8,
+  "edges_compared": 51934,
+  "graphs": [
+    {
+      "class": "ER",
+      "graph": 119,
+      "edges": 10192,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 2.1
+    },
+    {
+      "class": "ER",
+      "graph": 0,
+      "edges": 13326,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 2.57
+    },
+    {
+      "class": "BA",
+      "graph": 119,
+      "edges": 2991,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 1.45
+    },
+    {
+      "class": "BA",
+      "graph": 0,
+      "edges": 5964,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 1.76
+    },
+    {
+      "class": "SBM",
+      "graph": 119,
+      "edges": 4826,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 1.58
+    },
+    {
+      "class": "SBM",
+      "graph": 0,
+      "edges": 8635,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 1.97
+    },
+    {
+      "class": "WS",
+      "graph": 119,
+      "edges": 3000,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 1.4
+    },
+    {
+      "class": "WS",
+      "graph": 0,
+      "edges": 3000,
+      "bitwise_equal": true,
+      "max_abs_dev": 0.0,
+      "wallclock_s": 1.4
+    }
+  ],
+  "procedure": "each graph recomputed in a fresh Python process, classes in reverse run order (ER, BA, SBM, WS), graph 119 before graph 0; per-edge arrays compared with np.array_equal against the run's",
+  "run_record": {
+    "run_id": null,
+    "script": "code/orc_compute.py --det",
+    "timestamp_start": "2026-11-30T14:48:52-03:00",
+    "timestamp_end": "2026-11-30T14:49:06-03:00",
+    "wallclock_seconds": 14.223,
+    "peak_memory_mb": 127.3,
+    "status": "success",
+    "seed": {},
+    "parameters": {
+      "alpha": 0.5,
+      "method": "OTD"
+    },
+    "inputs": {
+      "data_files": []
+    },
+    "outputs": {
+      "result_files": [
+        "results/vdet.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": ""
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "run_id": null,
+  "script": "code/build_aggregate.py",
+  "timestamp_start": "2026-11-30T14:54:55-03:00",
+  "timestamp_end": "2026-11-30T14:54:55-03:00",
+  "wallclock_seconds": 0.027,
+  "peak_memory_mb": 31.4,
+  "status": "success",
+  "seed": {},
+  "parameters": {
+    "rows": 808,
+    "rows_per_block": {
+      "regen_gate": 25,
+      "kappa_summary": 28,
+      "kappa_corr": 50,
+      "isolated_kappa": 48,
+      "spec_curve_kappa": 252,
+      "kappa_identification": 128,
+      "spec_curve_kappa_summary": 24,
+      "sbm_sensitivity": 189,
+      "sbm_sensitivity_summary": 18,
+      "sbm_generator_kappa": 4,
+      "delta_descriptive": 32,
+      "reference_checks": 10
+    }
+  },
+  "inputs": {
+    "data_files": [
+      "results/*.json"
+    ]
+  },
+  "outputs": {
+    "result_files": [
+      "results/aggregate.csv",
+      "results/viz_schema.json"
+    ]
+  },
+  "exit_code": 0,
+  "host": "leon",
+  "python": "3.12.3",
+  "notes": ""
+}

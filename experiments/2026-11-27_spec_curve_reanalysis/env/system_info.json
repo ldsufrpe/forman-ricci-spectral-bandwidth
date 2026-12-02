@@ -1,0 +1,44 @@
+{
+  "captured_at": "2026-11-27T13:44:40-03:00",
+  "captured_by": "Stage 2 of experiments/2026-11-27_spec_curve_reanalysis",
+  "os": {
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "kernel": "7.0.0-44-generic",
+    "libc": "glibc 2.39"
+  },
+  "cpu": {
+    "model": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx",
+    "arch": "x86_64",
+    "logical_cores": 8
+  },
+  "memory": {
+    "total_kb": 14243916,
+    "total_gb": 13.58
+  },
+  "gpu": {
+    "present": false,
+    "note": "no GPU compute; adjacency eigensolves are CPU LAPACK"
+  },
+  "python": {
+    "version": "3.12.3",
+    "venv": "<workspace virtualenv>",
+    "key_packages": {
+      "numpy": "2.4.2",
+      "scipy": "1.17.0",
+      "networkx": "3.6.1",
+      "matplotlib": "3.10.8",
+      "SciencePlots": "2.2.2"
+    }
+  },
+  "blas": {
+    "name": "scipy-openblas",
+    "found": true,
+    "version": "0.3.31.dev",
+    "detection method": "pkgconfig",
+    "include directory": "/opt/_internal/cpython-3.12.12/lib/python3.12/site-packages/scipy_openblas64/include",
+    "lib directory": "/opt/_internal/cpython-3.12.12/lib/python3.12/site-packages/scipy_openblas64/lib",
+    "openblas configuration": "OpenBLAS 0.3.31.dev  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+    "pc file directory": "/project/.openblas"
+  },
+  "note": "Same venv as experiments/2026-08-03_design_bootstrap_ci and same CPU. Two host facts differ from that campaign's capture (2026-08-03): kernel 7.0.0-28 then, 7.0.0-44 now; MemTotal 9.65 GB then, 13.58 GB now. Neither enters the re-analysis numerically; the SBM reproduction gate (V7) checks the one step that recomputes anything."
+}

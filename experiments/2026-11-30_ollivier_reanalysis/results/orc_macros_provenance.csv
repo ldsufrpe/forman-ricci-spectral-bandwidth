@@ -1,0 +1,721 @@
+macro,printed,raw,source_file,source_key,rule
+OrcBASeightmid,+0.743,0.7427467032371988,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/4.0,symmetric
+OrcBASeightmidCIhi,+0.912,0.9115222195964829,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/4.0,symmetric
+OrcBASeightmidCIlo,-0.656,-0.6555586813434687,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/4.0,symmetric
+OrcBASeightstrong,+0.635,0.6349003084530211,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/20.0,symmetric
+OrcBASeightstrongCIhi,+0.862,0.8621480330057911,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/20.0,symmetric
+OrcBASeightstrongCIlo,-0.680,-0.6799657985548886,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/20.0,symmetric
+OrcBASeightweak,+0.687,0.6872027752040595,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/0.5,symmetric
+OrcBASeightweakCIhi,+0.877,0.8766823748288771,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/0.5,symmetric
+OrcBASeightweakCIlo,-0.645,-0.6453178556844399,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/perW/0.5,symmetric
+OrcBASfivemid,+0.986,0.9864494945981805,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/4.0,symmetric
+OrcBASfivemidCIhi,+0.992,0.9917319963242729,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/4.0,symmetric
+OrcBASfivemidCIlo,-0.479,-0.47937675277622105,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/4.0,symmetric
+OrcBASfivestrong,+0.934,0.9341404546694383,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/20.0,symmetric
+OrcBASfivestrongCIhi,+0.981,0.9814037569142942,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/20.0,symmetric
+OrcBASfivestrongCIlo,-0.454,-0.4538844585013717,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/20.0,symmetric
+OrcBASfiveweak,+0.971,0.9706785280516907,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/0.5,symmetric
+OrcBASfiveweakCIhi,+0.976,0.9757781150231318,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/0.5,symmetric
+OrcBASfiveweakCIlo,-0.404,-0.4035340066778558,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/perW/0.5,symmetric
+OrcBASfourmid,+0.936,0.9362213596694926,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/4.0,symmetric
+OrcBASfourmidCIhi,+0.955,0.9553136888580271,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/4.0,symmetric
+OrcBASfourmidCIlo,-0.854,-0.8535206264747258,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/4.0,symmetric
+OrcBASfourstrong,+0.879,0.8790009391104454,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/20.0,symmetric
+OrcBASfourstrongCIhi,+0.935,0.9345943471687069,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/20.0,symmetric
+OrcBASfourstrongCIlo,-0.775,-0.7747495908245832,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/20.0,symmetric
+OrcBASfourweak,+0.901,0.9008473889695744,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/0.5,symmetric
+OrcBASfourweakCIhi,+0.922,0.922061338473017,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/0.5,symmetric
+OrcBASfourweakCIlo,-0.857,-0.8568555075402932,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/perW/0.5,symmetric
+OrcBASninemid,+0.644,0.6442817201358938,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/4.0,symmetric
+OrcBASninemidCIhi,+0.684,0.6841715041579415,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/4.0,symmetric
+OrcBASninemidCIlo,-0.738,-0.7375109980994844,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/4.0,symmetric
+OrcBASninestrong,+0.249,0.24923623421211938,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/20.0,symmetric
+OrcBASninestrongCIhi,+0.290,0.28987225123001464,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/20.0,symmetric
+OrcBASninestrongCIlo,-0.759,-0.7586382134061134,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/20.0,symmetric
+OrcBASnineweak,+0.620,0.6195681019008704,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/0.5,symmetric
+OrcBASnineweakCIhi,+0.679,0.6794854305718319,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/0.5,symmetric
+OrcBASnineweakCIlo,-0.704,-0.7042699506488844,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/perW/0.5,symmetric
+OrcBASonemid,+0.951,0.9513743284938214,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/4.0,symmetric
+OrcBASonemidCIhi,+0.967,0.9674614729502828,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/4.0,symmetric
+OrcBASonemidCIlo,-0.236,-0.236391819658082,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/4.0,symmetric
+OrcBASonestrong,+0.767,0.766597651398232,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/20.0,symmetric
+OrcBASonestrongCIhi,+0.856,0.8561093634853318,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/20.0,symmetric
+OrcBASonestrongCIlo,-0.518,-0.5180475155165074,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/20.0,symmetric
+OrcBASoneweak,+0.916,0.9157090391088183,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/0.5,symmetric
+OrcBASoneweakCIhi,+0.932,0.9323120831452262,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/0.5,symmetric
+OrcBASoneweakCIlo,-0.121,-0.12071571615028187,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/perW/0.5,symmetric
+OrcBASsevenmid,+0.811,0.8105408097948665,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/4.0,symmetric
+OrcBASsevenmidCIhi,+0.862,0.8624949047084572,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/4.0,symmetric
+OrcBASsevenmidCIlo,-0.845,-0.844955249061203,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/4.0,symmetric
+OrcBASsevenstrong,+0.576,0.5764248929510633,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/20.0,symmetric
+OrcBASsevenstrongCIhi,+0.684,0.6837911934175548,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/20.0,symmetric
+OrcBASsevenstrongCIlo,-0.723,-0.7234669885809739,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/20.0,symmetric
+OrcBASsevenweak,+0.734,0.7343881988638649,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/0.5,symmetric
+OrcBASsevenweakCIhi,+0.797,0.7971927123514989,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/0.5,symmetric
+OrcBASsevenweakCIlo,-0.856,-0.8563585518868347,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/perW/0.5,symmetric
+OrcBASsixmid,+0.760,0.7604437806362915,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/4.0,symmetric
+OrcBASsixmidCIhi,+0.872,0.8724901095327794,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/4.0,symmetric
+OrcBASsixmidCIlo,-0.729,-0.7294492070073261,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/4.0,symmetric
+OrcBASsixstrong,+0.526,0.5259832578266009,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/20.0,symmetric
+OrcBASsixstrongCIhi,+0.761,0.7608659987720829,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/20.0,symmetric
+OrcBASsixstrongCIlo,-0.744,-0.7439231706967919,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/20.0,symmetric
+OrcBASsixweak,+0.719,0.7192666310484178,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/0.5,symmetric
+OrcBASsixweakCIhi,+0.842,0.8422599196193711,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/0.5,symmetric
+OrcBASsixweakCIlo,-0.726,-0.7262803985355655,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/perW/0.5,symmetric
+OrcBASthreemid,+0.938,0.9381819050853734,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/4.0,symmetric
+OrcBASthreemidCIhi,+0.957,0.9565470702644789,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/4.0,symmetric
+OrcBASthreemidCIlo,-0.842,-0.8421358869074232,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/4.0,symmetric
+OrcBASthreestrong,+0.883,0.8826578830833446,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/20.0,symmetric
+OrcBASthreestrongCIhi,+0.929,0.9286785062076292,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/20.0,symmetric
+OrcBASthreestrongCIlo,-0.762,-0.7616054216216566,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/20.0,symmetric
+OrcBASthreeweak,+0.903,0.9030852344377236,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/0.5,symmetric
+OrcBASthreeweakCIhi,+0.923,0.9233215109107381,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/0.5,symmetric
+OrcBASthreeweakCIlo,-0.856,-0.8555091476491271,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/perW/0.5,symmetric
+OrcBAStwomid,+0.953,0.9534164945011128,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/4.0,symmetric
+OrcBAStwomidCIhi,+0.968,0.9680497512855109,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/4.0,symmetric
+OrcBAStwomidCIlo,+0.216,0.21583257423994662,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/4.0,symmetric
+OrcBAStwostrong,+0.798,0.7975838283343367,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/20.0,symmetric
+OrcBAStwostrongCIhi,+0.826,0.8257428915321948,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/20.0,symmetric
+OrcBAStwostrongCIlo,-0.217,-0.21708937391966754,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/20.0,symmetric
+OrcBAStwoweak,+0.908,0.9084662139555753,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/0.5,symmetric
+OrcBAStwoweakCIhi,+0.923,0.9227195843611407,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/0.5,symmetric
+OrcBAStwoweakCIlo,+0.098,0.09774243658652042,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/perW/0.5,symmetric
+OrcCondBA,99.3,99.28061033746523,spec_curve_kappa.json,classes/Barabási-Albert/S1_table_A1_analogue/condition_number,"1 dec below 100 (scaled, [1|<k>,<k2>,B,<kappa>])"
+OrcCondER,967,966.593936313934,spec_curve_kappa.json,classes/Erdős-Rényi/S1_table_A1_analogue/condition_number,"integer (scaled, [1|<k>,<k2>,B,<kappa>])"
+OrcCondSBM,780,779.7692848778194,spec_curve_kappa.json,classes/SBM/S1_table_A1_analogue/condition_number,"integer (scaled, [1|<k>,<k2>,B,<kappa>])"
+OrcCondWS,413,412.7061669255882,spec_curve_kappa.json,classes/Watts-Strogatz/S1_table_A1_analogue/condition_number,"integer (scaled, [1|<k>,<k2>,B,<kappa>])"
+OrcCorrBandBA,+0.872,0.8717297782955491,kappa_correlations.json,classes/Barabási-Albert/cells/B/r,symmetric (3 dec)
+OrcCorrBandBACIhi,+0.993,0.9925218934017709,kappa_correlations.json,classes/Barabási-Albert/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandBACIlo,+0.466,0.46603622667393163,kappa_correlations.json,classes/Barabási-Albert/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandER,+0.978,0.9784796213042064,kappa_correlations.json,classes/Erdős-Rényi/cells/B/r,symmetric (3 dec)
+OrcCorrBandERCIhi,+0.983,0.9830743556823776,kappa_correlations.json,classes/Erdős-Rényi/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandERCIlo,+0.974,0.9735934124314115,kappa_correlations.json,classes/Erdős-Rényi/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandSBM,+0.889,0.889084227616669,kappa_correlations.json,classes/SBM/cells/B/r,symmetric (3 dec)
+OrcCorrBandSBMCIhi,+0.920,0.9196121641665571,kappa_correlations.json,classes/SBM/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandSBMCIlo,+0.852,0.8516881796570785,kappa_correlations.json,classes/SBM/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandWS,-0.485,-0.48490481654908485,kappa_correlations.json,classes/Watts-Strogatz/cells/B/r,symmetric (3 dec)
+OrcCorrBandWSCIhi,-0.414,-0.4136238893401394,kappa_correlations.json,classes/Watts-Strogatz/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrBandWSCIlo,-0.989,-0.9894213603630893,kappa_correlations.json,classes/Watts-Strogatz/cells/B/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvBA,-0.861,-0.8611537803739778,kappa_correlations.json,classes/Barabási-Albert/cells/F/r,symmetric (3 dec)
+OrcCorrCurvBACIhi,-0.457,-0.45719745291187575,kappa_correlations.json,classes/Barabási-Albert/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvBACIlo,-0.995,-0.9947043199963406,kappa_correlations.json,classes/Barabási-Albert/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvER,-0.977,-0.9774811227875351,kappa_correlations.json,classes/Erdős-Rényi/cells/F/r,symmetric (3 dec)
+OrcCorrCurvERCIhi,-0.972,-0.9724410646116692,kappa_correlations.json,classes/Erdős-Rényi/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvERCIlo,-0.982,-0.9822826689333851,kappa_correlations.json,classes/Erdős-Rényi/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvSBM,-0.864,-0.8643488846561568,kappa_correlations.json,classes/SBM/cells/F/r,symmetric (3 dec)
+OrcCorrCurvSBMCIhi,-0.820,-0.8196567777331126,kappa_correlations.json,classes/SBM/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvSBMCIlo,-0.902,-0.9021003867780402,kappa_correlations.json,classes/SBM/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvWS,+0.809,0.8085534821778794,kappa_correlations.json,classes/Watts-Strogatz/cells/F/r,symmetric (3 dec)
+OrcCorrCurvWSCIhi,+1.000,0.9996844479906163,kappa_correlations.json,classes/Watts-Strogatz/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrCurvWSCIlo,+0.767,0.7671254910446696,kappa_correlations.json,classes/Watts-Strogatz/cells/F/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegBA,+0.880,0.8801560240936191,kappa_correlations.json,classes/Barabási-Albert/cells/k/r,symmetric (3 dec)
+OrcCorrDegBACIhi,+0.996,0.9963818566569167,kappa_correlations.json,classes/Barabási-Albert/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegBACIlo,+0.440,0.44007434101699267,kappa_correlations.json,classes/Barabási-Albert/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegER,+0.976,0.9758772679306338,kappa_correlations.json,classes/Erdős-Rényi/cells/k/r,symmetric (3 dec)
+OrcCorrDegERCIhi,+0.981,0.9810406640590419,kappa_correlations.json,classes/Erdős-Rényi/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegERCIlo,+0.970,0.970373910594688,kappa_correlations.json,classes/Erdős-Rényi/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegSBM,+0.888,0.8880294721474417,kappa_correlations.json,classes/SBM/cells/k/r,symmetric (3 dec)
+OrcCorrDegSBMCIhi,+0.918,0.9184138079563028,kappa_correlations.json,classes/SBM/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegSBMCIlo,+0.852,0.852074339559544,kappa_correlations.json,classes/SBM/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegWS,-0.352,-0.3516900821900091,kappa_correlations.json,classes/Watts-Strogatz/cells/k/r,symmetric (3 dec)
+OrcCorrDegWSCIhi,-0.174,-0.1743513419970881,kappa_correlations.json,classes/Watts-Strogatz/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegWSCIlo,-0.426,-0.42595002072470817,kappa_correlations.json,classes/Watts-Strogatz/cells/k/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqBA,+0.924,0.9244963967363649,kappa_correlations.json,classes/Barabási-Albert/cells/k2/r,symmetric (3 dec)
+OrcCorrDegsqBACIhi,+0.998,0.997773662951394,kappa_correlations.json,classes/Barabási-Albert/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqBACIlo,+0.555,0.5545983194854527,kappa_correlations.json,classes/Barabási-Albert/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqER,+0.931,0.9314637074101597,kappa_correlations.json,classes/Erdős-Rényi/cells/k2/r,symmetric (3 dec)
+OrcCorrDegsqERCIhi,+0.944,0.9444774672209594,kappa_correlations.json,classes/Erdős-Rényi/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqERCIlo,+0.919,0.918510849752208,kappa_correlations.json,classes/Erdős-Rényi/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqSBM,+0.846,0.8462029725647864,kappa_correlations.json,classes/SBM/cells/k2/r,symmetric (3 dec)
+OrcCorrDegsqSBMCIhi,+0.882,0.8815427734899647,kappa_correlations.json,classes/SBM/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqSBMCIlo,+0.810,0.8102243498015529,kappa_correlations.json,classes/SBM/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqWS,-0.374,-0.37445281469043545,kappa_correlations.json,classes/Watts-Strogatz/cells/k2/r,symmetric (3 dec)
+OrcCorrDegsqWSCIhi,-0.217,-0.21728918282458468,kappa_correlations.json,classes/Watts-Strogatz/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrDegsqWSCIlo,-0.991,-0.9912353079803163,kappa_correlations.json,classes/Watts-Strogatz/cells/k2/r_ci_clustered,symmetric (3 dec)
+OrcCorrModSBM,-0.011,-0.010852800888446689,kappa_correlations.json,classes/SBM/cells/Q/r,symmetric (3 dec)
+OrcCorrModSBMCIhi,+0.139,0.13881466855674748,kappa_correlations.json,classes/SBM/cells/Q/r_ci_clustered,symmetric (3 dec)
+OrcCorrModSBMCIlo,-0.162,-0.1617764276752737,kappa_correlations.json,classes/SBM/cells/Q/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioBA,+0.867,0.8674952434227616,kappa_correlations.json,classes/Barabási-Albert/cells/rho/r,symmetric (3 dec)
+OrcCorrRatioBACIhi,+0.995,0.9954065796803414,kappa_correlations.json,classes/Barabási-Albert/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioBACIlo,+0.465,0.4646198790277509,kappa_correlations.json,classes/Barabási-Albert/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioER,+0.976,0.975814336406685,kappa_correlations.json,classes/Erdős-Rényi/cells/rho/r,symmetric (3 dec)
+OrcCorrRatioERCIhi,+0.981,0.9809396992100655,kappa_correlations.json,classes/Erdős-Rényi/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioERCIlo,+0.970,0.9704362625861218,kappa_correlations.json,classes/Erdős-Rényi/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioSBM,+0.888,0.8878368078075761,kappa_correlations.json,classes/SBM/cells/rho/r,symmetric (3 dec)
+OrcCorrRatioSBMCIhi,+0.918,0.9183596841244677,kappa_correlations.json,classes/SBM/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioSBMCIlo,+0.852,0.8516209479434453,kappa_correlations.json,classes/SBM/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioWS,-0.398,-0.3982792960604631,kappa_correlations.json,classes/Watts-Strogatz/cells/rho/r,symmetric (3 dec)
+OrcCorrRatioWSCIhi,-0.266,-0.2658582867780692,kappa_correlations.json,classes/Watts-Strogatz/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrRatioWSCIlo,-0.991,-0.9912353079803163,kappa_correlations.json,classes/Watts-Strogatz/cells/rho/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriBA,+0.918,0.9181988941496616,kappa_correlations.json,classes/Barabási-Albert/cells/T/r,symmetric (3 dec)
+OrcCorrTriBACIhi,+0.995,0.9953967621739739,kappa_correlations.json,classes/Barabási-Albert/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriBACIlo,+0.549,0.5492819304830331,kappa_correlations.json,classes/Barabási-Albert/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriER,+0.931,0.9313115796681211,kappa_correlations.json,classes/Erdős-Rényi/cells/T/r,symmetric (3 dec)
+OrcCorrTriERCIhi,+0.944,0.9444445367870318,kappa_correlations.json,classes/Erdős-Rényi/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriERCIlo,+0.918,0.9180929247712822,kappa_correlations.json,classes/Erdős-Rényi/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriSBM,+0.913,0.9128259182884767,kappa_correlations.json,classes/SBM/cells/T/r,symmetric (3 dec)
+OrcCorrTriSBMCIhi,+0.932,0.932348692678055,kappa_correlations.json,classes/SBM/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriSBMCIlo,+0.893,0.8934994624776681,kappa_correlations.json,classes/SBM/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriWS,+0.533,0.5326552738134916,kappa_correlations.json,classes/Watts-Strogatz/cells/T/r,symmetric (3 dec)
+OrcCorrTriWSCIhi,+1.000,0.9996189721396895,kappa_correlations.json,classes/Watts-Strogatz/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcCorrTriWSCIlo,+0.377,0.37727600390147786,kappa_correlations.json,classes/Watts-Strogatz/cells/T/r_ci_clustered,symmetric (3 dec)
+OrcERSeightmid,+0.852,0.8519824891939872,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/4.0,symmetric
+OrcERSeightmidCIhi,+0.920,0.9199597465427597,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/4.0,symmetric
+OrcERSeightmidCIlo,+0.805,0.8046708251800282,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/4.0,symmetric
+OrcERSeightstrong,+0.884,0.8844766549024828,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/20.0,symmetric
+OrcERSeightstrongCIhi,+0.939,0.9386355381550014,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/20.0,symmetric
+OrcERSeightstrongCIlo,+0.826,0.8255288697995331,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/20.0,symmetric
+OrcERSeightweak,+0.701,0.7009673105674066,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/0.5,symmetric
+OrcERSeightweakCIhi,+0.806,0.8064178941727127,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/0.5,symmetric
+OrcERSeightweakCIlo,+0.575,0.574703034441855,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/perW/0.5,symmetric
+OrcERSfivemid,+0.570,0.5701300132385837,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/4.0,symmetric
+OrcERSfivemidCIhi,+0.694,0.6940620650042817,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/4.0,symmetric
+OrcERSfivemidCIlo,+0.336,0.33636040412115986,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/4.0,symmetric
+OrcERSfivestrong,+0.481,0.48144104275353705,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/20.0,symmetric
+OrcERSfivestrongCIhi,+0.623,0.6232724689846324,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/20.0,symmetric
+OrcERSfivestrongCIlo,+0.262,0.26154894964730796,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/20.0,symmetric
+OrcERSfiveweak,+0.457,0.4568011421489781,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/0.5,symmetric
+OrcERSfiveweakCIhi,+0.606,0.6064553020621977,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/0.5,symmetric
+OrcERSfiveweakCIlo,+0.192,0.19201116775976187,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/perW/0.5,symmetric
+OrcERSfourmid,+0.535,0.5354208276795945,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/4.0,symmetric
+OrcERSfourmidCIhi,+0.667,0.6671704622627997,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/4.0,symmetric
+OrcERSfourmidCIlo,+0.299,0.29923310831894273,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/4.0,symmetric
+OrcERSfourstrong,+0.451,0.4507324332344233,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/20.0,symmetric
+OrcERSfourstrongCIhi,+0.601,0.6005479605030581,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/20.0,symmetric
+OrcERSfourstrongCIlo,+0.219,0.21924768534612257,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/20.0,symmetric
+OrcERSfourweak,+0.380,0.3797532956810836,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/0.5,symmetric
+OrcERSfourweakCIhi,+0.540,0.5400135633783975,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/0.5,symmetric
+OrcERSfourweakCIlo,+0.101,0.10145156719263837,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/perW/0.5,symmetric
+OrcERSninemid,+0.846,0.8455919254416284,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/4.0,symmetric
+OrcERSninemidCIhi,+0.921,0.9214466638946102,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/4.0,symmetric
+OrcERSninemidCIlo,+0.786,0.7863172023535582,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/4.0,symmetric
+OrcERSninestrong,+0.927,0.927138751730449,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/20.0,symmetric
+OrcERSninestrongCIhi,+0.962,0.9624617390343628,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/20.0,symmetric
+OrcERSninestrongCIlo,+0.891,0.8906824048446035,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/20.0,symmetric
+OrcERSnineweak,+0.502,0.5024970161439755,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/0.5,symmetric
+OrcERSnineweakCIhi,+0.684,0.6835476283900503,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/0.5,symmetric
+OrcERSnineweakCIlo,+0.286,0.28611968056170345,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/perW/0.5,symmetric
+OrcERSonemid,+0.856,0.8556102596380977,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/4.0,symmetric
+OrcERSonemidCIhi,+0.903,0.9027282898598079,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/4.0,symmetric
+OrcERSonemidCIlo,+0.748,0.7477497475262085,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/4.0,symmetric
+OrcERSonestrong,+0.795,0.7949446569177918,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/20.0,symmetric
+OrcERSonestrongCIhi,+0.856,0.8560137644975594,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/20.0,symmetric
+OrcERSonestrongCIlo,+0.686,0.6856773764652683,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/20.0,symmetric
+OrcERSoneweak,+0.779,0.7793789114004745,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/0.5,symmetric
+OrcERSoneweakCIhi,+0.849,0.8493397368764385,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/0.5,symmetric
+OrcERSoneweakCIlo,+0.638,0.6379742757440817,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/perW/0.5,symmetric
+OrcERSsevenmid,+0.851,0.8506190461232099,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/4.0,symmetric
+OrcERSsevenmidCIhi,+0.899,0.8990896033058293,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/4.0,symmetric
+OrcERSsevenmidCIlo,+0.744,0.7439017334749628,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/4.0,symmetric
+OrcERSsevenstrong,+0.796,0.7956808570317244,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/20.0,symmetric
+OrcERSsevenstrongCIhi,+0.859,0.8588686450748179,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/20.0,symmetric
+OrcERSsevenstrongCIlo,+0.678,0.6779116392822824,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/20.0,symmetric
+OrcERSsevenweak,+0.758,0.7583551050018092,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/0.5,symmetric
+OrcERSsevenweakCIhi,+0.831,0.8309905640985067,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/0.5,symmetric
+OrcERSsevenweakCIlo,+0.604,0.6038061373401581,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/perW/0.5,symmetric
+OrcERSsixmid,+0.870,0.8704025954921062,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/4.0,symmetric
+OrcERSsixmidCIhi,+0.910,0.9096474377202903,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/4.0,symmetric
+OrcERSsixmidCIlo,+0.784,0.7843835057325218,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/4.0,symmetric
+OrcERSsixstrong,+0.822,0.822304044093776,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/20.0,symmetric
+OrcERSsixstrongCIhi,+0.875,0.8750003049715848,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/20.0,symmetric
+OrcERSsixstrongCIlo,+0.728,0.7277057260199479,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/20.0,symmetric
+OrcERSsixweak,+0.785,0.7851214222134211,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/0.5,symmetric
+OrcERSsixweakCIhi,+0.848,0.8480160745223098,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/0.5,symmetric
+OrcERSsixweakCIlo,+0.653,0.6533809252967958,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/perW/0.5,symmetric
+OrcERSthreemid,-0.361,-0.3606724462540911,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/4.0,symmetric
+OrcERSthreemidCIhi,-0.221,-0.22117208165201313,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/4.0,symmetric
+OrcERSthreemidCIlo,-0.551,-0.551060635135513,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/4.0,symmetric
+OrcERSthreestrong,-0.456,-0.4559210796142546,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/20.0,symmetric
+OrcERSthreestrongCIhi,-0.330,-0.3302963829840616,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/20.0,symmetric
+OrcERSthreestrongCIlo,-0.600,-0.6000575342150599,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/20.0,symmetric
+OrcERSthreeweak,-0.476,-0.47609085928850853,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/0.5,symmetric
+OrcERSthreeweakCIhi,-0.339,-0.3392561533047247,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/0.5,symmetric
+OrcERSthreeweakCIlo,-0.632,-0.6320504163611804,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/perW/0.5,symmetric
+OrcERStwomid,+0.852,0.8515912371398904,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/4.0,symmetric
+OrcERStwomidCIhi,+0.900,0.9002985443306714,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/4.0,symmetric
+OrcERStwomidCIlo,+0.739,0.738941910862563,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/4.0,symmetric
+OrcERStwostrong,+0.789,0.789141046888096,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/20.0,symmetric
+OrcERStwostrongCIhi,+0.852,0.8520859327768432,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/20.0,symmetric
+OrcERStwostrongCIlo,+0.676,0.6758216476773363,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/20.0,symmetric
+OrcERStwoweak,+0.772,0.7719503432333735,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/0.5,symmetric
+OrcERStwoweakCIhi,+0.844,0.8437513440693207,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/0.5,symmetric
+OrcERStwoweakCIlo,+0.627,0.6266705338616593,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/perW/0.5,symmetric
+OrcGateMaxDev,0,0.0,regen_check.json,classes/*/max_*,exact zero
+OrcGateN,480,480,regen_check.json,classes/*/n_regenerated,integer (graphs that passed)
+OrcHoursBA,0.024,0.02407027777777778,kappa_per_graph.json,classes/BA/wallclock_s_total,two significant figures (hours)
+OrcHoursER,0.041,0.041349722222222225,kappa_per_graph.json,classes/ER/wallclock_s_total,two significant figures (hours)
+OrcHoursSBM,0.041,0.041297777777777774,kappa_per_graph.json,classes/SBM/wallclock_s_total,two significant figures (hours)
+OrcHoursTotal,0.12,0.12197333333333332,kappa_per_graph.json,classes/*/wallclock_s_total,"two significant figures (hours, sum of the four classes)"
+OrcHoursWS,0.015,0.015255555555555555,kappa_per_graph.json,classes/WS/wallclock_s_total,two significant figures (hours)
+OrcIsoBAmid,0.184,0.184190413280016,isolated_kappa.json,classes/Barabási-Albert/perW/4.0/R2,symmetric
+OrcIsoBAmidCIhi,0.934,0.933865242604428,isolated_kappa.json,classes/Barabási-Albert/perW/4.0/R2,symmetric
+OrcIsoBAmidCIlo,0.018,0.017638121220763883,isolated_kappa.json,classes/Barabási-Albert/perW/4.0/R2,symmetric
+OrcIsoBAstrong,0.382,0.3820699686483618,isolated_kappa.json,classes/Barabási-Albert/perW/20.0/R2,symmetric
+OrcIsoBAstrongCIhi,0.963,0.9625951839704722,isolated_kappa.json,classes/Barabási-Albert/perW/20.0/R2,symmetric
+OrcIsoBAstrongCIlo,0.087,0.08664010452444768,isolated_kappa.json,classes/Barabási-Albert/perW/20.0/R2,symmetric
+OrcIsoBAweak,0.179,0.1791021989405285,isolated_kappa.json,classes/Barabási-Albert/perW/0.5/R2,symmetric
+OrcIsoBAweakCIhi,0.855,0.8554355009542532,isolated_kappa.json,classes/Barabási-Albert/perW/0.5/R2,symmetric
+OrcIsoBAweakCIlo,0.016,0.01608982614809942,isolated_kappa.json,classes/Barabási-Albert/perW/0.5/R2,symmetric
+OrcIsoERmid,0.676,0.676197461885288,isolated_kappa.json,classes/Erdős-Rényi/perW/4.0/R2,symmetric
+OrcIsoERmidCIhi,0.769,0.7687349666618298,isolated_kappa.json,classes/Erdős-Rényi/perW/4.0/R2,symmetric
+OrcIsoERmidCIlo,0.613,0.6125461333728937,isolated_kappa.json,classes/Erdős-Rényi/perW/4.0/R2,symmetric
+OrcIsoERstrong,0.681,0.6805977132758417,isolated_kappa.json,classes/Erdős-Rényi/perW/20.0/R2,symmetric
+OrcIsoERstrongCIhi,0.744,0.7436970053518428,isolated_kappa.json,classes/Erdős-Rényi/perW/20.0/R2,symmetric
+OrcIsoERstrongCIlo,0.630,0.6304849403385038,isolated_kappa.json,classes/Erdős-Rényi/perW/20.0/R2,symmetric
+OrcIsoERweak,0.783,0.7834166624614265,isolated_kappa.json,classes/Erdős-Rényi/perW/0.5/R2,symmetric
+OrcIsoERweakCIhi,0.841,0.8411886207586426,isolated_kappa.json,classes/Erdős-Rényi/perW/0.5/R2,symmetric
+OrcIsoERweakCIlo,0.736,0.7363622320982929,isolated_kappa.json,classes/Erdős-Rényi/perW/0.5/R2,symmetric
+OrcIsoRBAmid,-0.429,-0.4291741060222716,isolated_kappa.json,classes/Barabási-Albert/perW/4.0/r,symmetric (3 dec)
+OrcIsoRBAstrong,-0.618,-0.6181180863300813,isolated_kappa.json,classes/Barabási-Albert/perW/20.0/r,symmetric (3 dec)
+OrcIsoRBAweak,-0.423,-0.4232046773613549,isolated_kappa.json,classes/Barabási-Albert/perW/0.5/r,symmetric (3 dec)
+OrcIsoRERmid,-0.822,-0.8223122654352713,isolated_kappa.json,classes/Erdős-Rényi/perW/4.0/r,symmetric (3 dec)
+OrcIsoRERstrong,-0.825,-0.8249834624256669,isolated_kappa.json,classes/Erdős-Rényi/perW/20.0/r,symmetric (3 dec)
+OrcIsoRERweak,-0.885,-0.8851082772528039,isolated_kappa.json,classes/Erdős-Rényi/perW/0.5/r,symmetric (3 dec)
+OrcIsoRSBMmid,-0.883,-0.8830027245317785,isolated_kappa.json,classes/SBM/perW/4.0/r,symmetric (3 dec)
+OrcIsoRSBMstrong,-0.874,-0.8736520608357383,isolated_kappa.json,classes/SBM/perW/20.0/r,symmetric (3 dec)
+OrcIsoRSBMweak,-0.815,-0.814615765408358,isolated_kappa.json,classes/SBM/perW/0.5/r,symmetric (3 dec)
+OrcIsoRWSmid,+0.672,0.6720305007543489,isolated_kappa.json,classes/Watts-Strogatz/perW/4.0/r,symmetric (3 dec)
+OrcIsoRWSstrong,+0.546,0.5463319790092874,isolated_kappa.json,classes/Watts-Strogatz/perW/20.0/r,symmetric (3 dec)
+OrcIsoRWSweak,+0.799,0.798691565494519,isolated_kappa.json,classes/Watts-Strogatz/perW/0.5/r,symmetric (3 dec)
+OrcIsoSBMmid,0.780,0.779693811530544,isolated_kappa.json,classes/SBM/perW/4.0/R2,symmetric
+OrcIsoSBMmidCIhi,0.844,0.844405225073356,isolated_kappa.json,classes/SBM/perW/4.0/R2,symmetric
+OrcIsoSBMmidCIlo,0.695,0.6950098716348354,isolated_kappa.json,classes/SBM/perW/4.0/R2,symmetric
+OrcIsoSBMstrong,0.763,0.7632679234025326,isolated_kappa.json,classes/SBM/perW/20.0/R2,symmetric
+OrcIsoSBMstrongCIhi,0.819,0.8194991716694275,isolated_kappa.json,classes/SBM/perW/20.0/R2,symmetric
+OrcIsoSBMstrongCIlo,0.704,0.7042651608151081,isolated_kappa.json,classes/SBM/perW/20.0/R2,symmetric
+OrcIsoSBMweak,0.664,0.663598845251845,isolated_kappa.json,classes/SBM/perW/0.5/R2,symmetric
+OrcIsoSBMweakCIhi,0.776,0.7763760981348884,isolated_kappa.json,classes/SBM/perW/0.5/R2,symmetric
+OrcIsoSBMweakCIlo,0.522,0.5220536389268116,isolated_kappa.json,classes/SBM/perW/0.5/R2,symmetric
+OrcIsoWSmid,0.452,0.4516249939441409,isolated_kappa.json,classes/Watts-Strogatz/perW/4.0/R2,symmetric
+OrcIsoWSmidCIhi,0.925,0.9250670815056888,isolated_kappa.json,classes/Watts-Strogatz/perW/4.0/R2,symmetric
+OrcIsoWSmidCIlo,0.396,0.39565139672436866,isolated_kappa.json,classes/Watts-Strogatz/perW/4.0/R2,symmetric
+OrcIsoWSstrong,0.298,0.29847863128820445,isolated_kappa.json,classes/Watts-Strogatz/perW/20.0/R2,symmetric
+OrcIsoWSstrongCIhi,0.947,0.9474197821911484,isolated_kappa.json,classes/Watts-Strogatz/perW/20.0/R2,symmetric
+OrcIsoWSstrongCIlo,0.211,0.21143267929646764,isolated_kappa.json,classes/Watts-Strogatz/perW/20.0/R2,symmetric
+OrcIsoWSweak,0.638,0.6379082167920855,isolated_kappa.json,classes/Watts-Strogatz/perW/0.5/R2,symmetric
+OrcIsoWSweakCIhi,0.966,0.9655814865171731,isolated_kappa.json,classes/Watts-Strogatz/perW/0.5/R2,symmetric
+OrcIsoWSweakCIlo,0.623,0.6226813784069739,isolated_kappa.json,classes/Watts-Strogatz/perW/0.5/R2,symmetric
+OrcKappaMaxBA,-0.284,-0.2848254512652076,kappa_per_graph.json,classes/BA/summary/max,outward (ceil)
+OrcKappaMaxER,-0.198,-0.19856283393108837,kappa_per_graph.json,classes/ER/summary/max,outward (ceil)
+OrcKappaMaxSBM,-0.207,-0.20730112977617102,kappa_per_graph.json,classes/SBM/summary/max,outward (ceil)
+OrcKappaMaxWS,-0.033,-0.03367976190476187,kappa_per_graph.json,classes/WS/summary/max,outward (ceil)
+OrcKappaMeanBA,-0.385,-0.3847864628286262,kappa_per_graph.json,classes/BA/summary/mean,symmetric
+OrcKappaMeanER,-0.362,-0.3616422224700363,kappa_per_graph.json,classes/ER/summary/mean,symmetric
+OrcKappaMeanSBM,-0.299,-0.2991098141342953,kappa_per_graph.json,classes/SBM/summary/mean,symmetric
+OrcKappaMeanWS,-0.290,-0.28963139521936393,kappa_per_graph.json,classes/WS/summary/mean,symmetric
+OrcKappaMinBA,-0.467,-0.4661435386971491,kappa_per_graph.json,classes/BA/summary/min,outward (floor)
+OrcKappaMinER,-0.588,-0.5870175580200959,kappa_per_graph.json,classes/ER/summary/min,outward (floor)
+OrcKappaMinSBM,-0.484,-0.483948200534767,kappa_per_graph.json,classes/SBM/summary/min,outward (floor)
+OrcKappaMinWS,-0.501,-0.5008251248751248,kappa_per_graph.json,classes/WS/summary/min,outward (floor)
+OrcLLYMaxBA,-0.569,-0.5696509025304152,kappa_per_graph.json,classes/BA/summary/lly_max,outward (ceil)
+OrcLLYMaxDev,1.2\times10^{-14},1.2434497875801753e-14,reference_checks.json,V6/ratio/max_abs_dev,a.b x 10^n
+OrcLLYMaxER,-0.397,-0.39712566786217673,kappa_per_graph.json,classes/ER/summary/lly_max,outward (ceil)
+OrcLLYMaxSBM,-0.414,-0.41460225955234203,kappa_per_graph.json,classes/SBM/summary/lly_max,outward (ceil)
+OrcLLYMaxWS,-0.067,-0.06735952380952374,kappa_per_graph.json,classes/WS/summary/lly_max,outward (ceil)
+OrcLLYMeanBA,-0.770,-0.7695729256572524,kappa_per_graph.json,classes/BA/summary/lly_mean,symmetric
+OrcLLYMeanER,-0.723,-0.7232844449400726,kappa_per_graph.json,classes/ER/summary/lly_mean,symmetric
+OrcLLYMeanSBM,-0.598,-0.5982196282685907,kappa_per_graph.json,classes/SBM/summary/lly_mean,symmetric
+OrcLLYMeanWS,-0.579,-0.5792627904387279,kappa_per_graph.json,classes/WS/summary/lly_mean,symmetric
+OrcLLYMinBA,-0.933,-0.9322870773942982,kappa_per_graph.json,classes/BA/summary/lly_min,outward (floor)
+OrcLLYMinER,-1.175,-1.1740351160401918,kappa_per_graph.json,classes/ER/summary/lly_min,outward (floor)
+OrcLLYMinSBM,-0.968,-0.967896401069534,kappa_per_graph.json,classes/SBM/summary/lly_min,outward (floor)
+OrcLLYMinWS,-1.002,-1.0016502497502495,kappa_per_graph.json,classes/WS/summary/lly_min,outward (floor)
+OrcLLYNedges,1212,1212,reference_checks.json,V6/ratio/items_examined,integer
+OrcLabelBAmid,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/label,label words
+OrcLabelBAstrong,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/label,label words
+OrcLabelBAweak,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/label,label words
+OrcLabelERmid,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/label,label words
+OrcLabelERstrong,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/label,label words
+OrcLabelERweak,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/label,label words
+OrcLabelSBMmid,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/SBM/summary/4.0/label,label words
+OrcLabelSBMstrong,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/SBM/summary/20.0/label,label words
+OrcLabelSBMweak,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/SBM/summary/0.5/label,label words
+OrcLabelWSmid,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/label,label words
+OrcLabelWSstrong,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/label,label words
+OrcLabelWSweak,specification-dependent,specification_dependent,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/label,label words
+OrcNnegBAmid,none,0,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/counts/supports_negative,count words
+OrcNnegBAstrong,none,0,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/counts/supports_negative,count words
+OrcNnegBAweak,none,0,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/counts/supports_negative,count words
+OrcNnegERmid,none,0,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/counts/supports_negative,count words
+OrcNnegERstrong,none,0,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/counts/supports_negative,count words
+OrcNnegERweak,none,0,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/counts/supports_negative,count words
+OrcNnegSBMmid,three,3,spec_curve_kappa.json,classes/SBM/summary/4.0/counts/supports_negative,count words
+OrcNnegSBMstrong,three,3,spec_curve_kappa.json,classes/SBM/summary/20.0/counts/supports_negative,count words
+OrcNnegSBMweak,none,0,spec_curve_kappa.json,classes/SBM/summary/0.5/counts/supports_negative,count words
+OrcNnegWSmid,none,0,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/counts/supports_negative,count words
+OrcNnegWSstrong,none,0,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/counts/supports_negative,count words
+OrcNnegWSweak,none,0,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/counts/supports_negative,count words
+OrcNnullBAmid,four,4,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/counts/null,count words
+OrcNnullBAstrong,four,4,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/counts/null,count words
+OrcNnullBAweak,four,4,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/counts/null,count words
+OrcNnullERmid,none,0,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/counts/null,count words
+OrcNnullERstrong,none,0,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/counts/null,count words
+OrcNnullERweak,none,0,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/counts/null,count words
+OrcNnullSBMmid,none,0,spec_curve_kappa.json,classes/SBM/summary/4.0/counts/null,count words
+OrcNnullSBMstrong,three,3,spec_curve_kappa.json,classes/SBM/summary/20.0/counts/null,count words
+OrcNnullSBMweak,three,3,spec_curve_kappa.json,classes/SBM/summary/0.5/counts/null,count words
+OrcNnullWSmid,one,1,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/counts/null,count words
+OrcNnullWSstrong,one,1,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/counts/null,count words
+OrcNnullWSweak,none,0,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/counts/null,count words
+OrcNposBAmid,none,0,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/counts/supports_positive,count words
+OrcNposBAstrong,none,0,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/counts/supports_positive,count words
+OrcNposBAweak,none,0,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/counts/supports_positive,count words
+OrcNposERmid,one,1,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/counts/supports_positive,count words
+OrcNposERstrong,one,1,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/counts/supports_positive,count words
+OrcNposERweak,one,1,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/counts/supports_positive,count words
+OrcNposSBMmid,six,6,spec_curve_kappa.json,classes/SBM/summary/4.0/counts/supports_positive,count words
+OrcNposSBMstrong,three,3,spec_curve_kappa.json,classes/SBM/summary/20.0/counts/supports_positive,count words
+OrcNposSBMweak,six,6,spec_curve_kappa.json,classes/SBM/summary/0.5/counts/supports_positive,count words
+OrcNposWSmid,three,3,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/counts/supports_positive,count words
+OrcNposWSstrong,three,3,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/counts/supports_positive,count words
+OrcNposWSweak,four,4,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/counts/supports_positive,count words
+OrcNunidBAmid,five,5,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/counts/unidentified,count words
+OrcNunidBAstrong,five,5,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/counts/unidentified,count words
+OrcNunidBAweak,five,5,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/counts/unidentified,count words
+OrcNunidERmid,eight,8,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/counts/unidentified,count words
+OrcNunidERstrong,eight,8,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/counts/unidentified,count words
+OrcNunidERweak,eight,8,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/counts/unidentified,count words
+OrcNunidSBMmid,none,0,spec_curve_kappa.json,classes/SBM/summary/4.0/counts/unidentified,count words
+OrcNunidSBMstrong,none,0,spec_curve_kappa.json,classes/SBM/summary/20.0/counts/unidentified,count words
+OrcNunidSBMweak,none,0,spec_curve_kappa.json,classes/SBM/summary/0.5/counts/unidentified,count words
+OrcNunidWSmid,five,5,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/counts/unidentified,count words
+OrcNunidWSstrong,five,5,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/counts/unidentified,count words
+OrcNunidWSweak,five,5,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/counts/unidentified,count words
+OrcRefMaxDev,3.6\times10^{-15},3.552713678800501e-15,reference_checks.json,V4/max_abs_dev,a.b x 10^n
+OrcRefNedges,1212,1212,reference_checks.json,V4/items_examined,integer
+OrcRmaxBAmid,+0.987,0.9864494945981805,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/r_max,outward (ceil)
+OrcRmaxBAstrong,+0.935,0.9341404546694383,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/r_max,outward (ceil)
+OrcRmaxBAweak,+0.971,0.9706785280516907,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/r_max,outward (ceil)
+OrcRmaxERmid,+0.871,0.8704025954921062,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/r_max,outward (ceil)
+OrcRmaxERstrong,+0.928,0.927138751730449,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/r_max,outward (ceil)
+OrcRmaxERweak,+0.786,0.7851214222134211,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/r_max,outward (ceil)
+OrcRmaxSBMmid,+0.548,0.5479374637631175,spec_curve_kappa.json,classes/SBM/summary/4.0/r_max,outward (ceil)
+OrcRmaxSBMstrong,+0.476,0.47579900684114235,spec_curve_kappa.json,classes/SBM/summary/20.0/r_max,outward (ceil)
+OrcRmaxSBMweak,+0.718,0.7179683439602673,spec_curve_kappa.json,classes/SBM/summary/0.5/r_max,outward (ceil)
+OrcRmaxWSmid,+0.694,0.6933401944831854,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/r_max,outward (ceil)
+OrcRmaxWSstrong,+0.855,0.8540308458040379,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/r_max,outward (ceil)
+OrcRmaxWSweak,+0.871,0.8701244196176825,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/r_max,outward (ceil)
+OrcRminBAmid,+0.644,0.6442817201358938,spec_curve_kappa.json,classes/Barabási-Albert/summary/4.0/r_min,outward (floor)
+OrcRminBAstrong,+0.249,0.24923623421211938,spec_curve_kappa.json,classes/Barabási-Albert/summary/20.0/r_min,outward (floor)
+OrcRminBAweak,+0.619,0.6195681019008704,spec_curve_kappa.json,classes/Barabási-Albert/summary/0.5/r_min,outward (floor)
+OrcRminERmid,-0.361,-0.3606724462540911,spec_curve_kappa.json,classes/Erdős-Rényi/summary/4.0/r_min,outward (floor)
+OrcRminERstrong,-0.456,-0.4559210796142546,spec_curve_kappa.json,classes/Erdős-Rényi/summary/20.0/r_min,outward (floor)
+OrcRminERweak,-0.477,-0.47609085928850853,spec_curve_kappa.json,classes/Erdős-Rényi/summary/0.5/r_min,outward (floor)
+OrcRminSBMmid,-0.332,-0.33170276189555753,spec_curve_kappa.json,classes/SBM/summary/4.0/r_min,outward (floor)
+OrcRminSBMstrong,-0.489,-0.48847334003753695,spec_curve_kappa.json,classes/SBM/summary/20.0/r_min,outward (floor)
+OrcRminSBMweak,+0.008,0.008467652358678536,spec_curve_kappa.json,classes/SBM/summary/0.5/r_min,outward (floor)
+OrcRminWSmid,+0.137,0.13785744988930587,spec_curve_kappa.json,classes/Watts-Strogatz/summary/4.0/r_min,outward (floor)
+OrcRminWSstrong,+0.314,0.3147689368323745,spec_curve_kappa.json,classes/Watts-Strogatz/summary/20.0/r_min,outward (floor)
+OrcRminWSweak,+0.317,0.31759243880497406,spec_curve_kappa.json,classes/Watts-Strogatz/summary/0.5/r_min,outward (floor)
+OrcRsqParSBM,0.915,0.9147676062501587,sbm_sensitivity_kappa.json,generator_parameters/kappa_on_p_in_p_out,symmetric
+OrcRsqParSBMCIhi,0.933,0.9326383215066937,sbm_sensitivity_kappa.json,generator_parameters/kappa_on_p_in_p_out,symmetric
+OrcRsqParSBMCIlo,0.899,0.8994037947429503,sbm_sensitivity_kappa.json,generator_parameters/kappa_on_p_in_p_out,symmetric
+OrcRsqResLogSBM,0.735,0.7352022620214143,sbm_sensitivity_kappa.json,generator_parameters/S1_residual_on_log_ratio,symmetric
+OrcRsqResLogSBMCIhi,0.814,0.8138947589140494,sbm_sensitivity_kappa.json,generator_parameters/S1_residual_on_log_ratio,symmetric
+OrcRsqResLogSBMCIlo,0.624,0.6238478018827046,sbm_sensitivity_kappa.json,generator_parameters/S1_residual_on_log_ratio,symmetric
+OrcSBMSeightmid,+0.548,0.5479374637631175,spec_curve_kappa.json,classes/SBM/specs/S8/perW/4.0,symmetric
+OrcSBMSeightmidCIhi,+0.676,0.6763021213276229,spec_curve_kappa.json,classes/SBM/specs/S8/perW/4.0,symmetric
+OrcSBMSeightmidCIlo,+0.410,0.41047290672257464,spec_curve_kappa.json,classes/SBM/specs/S8/perW/4.0,symmetric
+OrcSBMSeightstrong,+0.476,0.47579900684114235,spec_curve_kappa.json,classes/SBM/specs/S8/perW/20.0,symmetric
+OrcSBMSeightstrongCIhi,+0.616,0.6163635164144715,spec_curve_kappa.json,classes/SBM/specs/S8/perW/20.0,symmetric
+OrcSBMSeightstrongCIlo,+0.321,0.3212912969070034,spec_curve_kappa.json,classes/SBM/specs/S8/perW/20.0,symmetric
+OrcSBMSeightweak,+0.688,0.6877342510351389,spec_curve_kappa.json,classes/SBM/specs/S8/perW/0.5,symmetric
+OrcSBMSeightweakCIhi,+0.791,0.790714254155827,spec_curve_kappa.json,classes/SBM/specs/S8/perW/0.5,symmetric
+OrcSBMSeightweakCIlo,+0.561,0.5608472490828931,spec_curve_kappa.json,classes/SBM/specs/S8/perW/0.5,symmetric
+OrcSBMSfivemid,-0.286,-0.2861906024361484,spec_curve_kappa.json,classes/SBM/specs/S5/perW/4.0,symmetric
+OrcSBMSfivemidCIhi,-0.089,-0.08926229987678044,spec_curve_kappa.json,classes/SBM/specs/S5/perW/4.0,symmetric
+OrcSBMSfivemidCIlo,-0.437,-0.4368638681681253,spec_curve_kappa.json,classes/SBM/specs/S5/perW/4.0,symmetric
+OrcSBMSfivestrong,-0.483,-0.48341710607694216,spec_curve_kappa.json,classes/SBM/specs/S5/perW/20.0,symmetric
+OrcSBMSfivestrongCIhi,-0.348,-0.34816812581205503,spec_curve_kappa.json,classes/SBM/specs/S5/perW/20.0,symmetric
+OrcSBMSfivestrongCIlo,-0.608,-0.6077780075178453,spec_curve_kappa.json,classes/SBM/specs/S5/perW/20.0,symmetric
+OrcSBMSfiveweak,+0.119,0.11883870195287427,spec_curve_kappa.json,classes/SBM/specs/S5/perW/0.5,symmetric
+OrcSBMSfiveweakCIhi,+0.395,0.39482884199992824,spec_curve_kappa.json,classes/SBM/specs/S5/perW/0.5,symmetric
+OrcSBMSfiveweakCIlo,-0.155,-0.15499091709923551,spec_curve_kappa.json,classes/SBM/specs/S5/perW/0.5,symmetric
+OrcSBMSfourmid,-0.297,-0.29741685225498615,spec_curve_kappa.json,classes/SBM/specs/S4/perW/4.0,symmetric
+OrcSBMSfourmidCIhi,-0.106,-0.10602391427916152,spec_curve_kappa.json,classes/SBM/specs/S4/perW/4.0,symmetric
+OrcSBMSfourmidCIlo,-0.439,-0.43920329766612776,spec_curve_kappa.json,classes/SBM/specs/S4/perW/4.0,symmetric
+OrcSBMSfourstrong,-0.488,-0.48847334003753695,spec_curve_kappa.json,classes/SBM/specs/S4/perW/20.0,symmetric
+OrcSBMSfourstrongCIhi,-0.358,-0.35775043198132445,spec_curve_kappa.json,classes/SBM/specs/S4/perW/20.0,symmetric
+OrcSBMSfourstrongCIlo,-0.611,-0.6107505406954975,spec_curve_kappa.json,classes/SBM/specs/S4/perW/20.0,symmetric
+OrcSBMSfourweak,+0.079,0.0791622161285889,spec_curve_kappa.json,classes/SBM/specs/S4/perW/0.5,symmetric
+OrcSBMSfourweakCIhi,+0.358,0.3583992311860671,spec_curve_kappa.json,classes/SBM/specs/S4/perW/0.5,symmetric
+OrcSBMSfourweakCIlo,-0.166,-0.16564794928400367,spec_curve_kappa.json,classes/SBM/specs/S4/perW/0.5,symmetric
+OrcSBMSninemid,+0.535,0.5348353045224936,spec_curve_kappa.json,classes/SBM/specs/S9/perW/4.0,symmetric
+OrcSBMSninemidCIhi,+0.667,0.6669317221229365,spec_curve_kappa.json,classes/SBM/specs/S9/perW/4.0,symmetric
+OrcSBMSninemidCIlo,+0.361,0.3606691376330035,spec_curve_kappa.json,classes/SBM/specs/S9/perW/4.0,symmetric
+OrcSBMSninestrong,+0.374,0.37422773387720804,spec_curve_kappa.json,classes/SBM/specs/S9/perW/20.0,symmetric
+OrcSBMSninestrongCIhi,+0.498,0.49795763227210493,spec_curve_kappa.json,classes/SBM/specs/S9/perW/20.0,symmetric
+OrcSBMSninestrongCIlo,+0.219,0.2194582080454772,spec_curve_kappa.json,classes/SBM/specs/S9/perW/20.0,symmetric
+OrcSBMSnineweak,+0.622,0.622098830152588,spec_curve_kappa.json,classes/SBM/specs/S9/perW/0.5,symmetric
+OrcSBMSnineweakCIhi,+0.752,0.7517858966766914,spec_curve_kappa.json,classes/SBM/specs/S9/perW/0.5,symmetric
+OrcSBMSnineweakCIlo,+0.461,0.4607345225154575,spec_curve_kappa.json,classes/SBM/specs/S9/perW/0.5,symmetric
+OrcSBMSonemid,+0.415,0.4147703697156485,spec_curve_kappa.json,classes/SBM/specs/S1/perW/4.0,symmetric
+OrcSBMSonemidCIhi,+0.631,0.6305381206844566,spec_curve_kappa.json,classes/SBM/specs/S1/perW/4.0,symmetric
+OrcSBMSonemidCIlo,+0.272,0.2719465837340926,spec_curve_kappa.json,classes/SBM/specs/S1/perW/4.0,symmetric
+OrcSBMSonestrong,+0.100,0.10039734508010652,spec_curve_kappa.json,classes/SBM/specs/S1/perW/20.0,symmetric
+OrcSBMSonestrongCIhi,+0.277,0.2772573813429924,spec_curve_kappa.json,classes/SBM/specs/S1/perW/20.0,symmetric
+OrcSBMSonestrongCIlo,-0.049,-0.048561741353993826,spec_curve_kappa.json,classes/SBM/specs/S1/perW/20.0,symmetric
+OrcSBMSoneweak,+0.718,0.7179683439602673,spec_curve_kappa.json,classes/SBM/specs/S1/perW/0.5,symmetric
+OrcSBMSoneweakCIhi,+0.833,0.8331291875927104,spec_curve_kappa.json,classes/SBM/specs/S1/perW/0.5,symmetric
+OrcSBMSoneweakCIlo,+0.578,0.5779503976653466,spec_curve_kappa.json,classes/SBM/specs/S1/perW/0.5,symmetric
+OrcSBMSsevenmid,+0.401,0.40100033671208607,spec_curve_kappa.json,classes/SBM/specs/S7/perW/4.0,symmetric
+OrcSBMSsevenmidCIhi,+0.611,0.6112516025730007,spec_curve_kappa.json,classes/SBM/specs/S7/perW/4.0,symmetric
+OrcSBMSsevenmidCIlo,+0.251,0.25096204599947025,spec_curve_kappa.json,classes/SBM/specs/S7/perW/4.0,symmetric
+OrcSBMSsevenstrong,+0.100,0.10007308205712113,spec_curve_kappa.json,classes/SBM/specs/S7/perW/20.0,symmetric
+OrcSBMSsevenstrongCIhi,+0.270,0.2702129434186761,spec_curve_kappa.json,classes/SBM/specs/S7/perW/20.0,symmetric
+OrcSBMSsevenstrongCIlo,-0.053,-0.05300250493173846,spec_curve_kappa.json,classes/SBM/specs/S7/perW/20.0,symmetric
+OrcSBMSsevenweak,+0.665,0.6654384572437823,spec_curve_kappa.json,classes/SBM/specs/S7/perW/0.5,symmetric
+OrcSBMSsevenweakCIhi,+0.799,0.7990284598855765,spec_curve_kappa.json,classes/SBM/specs/S7/perW/0.5,symmetric
+OrcSBMSsevenweakCIlo,+0.508,0.507847468529583,spec_curve_kappa.json,classes/SBM/specs/S7/perW/0.5,symmetric
+OrcSBMSsixmid,+0.419,0.418906924289106,spec_curve_kappa.json,classes/SBM/specs/S6/perW/4.0,symmetric
+OrcSBMSsixmidCIhi,+0.590,0.589913436764805,spec_curve_kappa.json,classes/SBM/specs/S6/perW/4.0,symmetric
+OrcSBMSsixmidCIlo,+0.286,0.2864247338027949,spec_curve_kappa.json,classes/SBM/specs/S6/perW/4.0,symmetric
+OrcSBMSsixstrong,+0.169,0.16902387730427146,spec_curve_kappa.json,classes/SBM/specs/S6/perW/20.0,symmetric
+OrcSBMSsixstrongCIhi,+0.327,0.32692680945293584,spec_curve_kappa.json,classes/SBM/specs/S6/perW/20.0,symmetric
+OrcSBMSsixstrongCIlo,+0.032,0.03185349120142524,spec_curve_kappa.json,classes/SBM/specs/S6/perW/20.0,symmetric
+OrcSBMSsixweak,+0.650,0.6496603458314228,spec_curve_kappa.json,classes/SBM/specs/S6/perW/0.5,symmetric
+OrcSBMSsixweakCIhi,+0.776,0.7762477024873955,spec_curve_kappa.json,classes/SBM/specs/S6/perW/0.5,symmetric
+OrcSBMSsixweakCIlo,+0.500,0.49983201889515877,spec_curve_kappa.json,classes/SBM/specs/S6/perW/0.5,symmetric
+OrcSBMSthreemid,-0.332,-0.33170276189555753,spec_curve_kappa.json,classes/SBM/specs/S3/perW/4.0,symmetric
+OrcSBMSthreemidCIhi,-0.121,-0.12109685865309598,spec_curve_kappa.json,classes/SBM/specs/S3/perW/4.0,symmetric
+OrcSBMSthreemidCIlo,-0.466,-0.4659702954915989,spec_curve_kappa.json,classes/SBM/specs/S3/perW/4.0,symmetric
+OrcSBMSthreestrong,-0.485,-0.4852222777388938,spec_curve_kappa.json,classes/SBM/specs/S3/perW/20.0,symmetric
+OrcSBMSthreestrongCIhi,-0.364,-0.363605579227467,spec_curve_kappa.json,classes/SBM/specs/S3/perW/20.0,symmetric
+OrcSBMSthreestrongCIlo,-0.584,-0.5838215862221736,spec_curve_kappa.json,classes/SBM/specs/S3/perW/20.0,symmetric
+OrcSBMSthreeweak,+0.008,0.008467652358678536,spec_curve_kappa.json,classes/SBM/specs/S3/perW/0.5,symmetric
+OrcSBMSthreeweakCIhi,+0.323,0.3233518165865806,spec_curve_kappa.json,classes/SBM/specs/S3/perW/0.5,symmetric
+OrcSBMSthreeweakCIlo,-0.240,-0.239586793002634,spec_curve_kappa.json,classes/SBM/specs/S3/perW/0.5,symmetric
+OrcSBMStwomid,+0.418,0.41789065041296264,spec_curve_kappa.json,classes/SBM/specs/S2/perW/4.0,symmetric
+OrcSBMStwomidCIhi,+0.632,0.6315329191106271,spec_curve_kappa.json,classes/SBM/specs/S2/perW/4.0,symmetric
+OrcSBMStwomidCIlo,+0.279,0.27884737844695423,spec_curve_kappa.json,classes/SBM/specs/S2/perW/4.0,symmetric
+OrcSBMStwostrong,+0.106,0.10622903664783613,spec_curve_kappa.json,classes/SBM/specs/S2/perW/20.0,symmetric
+OrcSBMStwostrongCIhi,+0.279,0.27905577482770083,spec_curve_kappa.json,classes/SBM/specs/S2/perW/20.0,symmetric
+OrcSBMStwostrongCIlo,-0.040,-0.039531289829638584,spec_curve_kappa.json,classes/SBM/specs/S2/perW/20.0,symmetric
+OrcSBMStwoweak,+0.712,0.71192361383051,spec_curve_kappa.json,classes/SBM/specs/S2/perW/0.5,symmetric
+OrcSBMStwoweakCIhi,+0.829,0.8293000414271863,spec_curve_kappa.json,classes/SBM/specs/S2/perW/0.5,symmetric
+OrcSBMStwoweakCIlo,+0.569,0.5690857343426463,spec_curve_kappa.json,classes/SBM/specs/S2/perW/0.5,symmetric
+OrcSensLabelPlusQmid,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/label,label words
+OrcSensLabelPlusQstrong,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/label,label words
+OrcSensLabelPlusQweak,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/label,label words
+OrcSensLabelPlusTQmid,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/label,label words
+OrcSensLabelPlusTQstrong,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/label,label words
+OrcSensLabelPlusTQweak,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/label,label words
+OrcSensLabelPlusTmid,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/label,label words
+OrcSensLabelPlusTstrong,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/label,label words
+OrcSensLabelPlusTweak,unidentified in all,unidentified_in_all,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/label,label words
+OrcSensNnegPlusQmid,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/counts/supports_negative,count words
+OrcSensNnegPlusQstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/counts/supports_negative,count words
+OrcSensNnegPlusQweak,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/counts/supports_negative,count words
+OrcSensNnegPlusTQmid,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/counts/supports_negative,count words
+OrcSensNnegPlusTQstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/counts/supports_negative,count words
+OrcSensNnegPlusTQweak,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/counts/supports_negative,count words
+OrcSensNnegPlusTmid,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/counts/supports_negative,count words
+OrcSensNnegPlusTstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/counts/supports_negative,count words
+OrcSensNnegPlusTweak,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/counts/supports_negative,count words
+OrcSensNnullPlusQmid,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/counts/null,count words
+OrcSensNnullPlusQstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/counts/null,count words
+OrcSensNnullPlusQweak,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/counts/null,count words
+OrcSensNnullPlusTQmid,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/counts/null,count words
+OrcSensNnullPlusTQstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/counts/null,count words
+OrcSensNnullPlusTQweak,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/counts/null,count words
+OrcSensNnullPlusTmid,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/counts/null,count words
+OrcSensNnullPlusTstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/counts/null,count words
+OrcSensNnullPlusTweak,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/counts/null,count words
+OrcSensNposPlusQmid,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/counts/supports_positive,count words
+OrcSensNposPlusQstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/counts/supports_positive,count words
+OrcSensNposPlusQweak,none,0,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/counts/supports_positive,count words
+OrcSensNposPlusTQmid,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/counts/supports_positive,count words
+OrcSensNposPlusTQstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/counts/supports_positive,count words
+OrcSensNposPlusTQweak,none,0,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/counts/supports_positive,count words
+OrcSensNposPlusTmid,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/counts/supports_positive,count words
+OrcSensNposPlusTstrong,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/counts/supports_positive,count words
+OrcSensNposPlusTweak,none,0,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/counts/supports_positive,count words
+OrcSensNunidPlusQmid,nine,9,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/counts/unidentified,count words
+OrcSensNunidPlusQstrong,nine,9,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/counts/unidentified,count words
+OrcSensNunidPlusQweak,nine,9,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/counts/unidentified,count words
+OrcSensNunidPlusTQmid,nine,9,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/counts/unidentified,count words
+OrcSensNunidPlusTQstrong,nine,9,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/counts/unidentified,count words
+OrcSensNunidPlusTQweak,nine,9,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/counts/unidentified,count words
+OrcSensNunidPlusTmid,nine,9,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/counts/unidentified,count words
+OrcSensNunidPlusTstrong,nine,9,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/counts/unidentified,count words
+OrcSensNunidPlusTweak,nine,9,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/counts/unidentified,count words
+OrcSensRmaxPlusQmid,+0.370,0.36991657019487917,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/r_max,outward (ceil)
+OrcSensRmaxPlusQstrong,+0.680,0.6793177956149062,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/r_max,outward (ceil)
+OrcSensRmaxPlusQweak,+0.517,0.5161115600012666,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/r_max,outward (ceil)
+OrcSensRmaxPlusTQmid,+0.284,0.28301176841942766,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/r_max,outward (ceil)
+OrcSensRmaxPlusTQstrong,+0.359,0.35835314713925326,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/r_max,outward (ceil)
+OrcSensRmaxPlusTQweak,+0.442,0.44146425796696925,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/r_max,outward (ceil)
+OrcSensRmaxPlusTmid,+0.336,0.3352702167166368,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/r_max,outward (ceil)
+OrcSensRmaxPlusTstrong,+0.349,0.3480466950131921,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/r_max,outward (ceil)
+OrcSensRmaxPlusTweak,+0.461,0.460311299776982,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/r_max,outward (ceil)
+OrcSensRminPlusQmid,-0.736,-0.7356028353119007,sbm_sensitivity_kappa.json,variants/PlusQ/summary/4.0/r_min,outward (floor)
+OrcSensRminPlusQstrong,-0.808,-0.8073899157942482,sbm_sensitivity_kappa.json,variants/PlusQ/summary/20.0/r_min,outward (floor)
+OrcSensRminPlusQweak,-0.510,-0.5097061142186193,sbm_sensitivity_kappa.json,variants/PlusQ/summary/0.5/r_min,outward (floor)
+OrcSensRminPlusTQmid,-0.767,-0.7664443819621569,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/4.0/r_min,outward (floor)
+OrcSensRminPlusTQstrong,-0.810,-0.8094084651031979,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/20.0/r_min,outward (floor)
+OrcSensRminPlusTQweak,-0.578,-0.5777788006208214,sbm_sensitivity_kappa.json,variants/PlusTQ/summary/0.5/r_min,outward (floor)
+OrcSensRminPlusTmid,-0.767,-0.7669216488738787,sbm_sensitivity_kappa.json,variants/PlusT/summary/4.0/r_min,outward (floor)
+OrcSensRminPlusTstrong,-0.805,-0.8041056817200327,sbm_sensitivity_kappa.json,variants/PlusT/summary/20.0/r_min,outward (floor)
+OrcSensRminPlusTweak,-0.581,-0.5807590989253366,sbm_sensitivity_kappa.json,variants/PlusT/summary/0.5/r_min,outward (floor)
+OrcSensTolPlusQSeight,0.017,0.016795171638009587,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S8/tolerance,symmetric
+OrcSensTolPlusQSfive,0.066,0.06590468171672559,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S5/tolerance,symmetric
+OrcSensTolPlusQSfour,0.067,0.06698713311235605,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S4/tolerance,symmetric
+OrcSensTolPlusQSnine,0.033,0.03269841357475434,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S9/tolerance,symmetric
+OrcSensTolPlusQSone,0.017,0.01734976117089171,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S1/tolerance,symmetric
+OrcSensTolPlusQSseven,0.017,0.01730975741828944,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S7/tolerance,symmetric
+OrcSensTolPlusQSsix,0.017,0.017327241044145514,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S6/tolerance,symmetric
+OrcSensTolPlusQSthree,0.094,0.0935676047327001,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S3/tolerance,symmetric
+OrcSensTolPlusQStwo,0.017,0.017313861216063153,sbm_sensitivity_kappa.json,variants/PlusQ/specs/S2/tolerance,symmetric
+OrcSensTolPlusQmax,0.094,0.0935676047327001,sbm_sensitivity_kappa.json,variants/PlusQ/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcSensTolPlusQmin,0.016,0.016795171638009587,sbm_sensitivity_kappa.json,variants/PlusQ/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcSensTolPlusTQSeight,0.013,0.012816502683271724,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S8/tolerance,symmetric
+OrcSensTolPlusTQSfive,0.051,0.051246248144863116,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S5/tolerance,symmetric
+OrcSensTolPlusTQSfour,0.052,0.05204276277199282,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S4/tolerance,symmetric
+OrcSensTolPlusTQSnine,0.017,0.01743176481341957,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S9/tolerance,symmetric
+OrcSensTolPlusTQSone,0.013,0.013157308916432409,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S1/tolerance,symmetric
+OrcSensTolPlusTQSseven,0.013,0.013225691195266509,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S7/tolerance,symmetric
+OrcSensTolPlusTQSsix,0.013,0.013232122689817327,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S6/tolerance,symmetric
+OrcSensTolPlusTQSthree,0.078,0.07767681852486608,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S3/tolerance,symmetric
+OrcSensTolPlusTQStwo,0.013,0.013181966575556814,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/S2/tolerance,symmetric
+OrcSensTolPlusTQmax,0.078,0.07767681852486608,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcSensTolPlusTQmin,0.012,0.012816502683271724,sbm_sensitivity_kappa.json,variants/PlusTQ/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcSensTolPlusTSeight,0.014,0.01416315378575772,sbm_sensitivity_kappa.json,variants/PlusT/specs/S8/tolerance,symmetric
+OrcSensTolPlusTSfive,0.051,0.0512696309832511,sbm_sensitivity_kappa.json,variants/PlusT/specs/S5/tolerance,symmetric
+OrcSensTolPlusTSfour,0.052,0.05207432341531859,sbm_sensitivity_kappa.json,variants/PlusT/specs/S4/tolerance,symmetric
+OrcSensTolPlusTSnine,0.022,0.02201479976595455,sbm_sensitivity_kappa.json,variants/PlusT/specs/S9/tolerance,symmetric
+OrcSensTolPlusTSone,0.014,0.014344915795242441,sbm_sensitivity_kappa.json,variants/PlusT/specs/S1/tolerance,symmetric
+OrcSensTolPlusTSseven,0.014,0.014431453617452239,sbm_sensitivity_kappa.json,variants/PlusT/specs/S7/tolerance,symmetric
+OrcSensTolPlusTSsix,0.015,0.01453430461556049,sbm_sensitivity_kappa.json,variants/PlusT/specs/S6/tolerance,symmetric
+OrcSensTolPlusTSthree,0.078,0.07812958336354348,sbm_sensitivity_kappa.json,variants/PlusT/specs/S3/tolerance,symmetric
+OrcSensTolPlusTStwo,0.014,0.014376543098583272,sbm_sensitivity_kappa.json,variants/PlusT/specs/S2/tolerance,symmetric
+OrcSensTolPlusTmax,0.079,0.07812958336354348,sbm_sensitivity_kappa.json,variants/PlusT/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcSensTolPlusTmin,0.014,0.01416315378575772,sbm_sensitivity_kappa.json,variants/PlusT/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcTolBASeight,0.049,0.04873135806914952,spec_curve_kappa.json,classes/Barabási-Albert/specs/S8/tolerance,symmetric
+OrcTolBASfive,0.218,0.2181501628085285,spec_curve_kappa.json,classes/Barabási-Albert/specs/S5/tolerance,symmetric
+OrcTolBASfour,0.240,0.2400489717213713,spec_curve_kappa.json,classes/Barabási-Albert/specs/S4/tolerance,symmetric
+OrcTolBASnine,0.510,0.5104969170982332,spec_curve_kappa.json,classes/Barabási-Albert/specs/S9/tolerance,symmetric
+OrcTolBASone,0.078,0.07806529414466734,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/tolerance,symmetric
+OrcTolBASseven,0.079,0.0793392220632042,spec_curve_kappa.json,classes/Barabási-Albert/specs/S7/tolerance,symmetric
+OrcTolBASsix,0.091,0.09100684304076889,spec_curve_kappa.json,classes/Barabási-Albert/specs/S6/tolerance,symmetric
+OrcTolBASthree,0.247,0.24745200263888345,spec_curve_kappa.json,classes/Barabási-Albert/specs/S3/tolerance,symmetric
+OrcTolBAStwo,0.072,0.07236116251868674,spec_curve_kappa.json,classes/Barabási-Albert/specs/S2/tolerance,symmetric
+OrcTolBAmax,0.511,0.5104969170982332,spec_curve_kappa.json,classes/Barabási-Albert/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcTolBAmin,0.048,0.04873135806914952,spec_curve_kappa.json,classes/Barabási-Albert/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcTolERSeight,0.012,0.01150360289622343,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S8/tolerance,symmetric
+OrcTolERSfive,0.022,0.02187092603760421,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S5/tolerance,symmetric
+OrcTolERSfour,0.023,0.022549141488644064,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S4/tolerance,symmetric
+OrcTolERSnine,0.168,0.1676825014122999,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S9/tolerance,symmetric
+OrcTolERSone,0.016,0.015686790008266893,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/tolerance,symmetric
+OrcTolERSseven,0.016,0.01586125053477261,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S7/tolerance,symmetric
+OrcTolERSsix,0.017,0.017166233820288923,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S6/tolerance,symmetric
+OrcTolERSthree,0.048,0.04778638086318121,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S3/tolerance,symmetric
+OrcTolERStwo,0.016,0.015632051322476692,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S2/tolerance,symmetric
+OrcTolERmax,0.168,0.1676825014122999,spec_curve_kappa.json,classes/Erdős-Rényi/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcTolERmin,0.011,0.01150360289622343,spec_curve_kappa.json,classes/Erdős-Rényi/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcTolSBMSeight,0.133,0.1334089291210241,spec_curve_kappa.json,classes/SBM/specs/S8/tolerance,symmetric
+OrcTolSBMSfive,0.205,0.20468030249278235,spec_curve_kappa.json,classes/SBM/specs/S5/tolerance,symmetric
+OrcTolSBMSfour,0.207,0.20664071044516685,spec_curve_kappa.json,classes/SBM/specs/S4/tolerance,symmetric
+OrcTolSBMSnine,0.142,0.14198134350130387,spec_curve_kappa.json,classes/SBM/specs/S9/tolerance,symmetric
+OrcTolSBMSone,0.125,0.12453645468293417,spec_curve_kappa.json,classes/SBM/specs/S1/tolerance,symmetric
+OrcTolSBMSseven,0.121,0.12136191204289981,spec_curve_kappa.json,classes/SBM/specs/S7/tolerance,symmetric
+OrcTolSBMSsix,0.135,0.13460799624595543,spec_curve_kappa.json,classes/SBM/specs/S6/tolerance,symmetric
+OrcTolSBMSthree,0.212,0.21174580270205268,spec_curve_kappa.json,classes/SBM/specs/S3/tolerance,symmetric
+OrcTolSBMStwo,0.124,0.12358850999663373,spec_curve_kappa.json,classes/SBM/specs/S2/tolerance,symmetric
+OrcTolSBMmax,0.212,0.21174580270205268,spec_curve_kappa.json,classes/SBM/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcTolSBMmin,0.121,0.12136191204289981,spec_curve_kappa.json,classes/SBM/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcTolWSSeight,0.564,0.5644618112624932,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/tolerance,symmetric
+OrcTolWSSfive,0.025,0.02455684062385699,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/tolerance,symmetric
+OrcTolWSSfour,0.072,0.07221429368946075,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/tolerance,symmetric
+OrcTolWSSnine,0.758,0.7575841666445137,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/tolerance,symmetric
+OrcTolWSSone,0.038,0.03845790552290995,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/tolerance,symmetric
+OrcTolWSSseven,0.072,0.0721403713197023,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/tolerance,symmetric
+OrcTolWSSsix,0.765,0.7646977378990855,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/tolerance,symmetric
+OrcTolWSSthree,0.841,0.8413736023295824,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/tolerance,symmetric
+OrcTolWSStwo,0.038,0.03834932601528962,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/tolerance,symmetric
+OrcTolWSmax,0.842,0.8413736023295824,spec_curve_kappa.json,classes/Watts-Strogatz/specs/*/tolerance,outward (ceil) (max over S1..S9)
+OrcTolWSmin,0.024,0.02455684062385699,spec_curve_kappa.json,classes/Watts-Strogatz/specs/*/tolerance,outward (floor) (min over S1..S9)
+OrcVifBA,12.8,12.809789688960139,spec_curve_kappa.json,classes/Barabási-Albert/specs/S1/vif,1 dec below 100 (1/tolerance of <kappa> against S1)
+OrcVifER,63.7,63.7479050508742,spec_curve_kappa.json,classes/Erdős-Rényi/specs/S1/vif,1 dec below 100 (1/tolerance of <kappa> against S1)
+OrcVifSBM,8.0,8.029777325410203,spec_curve_kappa.json,classes/SBM/specs/S1/vif,1 dec below 100 (1/tolerance of <kappa> against S1)
+OrcVifWS,26.0,26.002456098507107,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/vif,1 dec below 100 (1/tolerance of <kappa> against S1)
+OrcWSSeightmid,+0.545,0.5454621393424856,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/4.0,symmetric
+OrcWSSeightmidCIhi,+0.805,0.8048950165227715,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/4.0,symmetric
+OrcWSSeightmidCIlo,+0.124,0.12405518455811544,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/4.0,symmetric
+OrcWSSeightstrong,+0.704,0.7042681098112811,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/20.0,symmetric
+OrcWSSeightstrongCIhi,+0.750,0.7500587211586954,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/20.0,symmetric
+OrcWSSeightstrongCIlo,+0.424,0.42412496337295313,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/20.0,symmetric
+OrcWSSeightweak,+0.821,0.8209010843572403,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/0.5,symmetric
+OrcWSSeightweakCIhi,+0.880,0.8804259172584202,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/0.5,symmetric
+OrcWSSeightweakCIlo,+0.570,0.5697185508938529,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S8/perW/0.5,symmetric
+OrcWSSfivemid,+0.138,0.13785744988930587,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/4.0,symmetric
+OrcWSSfivemidCIhi,+0.626,0.6259606300604689,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/4.0,symmetric
+OrcWSSfivemidCIlo,-0.176,-0.17621053076615764,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/4.0,symmetric
+OrcWSSfivestrong,+0.570,0.570348479096045,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/20.0,symmetric
+OrcWSSfivestrongCIhi,+0.593,0.5929899914861435,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/20.0,symmetric
+OrcWSSfivestrongCIlo,+0.253,0.2530029561042895,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/20.0,symmetric
+OrcWSSfiveweak,+0.318,0.31759243880497406,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/0.5,symmetric
+OrcWSSfiveweakCIhi,+0.782,0.7824859971397127,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/0.5,symmetric
+OrcWSSfiveweakCIlo,+0.090,0.08961288671124204,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S5/perW/0.5,symmetric
+OrcWSSfourmid,+0.302,0.3022805690177611,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/4.0,symmetric
+OrcWSSfourmidCIhi,+0.626,0.6259606300604688,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/4.0,symmetric
+OrcWSSfourmidCIlo,+0.126,0.12627830469421497,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/4.0,symmetric
+OrcWSSfourstrong,+0.321,0.3213163260021971,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/20.0,symmetric
+OrcWSSfourstrongCIhi,+0.585,0.5851437148311195,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/20.0,symmetric
+OrcWSSfourstrongCIlo,+0.122,0.12191525202657608,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/20.0,symmetric
+OrcWSSfourweak,+0.523,0.5228893951108236,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/0.5,symmetric
+OrcWSSfourweakCIhi,+0.815,0.8149594576307796,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/0.5,symmetric
+OrcWSSfourweakCIlo,+0.429,0.42887388207978994,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S4/perW/0.5,symmetric
+OrcWSSninemid,+0.555,0.5553903532621716,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/4.0,symmetric
+OrcWSSninemidCIhi,+0.805,0.8045588012569109,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/4.0,symmetric
+OrcWSSninemidCIlo,-0.056,-0.05561389446395631,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/4.0,symmetric
+OrcWSSninestrong,+0.315,0.3147689368323745,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/20.0,symmetric
+OrcWSSninestrongCIhi,+0.865,0.8645933159573777,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/20.0,symmetric
+OrcWSSninestrongCIlo,-0.293,-0.292516661851124,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/20.0,symmetric
+OrcWSSnineweak,+0.835,0.8346196940004678,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/0.5,symmetric
+OrcWSSnineweakCIhi,+0.958,0.95837203958279,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/0.5,symmetric
+OrcWSSnineweakCIlo,+0.551,0.551433203184743,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S9/perW/0.5,symmetric
+OrcWSSonemid,+0.243,0.24314282814415641,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/4.0,symmetric
+OrcWSSonemidCIhi,+0.747,0.7471314168530432,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/4.0,symmetric
+OrcWSSonemidCIlo,+0.243,0.24314282814415608,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/4.0,symmetric
+OrcWSSonestrong,+0.399,0.3989097351490238,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/20.0,symmetric
+OrcWSSonestrongCIhi,+0.562,0.5623879996195005,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/20.0,symmetric
+OrcWSSonestrongCIlo,+0.092,0.09190226056595475,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/20.0,symmetric
+OrcWSSoneweak,+0.468,0.4681583202528724,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/0.5,symmetric
+OrcWSSoneweakCIhi,+0.803,0.8026907288871922,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/0.5,symmetric
+OrcWSSoneweakCIlo,+0.468,0.46815832025287196,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S1/perW/0.5,symmetric
+OrcWSSsevenmid,+0.354,0.3536255005132034,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/4.0,symmetric
+OrcWSSsevenmidCIhi,+0.494,0.4938722871477649,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/4.0,symmetric
+OrcWSSsevenmidCIlo,-0.003,-0.0033029771813550637,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/4.0,symmetric
+OrcWSSsevenstrong,+0.322,0.3218952397819192,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/20.0,symmetric
+OrcWSSsevenstrongCIhi,+0.593,0.593141813587537,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/20.0,symmetric
+OrcWSSsevenstrongCIlo,+0.322,0.3218952397819193,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/20.0,symmetric
+OrcWSSsevenweak,+0.588,0.5877990606862936,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/0.5,symmetric
+OrcWSSsevenweakCIhi,+0.744,0.743568065981183,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/0.5,symmetric
+OrcWSSsevenweakCIlo,+0.471,0.4705516361219746,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S7/perW/0.5,symmetric
+OrcWSSsixmid,+0.693,0.6933401944831854,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/4.0,symmetric
+OrcWSSsixmidCIhi,+0.918,0.9179317183178467,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/4.0,symmetric
+OrcWSSsixmidCIlo,+0.315,0.31458666870950386,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/4.0,symmetric
+OrcWSSsixstrong,+0.587,0.5868416557061046,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/20.0,symmetric
+OrcWSSsixstrongCIhi,+0.884,0.8843649653090827,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/20.0,symmetric
+OrcWSSsixstrongCIlo,+0.472,0.4720319018941953,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/20.0,symmetric
+OrcWSSsixweak,+0.870,0.8701244196176825,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/0.5,symmetric
+OrcWSSsixweakCIhi,+0.973,0.97251548474615,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/0.5,symmetric
+OrcWSSsixweakCIlo,+0.729,0.7290228608088053,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S6/perW/0.5,symmetric
+OrcWSSthreemid,+0.608,0.6076708144141831,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/4.0,symmetric
+OrcWSSthreemidCIhi,+0.858,0.8575364053630884,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/4.0,symmetric
+OrcWSSthreemidCIlo,+0.608,0.6076708144141834,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/4.0,symmetric
+OrcWSSthreestrong,+0.854,0.8540308458040379,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/20.0,symmetric
+OrcWSSthreestrongCIhi,+0.960,0.9599710478995263,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/20.0,symmetric
+OrcWSSthreestrongCIlo,+0.243,0.24253253149670692,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/20.0,symmetric
+OrcWSSthreeweak,+0.825,0.8254115491986805,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/0.5,symmetric
+OrcWSSthreeweakCIhi,+0.968,0.9682758718207829,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/0.5,symmetric
+OrcWSSthreeweakCIlo,+0.694,0.6940103170683002,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S3/perW/0.5,symmetric
+OrcWSStwomid,+0.228,0.22823999105203496,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/4.0,symmetric
+OrcWSStwomidCIhi,+0.577,0.5772416769495473,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/4.0,symmetric
+OrcWSStwomidCIlo,-0.015,-0.014970501873078346,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/4.0,symmetric
+OrcWSStwostrong,+0.395,0.3952876099101735,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/20.0,symmetric
+OrcWSStwostrongCIhi,+0.559,0.559155107625878,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/20.0,symmetric
+OrcWSStwostrongCIlo,+0.205,0.20450461306804166,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/20.0,symmetric
+OrcWSStwoweak,+0.454,0.4540660548599489,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/0.5,symmetric
+OrcWSStwoweakCIhi,+0.792,0.7921882217878096,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/0.5,symmetric
+OrcWSStwoweakCIlo,+0.274,0.2740774026776604,spec_curve_kappa.json,classes/Watts-Strogatz/specs/S2/perW/0.5,symmetric

@@ -1,0 +1,5 @@
+[ER ] n=1 reproduces=True  max_rel_dev_F=0.00e+00  max_rel_dev_k=0.00e+00  max_rel_dev_k2=0.00e+00  max_rel_dev_T=0.00e+00  max_abs_dev_B=0.00e+00  E_total=13326 maxdeg=45 (0.45 s)
+[BA ] n=1 reproduces=True  max_rel_dev_F=0.00e+00  max_rel_dev_k=0.00e+00  max_rel_dev_k2=0.00e+00  max_rel_dev_T=0.00e+00  max_abs_dev_B=0.00e+00  E_total=5964 maxdeg=134 (0.24 s)
+[SBM] n=1 reproduces=True  max_rel_dev_F=0.00e+00  max_rel_dev_k=0.00e+00  max_rel_dev_k2=0.00e+00  max_rel_dev_T=0.00e+00  max_abs_dev_B=0.00e+00  max_rel_dev_Q=0.00e+00  E_total=8635 maxdeg=33 (0.33 s)
+[WS ] n=1 reproduces=True  max_rel_dev_F=0.00e+00  max_rel_dev_k=0.00e+00  max_rel_dev_k2=0.00e+00  max_rel_dev_T=0.00e+00  max_abs_dev_B=0.00e+00  E_total=3000 maxdeg=11 (0.26 s)
+all_reproduce=True  items=21  (1.4 s)

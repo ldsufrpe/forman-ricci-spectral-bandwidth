@@ -1,0 +1,9 @@
+V1: PASS []
+built 534 macros
+V2: PASS {"passed": true, "n_checked": 515}
+V3: PASS {"passed": true, "n_checked": 591, "below_printing_precision": []}
+V4: PASS {"passed": true, "n_new": 534, "n_existing": 335, "collisions": []}
+V5: PASS {"passed": true, "n_checks": 10, "printed_differences": ["RvResStrongCIlo"], "declared_exception": {"RvResStrongCIlo": {"hand": "-0.009", "new": "-0.008"}}, "exception_is_the_only_difference": true, "raw_disagreements": []}
+V6: PASS {"passed": true, "n_definitions": 534, "expected": 534, "n_provenance_rows": 534, "mismatches": [], "unexpected": []}
+V7: PASS {"passed": true, "pdflatex_exit": 0, "errors": [], "undefined_control_sequences": 0, "n_typeset": 534, "expected": 534, "kept": ["results/texcheck/spec_macros_test.tex", "results/texcheck/spec_macros_test.log"]}
+ALL PASS  logged as r0011  (0.7 s)

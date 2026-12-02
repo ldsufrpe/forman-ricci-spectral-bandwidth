@@ -1,0 +1,172 @@
+{
+  "experiment_id": "2026-11-30_ollivier_reanalysis",
+  "addresses": [
+    "R3-1"
+  ],
+  "step": "V1 reproduction gate (smoke: graph 0 only)",
+  "source": "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+  "source_sha256": "d253550a97cca91c333e7649a5e86592a7685f3db7febf8f52e0d80c6f023b11",
+  "modularity_source": "experiments/2026-11-27_spec_curve_reanalysis/results/modularity_sbm.json",
+  "modularity_sha256": "0b9c0ca408231cd0f8d38d5c0bc4732010c5392811d43add44155b4e1b443410",
+  "networkx": "3.6.1",
+  "numpy": "2.4.2",
+  "classes": {
+    "ER": {
+      "class": "Erdős-Rényi",
+      "slug": "ER",
+      "ci": 0,
+      "call": "gen_graphs('Erdős-Rényi', 1000, 1, ci=0, matched=False, topo_seed=0)",
+      "n_expected": 1,
+      "n_regenerated": 1,
+      "nodes_min": 1000,
+      "nodes_max": 1000,
+      "edges_min": 13326,
+      "edges_max": 13326,
+      "edges_total": 13326,
+      "max_degree": 45,
+      "tolerances": {
+        "F_k_k2_T_relative": 1e-12,
+        "B_absolute": 1e-08
+      },
+      "items_examined": 5,
+      "max_rel_dev_F": 0.0,
+      "max_rel_dev_k": 0.0,
+      "max_rel_dev_k2": 0.0,
+      "max_rel_dev_T": 0.0,
+      "max_abs_dev_B": 0.0,
+      "reproduces": true,
+      "criterion": "F, k, k2, T to 1e-12 relative and B to 1e-8 absolute, graph by graph in order; SBM also Q of the planted partition to 1e-12",
+      "wallclock_s": 0.45
+    },
+    "BA": {
+      "class": "Barabási-Albert",
+      "slug": "BA",
+      "ci": 1,
+      "call": "gen_graphs('Barabási-Albert', 1000, 1, ci=1, matched=False, topo_seed=0)",
+      "n_expected": 1,
+      "n_regenerated": 1,
+      "nodes_min": 1000,
+      "nodes_max": 1000,
+      "edges_min": 5964,
+      "edges_max": 5964,
+      "edges_total": 5964,
+      "max_degree": 134,
+      "tolerances": {
+        "F_k_k2_T_relative": 1e-12,
+        "B_absolute": 1e-08
+      },
+      "items_examined": 5,
+      "max_rel_dev_F": 0.0,
+      "max_rel_dev_k": 0.0,
+      "max_rel_dev_k2": 0.0,
+      "max_rel_dev_T": 0.0,
+      "max_abs_dev_B": 0.0,
+      "reproduces": true,
+      "criterion": "F, k, k2, T to 1e-12 relative and B to 1e-8 absolute, graph by graph in order; SBM also Q of the planted partition to 1e-12",
+      "wallclock_s": 0.24
+    },
+    "SBM": {
+      "class": "SBM",
+      "slug": "SBM",
+      "ci": 2,
+      "call": "gen_graphs('SBM', 1000, 1, ci=2, matched=False, topo_seed=0)",
+      "n_expected": 1,
+      "n_regenerated": 1,
+      "nodes_min": 1000,
+      "nodes_max": 1000,
+      "edges_min": 8635,
+      "edges_max": 8635,
+      "edges_total": 8635,
+      "max_degree": 33,
+      "tolerances": {
+        "F_k_k2_T_relative": 1e-12,
+        "B_absolute": 1e-08
+      },
+      "items_examined": 6,
+      "max_rel_dev_F": 0.0,
+      "max_rel_dev_k": 0.0,
+      "max_rel_dev_k2": 0.0,
+      "max_rel_dev_T": 0.0,
+      "max_abs_dev_B": 0.0,
+      "max_rel_dev_Q": 0.0,
+      "planted_partition_4_blocks": true,
+      "reproduces": true,
+      "criterion": "F, k, k2, T to 1e-12 relative and B to 1e-8 absolute, graph by graph in order; SBM also Q of the planted partition to 1e-12",
+      "wallclock_s": 0.33
+    },
+    "WS": {
+      "class": "Watts-Strogatz",
+      "slug": "WS",
+      "ci": 4,
+      "call": "gen_graphs('Watts-Strogatz', 1000, 1, ci=4, matched=False, topo_seed=0)",
+      "n_expected": 1,
+      "n_regenerated": 1,
+      "nodes_min": 1000,
+      "nodes_max": 1000,
+      "edges_min": 3000,
+      "edges_max": 3000,
+      "edges_total": 3000,
+      "max_degree": 11,
+      "tolerances": {
+        "F_k_k2_T_relative": 1e-12,
+        "B_absolute": 1e-08
+      },
+      "items_examined": 5,
+      "max_rel_dev_F": 0.0,
+      "max_rel_dev_k": 0.0,
+      "max_rel_dev_k2": 0.0,
+      "max_rel_dev_T": 0.0,
+      "max_abs_dev_B": 0.0,
+      "reproduces": true,
+      "criterion": "F, k, k2, T to 1e-12 relative and B to 1e-8 absolute, graph by graph in order; SBM also Q of the planted partition to 1e-12",
+      "wallclock_s": 0.26
+    }
+  },
+  "all_reproduce": true,
+  "items_examined_total": 21,
+  "run_record": {
+    "run_id": null,
+    "script": "code/regen_graphs.py --smoke",
+    "timestamp_start": "2026-11-30T14:36:57-03:00",
+    "timestamp_end": "2026-11-30T14:36:59-03:00",
+    "wallclock_seconds": 1.363,
+    "peak_memory_mb": 147.8,
+    "status": "success",
+    "seed": {
+      "graph_base_seed": 20260620,
+      "rule": "np.random.seed(s) and random.seed(s + topo_seed*1e9), s = BASE_SEED + ci*1e7 + N*1000 + attempt (run.py:154)"
+    },
+    "parameters": {
+      "N": 1000,
+      "n_graphs": 1,
+      "topo_seed": 0,
+      "matched": false,
+      "classes": [
+        "ER",
+        "BA",
+        "SBM",
+        "WS"
+      ]
+    },
+    "inputs": {
+      "data_files": [
+        "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+        "experiments/2026-11-27_spec_curve_reanalysis/results/modularity_sbm.json"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "results/smoke/edges_manifest.json",
+        "results/smoke/edges_ER.npz",
+        "results/smoke/edges_BA.npz",
+        "results/smoke/edges_SBM.npz",
+        "results/smoke/edges_WS.npz",
+        "results/smoke/regen_check.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": "gate passed in all classes"
+  }
+}

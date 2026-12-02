@@ -1,0 +1,61 @@
+{
+  "run_id": null,
+  "script": "code/orc_analysis.py",
+  "timestamp_start": "2026-11-30T14:51:12-03:00",
+  "timestamp_end": "2026-11-30T14:54:47-03:00",
+  "wallclock_seconds": 214.251,
+  "peak_memory_mb": 98.2,
+  "status": "success",
+  "seed": {
+    "iid": 20260620,
+    "clustered": 20260621
+  },
+  "parameters": {
+    "W_list": [
+      0.5,
+      4.0,
+      20.0
+    ],
+    "B_bootstrap": 2000,
+    "specs": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "variants": [
+      "PlusT",
+      "PlusQ",
+      "PlusTQ"
+    ]
+  },
+  "inputs": {
+    "data_files": [
+      "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+      "experiments/2026-11-27_spec_curve_reanalysis/results/modularity_sbm.json",
+      "experiments/2026-11-27_spec_curve_reanalysis/code/common.py",
+      "results/kappa_*.jsonl",
+      "results/reference_checks.json"
+    ]
+  },
+  "outputs": {
+    "result_files": [
+      "results/positive_control.json",
+      "results/kappa_per_graph.json",
+      "results/kappa_correlations.json",
+      "results/isolated_kappa.json",
+      "results/spec_curve_kappa.json",
+      "results/sbm_sensitivity_kappa.json",
+      "results/delta_descriptive.json"
+    ]
+  },
+  "exit_code": 0,
+  "host": "leon",
+  "python": "3.12.3",
+  "notes": ""
+}

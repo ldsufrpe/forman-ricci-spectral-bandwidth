@@ -1,0 +1,11 @@
+[gate] reproduces=True  max_rel_dev_F=0.000e+00  max_rel_dev_k=0.000e+00  max_rel_dev_k2=0.000e+00  max_rel_dev_T=0.000e+00  max_abs_dev_B=0.000e+00
+r(T,Q) = +0.2936  [0.13413685897862795, 0.44180521165073816]
+[T_given_spec_plus_Q] W=0.5: specification_dependent [+0.005, +0.372] null=1;unidentified=8
+[T_given_spec_plus_Q] W=4: specification_dependent [-0.100, +0.271] null=1;unidentified=8
+[T_given_spec_plus_Q] W=20: specification_dependent [-0.239, +0.747] supports_positive=1;unidentified=8
+[Q_given_spec_plus_T] W=0.5: specification_dependent [-0.135, +0.355] supports_positive=1;unidentified=8
+[Q_given_spec_plus_T] W=4: specification_dependent [-0.115, +0.197] null=1;unidentified=8
+[Q_given_spec_plus_T] W=20: specification_dependent [-0.675, +0.219] supports_negative=1;unidentified=8
+R2 on (p_in,p_out): k=0.997  rho=0.997  T=0.974  Q=0.972  B=0.996
+R2 of S1 residual on log(p_in/p_out): T=0.740  Q=0.776
+wrote results/modularity_sbm.json (85.3 s)

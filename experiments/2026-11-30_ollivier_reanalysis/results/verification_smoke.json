@@ -1,0 +1,151 @@
+{
+  "experiment_id": "2026-11-30_ollivier_reanalysis",
+  "stage": "2 (smoke test and cost probe)",
+  "steps": [
+    {
+      "step": "V1 regeneration and gate, graph 0 of each class",
+      "exit_code": 0,
+      "wallclock_s": 2.56,
+      "log": "results/smoke/run_regen_smoke.log"
+    },
+    {
+      "step": "V-lib and V3",
+      "exit_code": 0,
+      "wallclock_s": 2.74,
+      "log": "results/smoke/run_selftest_smoke.log"
+    },
+    {
+      "step": "V2 round trip, smoke graphs",
+      "exit_code": 0,
+      "wallclock_s": 1.18,
+      "log": "results/smoke/run_roundtrip_smoke.log"
+    },
+    {
+      "step": "kappa, WS graph 0",
+      "exit_code": 0,
+      "wallclock_s": 1.26,
+      "log": "results/smoke/run_orc_WS_smoke.log"
+    },
+    {
+      "step": "cost probe, SBM graph 0",
+      "exit_code": 0,
+      "wallclock_s": 1.74,
+      "log": "results/smoke/run_orc_SBM_probe.log"
+    },
+    {
+      "step": "cost probe, BA graph 0",
+      "exit_code": 0,
+      "wallclock_s": 1.58,
+      "log": "results/smoke/run_orc_BA_probe.log"
+    },
+    {
+      "step": "cost probe, ER graph 0",
+      "exit_code": 0,
+      "wallclock_s": 2.24,
+      "log": "results/smoke/run_orc_ER_probe.log"
+    },
+    {
+      "step": "V4 (20 edges of WS graph 0) and V5 (all edges of the four graphs)",
+      "exit_code": 0,
+      "wallclock_s": 1.33,
+      "log": "results/smoke/run_reference_smoke.log"
+    }
+  ],
+  "checks": {
+    "V1": {
+      "passed": true,
+      "items_examined": 21
+    },
+    "V2": {
+      "passed": true,
+      "items_examined": 4
+    },
+    "V-lib": {
+      "passed": true,
+      "items_examined": 13
+    },
+    "V3": {
+      "passed": true,
+      "items_examined": 290,
+      "max_abs_dev": 3.885780586188048e-16
+    },
+    "V4": {
+      "passed": true,
+      "items_examined": 21,
+      "max_abs_dev": 6.661338147750939e-16
+    },
+    "V5": {
+      "passed": true,
+      "items_examined": 30925,
+      "edges_outside_short_cycles": 852,
+      "max_abs_dev_outside": 8.881784197001252e-16,
+      "min_margin_all_edges": -4.440892098500626e-16
+    },
+    "all_steps_exit_0": true
+  },
+  "cost_probe": {
+    "ER": {
+      "graph0_wallclock_s": 1.328,
+      "graph0_edges": 13326,
+      "graph0_kappa_mean": -0.23016895484105077,
+      "extrapolated_120_graphs_h": 0.04426666666666667
+    },
+    "BA": {
+      "graph0_wallclock_s": 0.718,
+      "graph0_edges": 5964,
+      "graph0_kappa_mean": -0.32387386516912536,
+      "extrapolated_120_graphs_h": 0.02393333333333333
+    },
+    "SBM": {
+      "graph0_wallclock_s": 0.872,
+      "graph0_edges": 8635,
+      "graph0_kappa_mean": -0.29788064426975513,
+      "extrapolated_120_graphs_h": 0.029066666666666668
+    },
+    "WS": {
+      "graph0_wallclock_s": 0.389,
+      "graph0_edges": 3000,
+      "graph0_kappa_mean": -0.44218426527176513,
+      "extrapolated_120_graphs_h": 0.012966666666666666
+    }
+  },
+  "cost_extrapolated_total_h": 0.11023333333333334,
+  "cost_limit_h": 8.0,
+  "smoke_passed": true,
+  "stage3_preapproved_conditions_met": true,
+  "run_record": {
+    "run_id": null,
+    "script": "code/verify.py --smoke",
+    "timestamp_start": "2026-11-30T14:36:56-03:00",
+    "timestamp_end": "2026-11-30T14:37:11-03:00",
+    "wallclock_seconds": 14.639,
+    "peak_memory_mb": 31.6,
+    "status": "success",
+    "seed": {
+      "graph_base_seed": 20260620,
+      "sample": 20261130
+    },
+    "parameters": {
+      "N": 1000,
+      "graphs": "graph 0 of ER, BA, SBM, WS",
+      "alpha": 0.5,
+      "method": "OTD"
+    },
+    "inputs": {
+      "data_files": [
+        "experiments/2026-08-03_design_bootstrap_ci/results/bandwidth_seeded.json",
+        "experiments/2026-11-27_spec_curve_reanalysis/results/modularity_sbm.json"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "results/verification_smoke.json",
+        "results/smoke/"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": "cost probe extrapolates to 0.110 h for 480 graphs (limit 8 h)"
+  }
+}

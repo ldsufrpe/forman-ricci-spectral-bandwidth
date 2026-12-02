@@ -1,0 +1,57 @@
+{
+  "format": "np.savez_compressed: nodes (uint16, G.nodes() order, concatenated), node_offsets (int64, n_graphs+1), edges (uint16, G.edges() order, concatenated), edge_offsets (int64, n_graphs+1). sha256_canonical_edges: sha256 of the (E,2) uint16 C-contiguous array of (min,max) pairs, lexsorted.",
+  "classes": {
+    "ER": {
+      "file": "results/smoke/edges_ER.npz",
+      "sha256": "43e9be8379ea582dd9228119f98e330442f9f034d29d6a1070ab0c52ef2083ca",
+      "bytes": 30617,
+      "graphs": [
+        {
+          "index": 0,
+          "n": 1000,
+          "E": 13326,
+          "sha256_canonical_edges": "b05c8c7a08a385655f3f0201dfebd2c7b1e3f5a67c1bc6ad0c128a717b544a93"
+        }
+      ]
+    },
+    "BA": {
+      "file": "results/smoke/edges_BA.npz",
+      "sha256": "9c445a9ed16143a165d5e1a6f08aaba9306012efd97ad9afc175001c10c701b8",
+      "bytes": 15861,
+      "graphs": [
+        {
+          "index": 0,
+          "n": 1000,
+          "E": 5964,
+          "sha256_canonical_edges": "b8e33f76153e9168fed12223adbc4da10530077ea356541a0686a9392659bac8"
+        }
+      ]
+    },
+    "SBM": {
+      "file": "results/smoke/edges_SBM.npz",
+      "sha256": "26b5a4672aeb905203f37b8cc472b250c6b2a981c5a986009ca03e09d43a215a",
+      "bytes": 22596,
+      "graphs": [
+        {
+          "index": 0,
+          "n": 1000,
+          "E": 8635,
+          "sha256_canonical_edges": "3055038bf6b0aa86a6f7a8090b1adb8c70b8a236ed1a02054541217b519a30d4"
+        }
+      ]
+    },
+    "WS": {
+      "file": "results/smoke/edges_WS.npz",
+      "sha256": "36473480d8bef9ec200d6ac2c79264a5bbdd895bba04d6670400860fb8508595",
+      "bytes": 9156,
+      "graphs": [
+        {
+          "index": 0,
+          "n": 1000,
+          "E": 3000,
+          "sha256_canonical_edges": "ca92be8ef4316cbee1b21b603090b0c0d2166227980baa12d64bfe21e61e7ee1"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+[V7] passed=True items=1752 max_abs_dev=0.0e+00 (84.3 s)
+[ER ] tol(kappa) S1..S9 = 0.016 0.016 0.048 0.023 0.022 0.017 0.016 0.012 0.168
+      W=0.5: specification_dependent supports_positive=1;unidentified=8 [-0.476, +0.785] -> O5b
+      W=4: specification_dependent supports_positive=1;unidentified=8 [-0.361, +0.870] -> O5b
+      W=20: specification_dependent supports_positive=1;unidentified=8 [-0.456, +0.927] -> O5b
+[BA ] tol(kappa) S1..S9 = 0.078 0.072 0.247 0.240 0.218 0.091 0.079 0.049 0.510
+      W=0.5: specification_dependent null=4;unidentified=5 [+0.620, +0.971] -> O5a
+      W=4: specification_dependent null=4;unidentified=5 [+0.644, +0.986] -> O5a
+      W=20: specification_dependent null=4;unidentified=5 [+0.249, +0.934] -> O5a
+[SBM] tol(kappa) S1..S9 = 0.125 0.124 0.212 0.207 0.205 0.135 0.121 0.133 0.142
+      W=0.5: specification_dependent supports_positive=6;null=3 [+0.008, +0.718] -> O5c
+      W=4: specification_dependent supports_positive=6;supports_negative=3 [-0.332, +0.548] -> O5c
+      W=20: specification_dependent supports_positive=3;supports_negative=3;null=3 [-0.488, +0.476] -> O5c
+[WS ] tol(kappa) S1..S9 = 0.038 0.038 0.841 0.072 0.025 0.765 0.072 0.564 0.758
+      W=0.5: specification_dependent supports_positive=4;unidentified=5 [+0.318, +0.870] -> O5b
+      W=4: specification_dependent supports_positive=3;null=1;unidentified=5 [+0.138, +0.693] -> O5c
+      W=20: specification_dependent supports_positive=3;null=1;unidentified=5 [+0.315, +0.854] -> O5c
+[SBM PlusT] tol S1..S9 = 0.014 0.014 0.078 0.052 0.051 0.015 0.014 0.014 0.022
+      W=0.5: unidentified_in_all unidentified=9 [-0.581, +0.460] -> None
+      W=4: unidentified_in_all unidentified=9 [-0.767, +0.335] -> None
+      W=20: unidentified_in_all unidentified=9 [-0.804, +0.348] -> None
+[SBM PlusQ] tol S1..S9 = 0.017 0.017 0.094 0.067 0.066 0.017 0.017 0.017 0.033
+      W=0.5: unidentified_in_all unidentified=9 [-0.510, +0.516] -> None
+      W=4: unidentified_in_all unidentified=9 [-0.736, +0.370] -> None
+      W=20: unidentified_in_all unidentified=9 [-0.807, +0.679] -> None
+[SBM PlusTQ] tol S1..S9 = 0.013 0.013 0.078 0.052 0.051 0.013 0.013 0.013 0.017
+      W=0.5: unidentified_in_all unidentified=9 [-0.578, +0.441] -> None
+      W=4: unidentified_in_all unidentified=9 [-0.766, +0.283] -> None
+      W=20: unidentified_in_all unidentified=9 [-0.809, +0.358] -> None
+done (214.3 s)
+	Command being timed: "../../../.venv/bin/python orc_analysis.py"
+	User time (seconds): 216.67
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:35.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 100808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 22
+	Minor (reclaiming a frame) page faults: 20180
+	Voluntary context switches: 42
+	Involuntary context switches: 2084
+	Swaps: 0
+	File system inputs: 3272
+	File system outputs: 560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

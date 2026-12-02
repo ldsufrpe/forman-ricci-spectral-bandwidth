@@ -1,0 +1,76 @@
+{
+  "experiment_id": "2026-11-30_ollivier_reanalysis",
+  "n_macros": 720,
+  "expected": 720,
+  "V10a_csv": {
+    "passed": true,
+    "items_examined": 594,
+    "problems": []
+  },
+  "V10b_labels": {
+    "passed": true,
+    "items_examined": 189,
+    "problems": []
+  },
+  "V10c_rules": {
+    "passed": true,
+    "items_examined": 596,
+    "problems": [],
+    "below_printing_precision": []
+  },
+  "V10d_collisions": {
+    "passed": true,
+    "items_examined": 720,
+    "n_existing": 870,
+    "collisions": []
+  },
+  "V11_roundtrip": {
+    "passed": true,
+    "items_examined": 720,
+    "expected": 720,
+    "n_provenance_rows": 720,
+    "mismatches": [],
+    "unexpected": []
+  },
+  "V11_texcheck": {
+    "passed": true,
+    "pdflatex_exit": 0,
+    "errors": [],
+    "undefined_control_sequences": 0,
+    "items_examined": 720,
+    "expected": 720
+  },
+  "passed": true,
+  "run_record": {
+    "run_id": null,
+    "script": "code/orc_macros.py",
+    "timestamp_start": "2026-11-30T14:55:03-03:00",
+    "timestamp_end": "2026-11-30T14:55:04-03:00",
+    "wallclock_seconds": 0.765,
+    "peak_memory_mb": 34.4,
+    "status": "success",
+    "seed": {},
+    "parameters": {
+      "expected_macros": 720
+    },
+    "inputs": {
+      "data_files": [
+        "results/*.json",
+        "results/aggregate.csv"
+      ]
+    },
+    "outputs": {
+      "result_files": [
+        "manuscript/orc_macros.tex",
+        "results/orc_macros_provenance.csv",
+        "results/texcheck/orc_macros_test.tex",
+        "results/texcheck/orc_macros_test.log",
+        "results/orc_macros_checks.json"
+      ]
+    },
+    "exit_code": 0,
+    "host": "leon",
+    "python": "3.12.3",
+    "notes": ""
+  }
+}
